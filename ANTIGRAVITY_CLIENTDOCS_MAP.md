@@ -36,7 +36,7 @@ To adhere strictly to the **Anti-AI-Slop Law** and **Truth Protocol**, every pie
    - **Headquarters / Base:** Mumbai, Maharashtra, India.
    - **Founder & Leadership:** Bharat Jadhav, Founder & Managing Director.
    - **Founder Statement:** *"Great events do not happen by chance. They happen when audacious creative meets relentless execution discipline."*
-   - **Primary Channels:** Email: `info@trendzeventz.com`, Phone: `+91 99873 99997`.
+   - **Primary Channels:** Email: `sapna@trendzeventz.com`, Phone: `+91 9811599516`.
    - **Social Channel:** Instagram: `@trendz_eventz`.
 
 2. **Verified Statistics (Strict Rule: Do not invent additional stats):**

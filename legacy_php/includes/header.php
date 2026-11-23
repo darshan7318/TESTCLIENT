@@ -1339,7 +1339,7 @@ function nav_active(string $target, string $current): string
                     ></i>
 
                     <span>
-                        +91 99873 99997
+                        +91 9811599516
                     </span>
 
                 </a>
@@ -1349,7 +1349,7 @@ function nav_active(string $target, string $current): string
 
 
                 <a
-                    href="mailto:info@trendzeventz.com"
+                    href="mailto:sapna@trendzeventz.com"
                     class="group flex items-center gap-2 text-[10px] font-medium text-trendz-muted transition-colors hover:text-trendz-ink"
                 >
 
@@ -1359,7 +1359,7 @@ function nav_active(string $target, string $current): string
                     ></i>
 
                     <span>
-                        info@trendzeventz.com
+                        sapna@trendzeventz.com
                     </span>
 
                 </a>
@@ -1699,14 +1699,14 @@ function nav_active(string $target, string $current): string
                     ></i>
 
                     <span>
-                        +91 99873 99997
+                        +91 9811599516
                     </span>
 
                 </a>
 
 
                 <a
-                    href="mailto:info@trendzeventz.com"
+                    href="mailto:sapna@trendzeventz.com"
                     class="flex min-h-[48px] items-center gap-3 rounded-xl border border-black/[0.07] bg-white/50 px-4 text-xs font-medium text-trendz-muted hover:bg-white"
                 >
 
@@ -1716,7 +1716,7 @@ function nav_active(string $target, string $current): string
                     ></i>
 
                     <span class="truncate">
-                        info@trendzeventz.com
+                        sapna@trendzeventz.com
                     </span>
 
                 </a>

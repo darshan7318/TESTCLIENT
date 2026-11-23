@@ -1590,7 +1590,7 @@ include __DIR__ . '/includes/header.php';
 
                                     <span class="tz-info-value">
                                         <a href="tel:+919987399997">
-                                            +91 99873 99997
+                                            +91 9811599516
                                         </a>
                                     </span>
 
@@ -1617,8 +1617,8 @@ include __DIR__ . '/includes/header.php';
                                     </span>
 
                                     <span class="tz-info-value">
-                                        <a href="mailto:info@trendzeventz.com">
-                                            info@trendzeventz.com
+                                        <a href="mailto:sapna@trendzeventz.com">
+                                            sapna@trendzeventz.com
                                         </a>
                                     </span>
 
@@ -2159,7 +2159,7 @@ include __DIR__ . '/includes/header.php';
                     href="tel:+919987399997"
                     class="tz-closing-btn primary"
                 >
-                    Call +91 99873 99997
+                    Call +91 9811599516
                     <i data-lucide="phone" class="w-4 h-4"></i>
                 </a>
 

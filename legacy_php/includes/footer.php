@@ -42,7 +42,7 @@
           <span class="flex h-8 w-8 items-center justify-center rounded-full border border-white/10 bg-white/[.05]">
             <i data-lucide="phone" class="h-4 w-4"></i>
           </span>
-          +91 99873 99997
+          +91 9811599516
         </a>
       </div>
 
@@ -95,13 +95,13 @@
             <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/[.03] text-violet-300">
               <i data-lucide="phone" class="h-3.5 w-3.5"></i>
             </span>
-            +91 99873 99997
+            +91 9811599516
           </a>
-          <a href="mailto:info@trendzeventz.com" class="group flex items-center gap-3 text-xs text-slate-400/60 transition hover:translate-x-1 hover:text-white">
+          <a href="mailto:sapna@trendzeventz.com" class="group flex items-center gap-3 text-xs text-slate-400/60 transition hover:translate-x-1 hover:text-white">
             <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/[.03] text-violet-300">
               <i data-lucide="mail" class="h-3.5 w-3.5"></i>
             </span>
-            info@trendzeventz.com
+            sapna@trendzeventz.com
           </a>
         </div>
       </div>

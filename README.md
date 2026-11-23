@@ -130,7 +130,7 @@ npx netlify-cli deploy --prod --dir=dist
 The RFP form on `contact.html` is built natively for Netlify Forms:
 - **Netlify attributes:** `<form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">`
 - **Dashboard submissions:** Inquiries appear immediately in your Netlify site dashboard under **Forms**.
-- **Email Notifications:** Configurable in Netlify Dashboard under *Site Settings > Forms > Form notifications* to alert `info@trendzeventz.com`.
+- **Email Notifications:** Configurable in Netlify Dashboard under *Site Settings > Forms > Form notifications* to alert `sapna@trendzeventz.com`.
 
 ---
 
@@ -138,4 +138,4 @@ The RFP form on `contact.html` is built natively for Netlify Forms:
 - **Company:** Trendz Eventz
 - **Founder & Managing Director:** Bharat Jadhav
 - **Headquarters:** Mumbai, Maharashtra, India
-- **Contact:** info@trendzeventz.com | +91 99873 99997
+- **Contact:** sapna@trendzeventz.com | +91 9811599516

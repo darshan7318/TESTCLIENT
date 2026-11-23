@@ -13,8 +13,8 @@ define('SITE_FOUNDER_TITLE', 'Founder & Managing Director');
 define('SITE_FOUNDER_STATEMENT', 'Great events do not happen by chance. They happen when audacious creative meets relentless execution discipline.');
 
 // Contact & Location Coordinates
-define('SITE_EMAIL', 'info@trendzeventz.com');
-define('SITE_PHONE', '+91 99873 99997');
+define('SITE_EMAIL', 'sapna@trendzeventz.com');
+define('SITE_PHONE', '+91 9811599516');
 define('SITE_PHONE_RAW', '+919987399997');
 define('SITE_LOCATION', 'Mumbai, Maharashtra, India');
 define('SITE_INSTAGRAM', 'https://instagram.com/trendz_eventz');
