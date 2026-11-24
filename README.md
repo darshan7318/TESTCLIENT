@@ -2,7 +2,7 @@
 
 > **Meaningful experiences. Measurable momentum.**  
 > Official corporate website for Trendz Eventz, an experiential marketing and corporate event agency in Mumbai, Maharashtra, India.  
-> Founded and led by **Bharat Jadhav** (Founder & Managing Director).
+> Founded and led by **Bharat Jadav** (Founder & Managing Director).
 
 ---
 
@@ -136,6 +136,6 @@ The RFP form on `contact.html` is built natively for Netlify Forms:
 
 ## 6. Credits & Leadership
 - **Company:** Trendz Eventz
-- **Founder & Managing Director:** Bharat Jadhav
+- **Founder & Managing Director:** Bharat Jadav
 - **Headquarters:** Mumbai, Maharashtra, India
 - **Contact:** sapna@trendzeventz.com | +91 9811599516

@@ -8,7 +8,7 @@ declare(strict_types=1);
 define('SITE_NAME', 'Trendz Eventz');
 define('SITE_TAGLINE', 'Meaningful experiences. Measurable momentum.');
 define('SITE_DESCRIPTION', 'Trendz Eventz is a premier corporate experiential marketing and event management agency in Mumbai, delivering pan-India dealer meets, launches, BTL activations, and retail branding.');
-define('SITE_FOUNDER', 'Bharat Jadhav');
+define('SITE_FOUNDER', 'Bharat Jadav');
 define('SITE_FOUNDER_TITLE', 'Founder & Managing Director');
 define('SITE_FOUNDER_STATEMENT', 'Great events do not happen by chance. They happen when audacious creative meets relentless execution discipline.');
 

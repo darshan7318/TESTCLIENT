@@ -30,7 +30,7 @@
      SITE HEADER COMPONENT
 ========================================================== -->
 <header id="site-header" class="tz-header">
-  <div class="tz-utility hidden h-8 border-b border-black/[0.045] lg:block">
+  <!--<div class="tz-utility hidden h-8 border-b border-black/[0.045] lg:block">
     <div class="mx-auto flex h-full max-w-[1440px] items-center justify-between px-6 xl:px-10">
       <div class="flex items-center gap-3">
         <span class="font-mono text-[9px] font-medium uppercase tracking-[0.18em] text-trendz-purple">PAN-INDIA</span>
@@ -49,7 +49,7 @@
         </a>
       </div>
     </div>
-  </div>
+  </div>-->
 
   <div class="mx-auto max-w-[1440px] px-4 sm:px-6 xl:px-10">
     <div class="tz-main-nav flex h-[84px] items-center justify-between">
@@ -130,9 +130,10 @@
 
 
 <!-- =========================================================
-     MINIMALIST LUXURY HERO — INTER FONT & AUTO IMAGE SLIDER
+     MINIMALIST LUXURY HERO — CONCISE & VIEWPORT-CONSTRAINED
+     Equal Height Text & Slider · No Proposal/Phone Clutter
 ========================================================== -->
-<section id="hero" class="relative isolate overflow-hidden bg-[#16142a] pt-28 pb-16 sm:pt-36 sm:pb-20 lg:pt-40 lg:pb-24" aria-label="Trendz Eventz — Experiential Agency">
+<section id="hero" class="relative isolate overflow-hidden bg-[#16142a] pt-24 pb-6 sm:pt-28 sm:pb-8 lg:pt-[116px] lg:pb-6 lg:min-h-[calc(100vh-0px)] lg:flex lg:flex-col lg:justify-center" aria-label="Trendz Eventz — Experiential Agency">
 
   <!-- =====================================================
        ORGANIC ATMOSPHERE BACKGROUND
@@ -148,25 +149,26 @@
     <div class="about-noise-bg absolute inset-0"></div>
 
     <!-- Animated Contour Ribbon -->
-    <svg class="hero-contour-svg absolute -right-20 top-12 h-[650px] w-[650px] opacity-[0.14]" viewBox="0 0 700 600" fill="none">
+    <svg class="hero-contour-svg absolute -right-20 top-12 h-[550px] w-[550px] opacity-[0.14]" viewBox="0 0 700 600" fill="none">
       <path class="hero-contour-line" d="M30 300C100 100 250 40 380 150 C510 260 600 160 680 40" />
       <path class="hero-contour-line contour-delay-1" d="M0 370C120 180 270 120 400 220 C520 320 610 240 700 110" />
       <path class="hero-contour-line contour-delay-2" d="M20 440C140 260 290 220 420 300 C540 380 620 330 700 210" />
     </svg>
   </div>
 
-  <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+  <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 w-full my-auto">
 
     <!-- =====================================================
          MAIN STAGE: COPY (LEFT) & AUTO SLIDER (RIGHT)
+         items-stretch ensures right slider height = left text height
     ====================================================== -->
-    <div class="grid items-center gap-12 lg:grid-cols-12 lg:gap-14">
+    <div class="grid items-stretch gap-8 lg:grid-cols-12 lg:gap-10 xl:gap-12">
 
-      <!-- LEFT COLUMN: Messaging, Value & Action Triggers (7 Cols) -->
-      <div class="lg:col-span-7">
+      <!-- LEFT COLUMN: Messaging & Value (7 Cols) -->
+      <div class="lg:col-span-7 flex flex-col justify-center">
 
         <!-- Live Status Pill -->
-        <div class="inline-flex items-center gap-2.5 rounded-full border border-violet-400/25 bg-white/[0.06] px-4 py-2 text-[10px] font-bold uppercase tracking-[0.25em] text-violet-200 backdrop-blur-md shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+        <div class="inline-flex items-center gap-2 rounded-full border border-violet-400/25 bg-white/[0.06] px-3.5 py-1.5 text-[9px] font-bold uppercase tracking-[0.22em] text-violet-200 backdrop-blur-md shadow-[0_4px_16px_rgba(0,0,0,0.2)] w-fit">
           <span class="relative flex h-2 w-2">
             <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-fuchsia-400 opacity-75"></span>
             <span class="relative inline-flex h-2 w-2 rounded-full bg-fuchsia-400"></span>
@@ -177,71 +179,60 @@
         </div>
 
         <!-- High-Impact Enterprise ROI Headline (Inter Font) -->
-        <h1 class="mt-6 text-4xl sm:text-5xl md:text-6xl lg:text-[4.5rem] xl:text-[5.2rem] font-black tracking-[-0.04em] leading-[0.96] text-white">
+        <h1 class="mt-4 text-3xl sm:text-4xl md:text-5xl lg:text-[2.75rem] xl:text-[3.25rem] font-black tracking-[-0.035em] leading-[1.05] text-white">
           Experiential Marketing
-          <span class="about-gradient-text block mt-1.5 sm:mt-2">Engineered for Enterprise Impact.</span>
+          <span class="about-gradient-text block mt-1 sm:mt-1.5">Engineered for Enterprise Impact.</span>
         </h1>
 
         <!-- Enterprise Subtitle -->
-        <p class="mt-6 max-w-2xl text-base sm:text-lg leading-relaxed text-violet-100/80">
+        <p class="mt-3.5 max-w-xl text-xs sm:text-sm lg:text-[15px] leading-relaxed text-violet-100/80">
           We transform high-stakes corporate conventions, dealer summits, and nationwide brand activations into measurable momentum across 50+ cities.
         </p>
 
-        <!-- Action Triggers -->
-        <div class="mt-8 sm:mt-10 flex flex-wrap items-center gap-4">
-          <a href="contact.html" class="group inline-flex items-center justify-between gap-4 rounded-full bg-white px-7 py-3.5 sm:py-4 text-xs font-bold uppercase tracking-wider text-[#16142a] transition-all duration-300 hover:bg-violet-100 hover:shadow-[0_15px_35px_-5px_rgba(255,255,255,0.35)] hover:-translate-y-0.5">
-            <span>Request an Event Proposal</span>
-            <span class="flex h-7 w-7 items-center justify-center rounded-full bg-[#16142a] text-white transition-transform duration-300 group-hover:rotate-45">
-              <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
-            </span>
-          </a>
-
-          <a href="work.html" class="inline-flex items-center justify-center gap-3 rounded-full border border-white/20 bg-white/[0.05] px-6 py-3.5 sm:py-4 text-xs font-bold uppercase tracking-wider text-white backdrop-blur-md transition-all duration-300 hover:border-violet-400/40 hover:bg-white/[0.1] hover:-translate-y-0.5">
+        <!-- Concise Action Trigger (No proposal button, no mobile number) -->
+        <div class="mt-5 sm:mt-6 flex flex-wrap items-center gap-3">
+          <a href="work.html" class="group inline-flex items-center justify-between gap-3.5 rounded-full bg-white px-6 py-3 text-xs font-bold uppercase tracking-wider text-[#16142a] transition-all duration-300 hover:bg-violet-100 hover:shadow-[0_12px_28px_-5px_rgba(255,255,255,0.3)] hover:-translate-y-0.5">
             <span>Explore Verified Work</span>
-            <i data-lucide="arrow-right" class="h-4 w-4 text-violet-300"></i>
-          </a>
-
-          <a href="tel:+919987399997" class="inline-flex items-center gap-2 text-xs font-medium text-violet-300/80 hover:text-white transition-colors duration-200">
-            <span class="flex h-8 w-8 items-center justify-center rounded-full border border-white/10 bg-white/[0.04]">
-              <i data-lucide="phone" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+            <span class="flex h-6 w-6 items-center justify-center rounded-full bg-[#16142a] text-white transition-transform duration-300 group-hover:translate-x-0.5">
+              <i data-lucide="arrow-right" class="h-3.5 w-3.5"></i>
             </span>
-            <span>+91 9811599516</span>
           </a>
         </div>
 
-        <!-- Turnaround Assurance -->
-        <div class="mt-5 flex items-center gap-2 text-xs text-violet-300/60">
-          <i data-lucide="zap" class="h-3.5 w-3.5 text-fuchsia-400"></i>
-          <span>Fast technical evaluation · Same-day proposal turnaround for enterprise briefs</span>
+        <!-- Fast Evaluation Assurance Note -->
+        <div class="mt-3.5 flex items-center gap-2 text-[11px] text-violet-300/60">
+          <i data-lucide="zap" class="h-3.5 w-3.5 text-fuchsia-400 shrink-0"></i>
+          <span>Fast technical evaluation · Pan-India on-ground execution across 50+ cities</span>
         </div>
 
       </div>
 
-      <!-- RIGHT COLUMN: Auto Image Slider with Organic Halo (5 Cols) -->
-      <div class="relative lg:col-span-5">
+      <!-- RIGHT COLUMN: Auto Image Slider (5 Cols)
+           Matches exact height of left column via flex-1 and h-full -->
+      <div class="relative lg:col-span-5 flex flex-col h-full min-h-[240px] sm:min-h-[300px] lg:min-h-0">
 
         <!-- Outer Organic Halo Ring -->
         <div class="hero-organic-ring pointer-events-none" aria-hidden="true"></div>
 
         <!-- Primary Featured Campaign Auto Slider -->
-        <div id="heroAutoSlider" class="hero-main-card glass-card relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] p-3 border border-white/15 shadow-[0_25px_60px_-15px_rgba(0,0,0,0.7)] transition-all duration-500">
+        <div id="heroAutoSlider" class="hero-main-card glass-card relative h-full w-full flex-1 flex flex-col overflow-hidden rounded-[2rem_1rem_2rem_1rem] p-2.5 sm:p-3 border border-white/15 shadow-[0_20px_50px_-15px_rgba(0,0,0,0.7)] transition-all duration-500">
           
-          <div class="relative aspect-[4/3] w-full overflow-hidden rounded-[2rem_1rem_2rem_1rem]">
+          <div class="relative h-full w-full flex-1 overflow-hidden rounded-[1.5rem_0.75rem_1.5rem_0.75rem] min-h-[220px] sm:min-h-[280px] lg:min-h-0">
             
             <!-- Slide 1: Philips -->
             <div class="hero-slide active absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-100 pointer-events-auto" data-slide-index="0">
               <img src="assets/img/work/philips-dealers-meet-1.jpg" alt="Philips National Dealers Convention, Goa delivered by Trendz Eventz" width="900" height="675" loading="eager" decoding="async" class="h-full w-full object-cover">
               <div class="absolute inset-0 bg-gradient-to-t from-[#16142a] via-[#16142a]/30 to-transparent"></div>
-              <div class="absolute bottom-4 left-4 right-4 rounded-2xl border border-white/15 bg-[#16142a]/85 p-4 backdrop-blur-xl">
+              <div class="absolute bottom-3 left-3 right-3 rounded-xl border border-white/15 bg-[#16142a]/85 p-3 backdrop-blur-xl">
                 <div class="flex items-center justify-between">
-                  <span class="text-[9px] font-bold uppercase tracking-[0.2em] text-fuchsia-300">01 / CORPORATE CONVENTION</span>
+                  <span class="text-[9px] font-bold uppercase tracking-[0.18em] text-fuchsia-300">01 / CORPORATE CONVENTION</span>
                   <span class="inline-flex items-center gap-1.5 text-[9px] text-emerald-400 font-semibold">
                     <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                    Verified Ground Delivery
+                    Verified
                   </span>
                 </div>
-                <h3 class="mt-1 text-sm sm:text-base font-bold text-white">Philips National Dealers Convention</h3>
-                <div class="mt-2 flex items-center justify-between border-t border-white/10 pt-2 text-[10px] text-violet-200/70">
+                <h3 class="mt-0.5 text-xs sm:text-sm font-bold text-white">Philips National Dealers Convention</h3>
+                <div class="mt-1 flex items-center justify-between border-t border-white/10 pt-1 text-[9px] text-violet-200/70">
                   <span>Goa, India</span>
                   <span>500+ National Dealers</span>
                 </div>
@@ -252,16 +243,16 @@
             <div class="hero-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0 pointer-events-none" data-slide-index="1">
               <img src="assets/img/work/bombay-dyeing-sales-meet-1.jpg" alt="Bombay Dyeing Annual Sales Meet" width="900" height="675" loading="lazy" decoding="async" class="h-full w-full object-cover">
               <div class="absolute inset-0 bg-gradient-to-t from-[#16142a] via-[#16142a]/30 to-transparent"></div>
-              <div class="absolute bottom-4 left-4 right-4 rounded-2xl border border-white/15 bg-[#16142a]/85 p-4 backdrop-blur-xl">
+              <div class="absolute bottom-3 left-3 right-3 rounded-xl border border-white/15 bg-[#16142a]/85 p-3 backdrop-blur-xl">
                 <div class="flex items-center justify-between">
-                  <span class="text-[9px] font-bold uppercase tracking-[0.2em] text-violet-300">02 / ANNUAL SALES MEET</span>
+                  <span class="text-[9px] font-bold uppercase tracking-[0.18em] text-violet-300">02 / ANNUAL SALES MEET</span>
                   <span class="inline-flex items-center gap-1.5 text-[9px] text-emerald-400 font-semibold">
                     <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                    Leadership Convention
+                    Verified
                   </span>
                 </div>
-                <h3 class="mt-1 text-sm sm:text-base font-bold text-white">Bombay Dyeing Annual Sales Meet</h3>
-                <div class="mt-2 flex items-center justify-between border-t border-white/10 pt-2 text-[10px] text-violet-200/70">
+                <h3 class="mt-0.5 text-xs sm:text-sm font-bold text-white">Bombay Dyeing Annual Sales Meet</h3>
+                <div class="mt-1 flex items-center justify-between border-t border-white/10 pt-1 text-[9px] text-violet-200/70">
                   <span>Mumbai &amp; Pan-India</span>
                   <span>Senior Sales Force</span>
                 </div>
@@ -272,16 +263,16 @@
             <div class="hero-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0 pointer-events-none" data-slide-index="2">
               <img src="assets/img/work/cadbury-shubh-aarambh-1.jpg" alt="Cadbury Shubh Aarambh Activation" width="900" height="675" loading="lazy" decoding="async" class="h-full w-full object-cover">
               <div class="absolute inset-0 bg-gradient-to-t from-[#16142a] via-[#16142a]/30 to-transparent"></div>
-              <div class="absolute bottom-4 left-4 right-4 rounded-2xl border border-white/15 bg-[#16142a]/85 p-4 backdrop-blur-xl">
+              <div class="absolute bottom-3 left-3 right-3 rounded-xl border border-white/15 bg-[#16142a]/85 p-3 backdrop-blur-xl">
                 <div class="flex items-center justify-between">
-                  <span class="text-[9px] font-bold uppercase tracking-[0.2em] text-amber-300">03 / BRAND ACTIVATION</span>
+                  <span class="text-[9px] font-bold uppercase tracking-[0.18em] text-amber-300">03 / BRAND ACTIVATION</span>
                   <span class="inline-flex items-center gap-1.5 text-[9px] text-emerald-400 font-semibold">
                     <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                    Experiential BTL
+                    Verified
                   </span>
                 </div>
-                <h3 class="mt-1 text-sm sm:text-base font-bold text-white">Cadbury Shubh Aarambh Activation</h3>
-                <div class="mt-2 flex items-center justify-between border-t border-white/10 pt-2 text-[10px] text-violet-200/70">
+                <h3 class="mt-0.5 text-xs sm:text-sm font-bold text-white">Cadbury Shubh Aarambh Activation</h3>
+                <div class="mt-1 flex items-center justify-between border-t border-white/10 pt-1 text-[9px] text-violet-200/70">
                   <span>Multi-City Campaign</span>
                   <span>Direct Consumer Engagement</span>
                 </div>
@@ -292,16 +283,16 @@
             <div class="hero-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0 pointer-events-none" data-slide-index="3">
               <img src="assets/img/work/lipton-flash-mob-1.jpg" alt="Lipton Ice Tea Flash Mob Activation" width="900" height="675" loading="lazy" decoding="async" class="h-full w-full object-cover">
               <div class="absolute inset-0 bg-gradient-to-t from-[#16142a] via-[#16142a]/30 to-transparent"></div>
-              <div class="absolute bottom-4 left-4 right-4 rounded-2xl border border-white/15 bg-[#16142a]/85 p-4 backdrop-blur-xl">
+              <div class="absolute bottom-3 left-3 right-3 rounded-xl border border-white/15 bg-[#16142a]/85 p-3 backdrop-blur-xl">
                 <div class="flex items-center justify-between">
-                  <span class="text-[9px] font-bold uppercase tracking-[0.2em] text-cyan-300">04 / HIGH-FOOTFALL STUNT</span>
+                  <span class="text-[9px] font-bold uppercase tracking-[0.18em] text-cyan-300">04 / HIGH-FOOTFALL STUNT</span>
                   <span class="inline-flex items-center gap-1.5 text-[9px] text-emerald-400 font-semibold">
                     <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                    Viral Live Campaign
+                    Verified
                   </span>
                 </div>
-                <h3 class="mt-1 text-sm sm:text-base font-bold text-white">Lipton Ice Tea Flash Mob Activation</h3>
-                <div class="mt-2 flex items-center justify-between border-t border-white/10 pt-2 text-[10px] text-violet-200/70">
+                <h3 class="mt-0.5 text-xs sm:text-sm font-bold text-white">Lipton Ice Tea Flash Mob Activation</h3>
+                <div class="mt-1 flex items-center justify-between border-t border-white/10 pt-1 text-[9px] text-violet-200/70">
                   <span>Premier Metro Malls</span>
                   <span>50,000+ Footfall Reached</span>
                 </div>
@@ -312,16 +303,16 @@
             <div class="hero-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0 pointer-events-none" data-slide-index="4">
               <img src="assets/img/work/samsung-store-launch-1.jpg" alt="Samsung Flagship Store Experience Launch" width="900" height="675" loading="lazy" decoding="async" class="h-full w-full object-cover">
               <div class="absolute inset-0 bg-gradient-to-t from-[#16142a] via-[#16142a]/30 to-transparent"></div>
-              <div class="absolute bottom-4 left-4 right-4 rounded-2xl border border-white/15 bg-[#16142a]/85 p-4 backdrop-blur-xl">
+              <div class="absolute bottom-3 left-3 right-3 rounded-xl border border-white/15 bg-[#16142a]/85 p-3 backdrop-blur-xl">
                 <div class="flex items-center justify-between">
-                  <span class="text-[9px] font-bold uppercase tracking-[0.2em] text-indigo-300">05 / RETAIL LAUNCH</span>
+                  <span class="text-[9px] font-bold uppercase tracking-[0.18em] text-indigo-300">05 / RETAIL LAUNCH</span>
                   <span class="inline-flex items-center gap-1.5 text-[9px] text-emerald-400 font-semibold">
                     <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                    Flagship Store Opening
+                    Verified
                   </span>
                 </div>
-                <h3 class="mt-1 text-sm sm:text-base font-bold text-white">Samsung Flagship Store Experience</h3>
-                <div class="mt-2 flex items-center justify-between border-t border-white/10 pt-2 text-[10px] text-violet-200/70">
+                <h3 class="mt-0.5 text-xs sm:text-sm font-bold text-white">Samsung Flagship Store Experience</h3>
+                <div class="mt-1 flex items-center justify-between border-t border-white/10 pt-1 text-[9px] text-violet-200/70">
                   <span>Metro Retail Hub</span>
                   <span>VIP Experience &amp; Launch</span>
                 </div>
@@ -329,43 +320,19 @@
             </div>
 
             <!-- Top Overlay: Slider Progress Dots & Slide Counter -->
-            <div class="absolute top-4 left-4 right-4 z-20 flex items-center justify-between">
+            <div class="absolute top-3 left-3 right-3 z-20 flex items-center justify-between">
               <div class="flex items-center gap-1.5">
-                <button type="button" class="hero-dot active h-2 w-7 rounded-full bg-white transition-all duration-300" data-to-slide="0" aria-label="Go to slide 1"></button>
-                <button type="button" class="hero-dot h-2 w-2 rounded-full bg-white/40 transition-all duration-300 hover:bg-white/70" data-to-slide="1" aria-label="Go to slide 2"></button>
-                <button type="button" class="hero-dot h-2 w-2 rounded-full bg-white/40 transition-all duration-300 hover:bg-white/70" data-to-slide="2" aria-label="Go to slide 3"></button>
-                <button type="button" class="hero-dot h-2 w-2 rounded-full bg-white/40 transition-all duration-300 hover:bg-white/70" data-to-slide="3" aria-label="Go to slide 4"></button>
-                <button type="button" class="hero-dot h-2 w-2 rounded-full bg-white/40 transition-all duration-300 hover:bg-white/70" data-to-slide="4" aria-label="Go to slide 5"></button>
+                <button type="button" class="hero-dot active h-1.5 w-6 rounded-full bg-white transition-all duration-300" data-to-slide="0" aria-label="Go to slide 1"></button>
+                <button type="button" class="hero-dot h-1.5 w-1.5 rounded-full bg-white/40 transition-all duration-300 hover:bg-white/70" data-to-slide="1" aria-label="Go to slide 2"></button>
+                <button type="button" class="hero-dot h-1.5 w-1.5 rounded-full bg-white/40 transition-all duration-300 hover:bg-white/70" data-to-slide="2" aria-label="Go to slide 3"></button>
+                <button type="button" class="hero-dot h-1.5 w-1.5 rounded-full bg-white/40 transition-all duration-300 hover:bg-white/70" data-to-slide="3" aria-label="Go to slide 4"></button>
+                <button type="button" class="hero-dot h-1.5 w-1.5 rounded-full bg-white/40 transition-all duration-300 hover:bg-white/70" data-to-slide="4" aria-label="Go to slide 5"></button>
               </div>
-              <span id="heroSlideCounter" class="rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[10px] font-bold tracking-widest text-white backdrop-blur-md">01 / 05</span>
+              <span id="heroSlideCounter" class="rounded-full border border-white/20 bg-black/50 px-2.5 py-0.5 text-[9px] font-bold tracking-widest text-white backdrop-blur-md">01 / 05</span>
             </div>
 
           </div>
 
-        </div>
-
-        <!-- Floating Satellite Card 1 (Top-Right): Cadbury Brand Activation -->
-        <div class="hero-floating-card-1 glass-card absolute -top-6 -right-4 sm:-top-8 sm:-right-6 hidden sm:flex items-center gap-3.5 rounded-2xl p-3 border border-white/15 shadow-2xl backdrop-blur-xl">
-          <div class="h-12 w-12 overflow-hidden rounded-xl border border-white/10 shrink-0">
-            <img src="assets/img/work/cadbury-shubh-aarambh-1.jpg" alt="Cadbury Shubh Aarambh Activation" width="100" height="100" class="h-full w-full object-cover">
-          </div>
-          <div>
-            <div class="text-[8px] font-bold uppercase tracking-[0.2em] text-violet-300">BTL EXPERIENTIAL</div>
-            <div class="text-xs font-bold text-white">Cadbury Shubh Aarambh</div>
-            <div class="text-[9px] text-slate-400">Consumer Activation</div>
-          </div>
-        </div>
-
-        <!-- Floating Satellite Card 2 (Bottom-Left): 15-Year Metric Badge -->
-        <div class="hero-floating-card-2 glass-card absolute -bottom-6 -left-4 sm:-bottom-8 sm:-left-6 flex items-center gap-3.5 rounded-2xl p-3.5 sm:p-4 border border-violet-500/30 bg-[#16142a]/95 shadow-2xl backdrop-blur-xl">
-          <div class="flex h-11 w-11 sm:h-12 sm:w-12 items-center justify-center rounded-xl bg-gradient-to-br from-violet-600 to-fuchsia-600 text-white shadow-lg shrink-0">
-            <span class="text-xl sm:text-2xl font-black">15</span>
-          </div>
-          <div>
-            <div class="text-[8px] font-bold uppercase tracking-[0.2em] text-fuchsia-300">ESTABLISHED TRACK RECORD</div>
-            <div class="text-xs sm:text-sm font-bold text-white">100% In-House Execution</div>
-            <div class="text-[9px] text-violet-300/70">Mumbai &amp; 50+ Cities</div>
-          </div>
         </div>
 
       </div>
@@ -373,32 +340,28 @@
     </div>
 
     <!-- =====================================================
-         ENTERPRISE 4-METRIC STRIP
+         CONCISE ENTERPRISE 4-METRIC STRIP (Fits in Viewport)
     ====================================================== -->
-    <div class="mt-14 sm:mt-16 border-t border-white/10 pt-8 sm:pt-10">
-      <div class="grid grid-cols-2 gap-4 sm:gap-6 sm:grid-cols-4 lg:gap-8">
-        <div class="glass-card rounded-2xl p-5 sm:p-6 border border-white/10 hover:border-violet-400/40 transition duration-300">
-          <div class="text-3xl sm:text-4xl font-extrabold text-white">15+</div>
-          <div class="mt-1 text-[10px] sm:text-xs font-bold uppercase tracking-wider text-fuchsia-300">Years Experience</div>
-          <p class="mt-2 text-xs text-slate-400 leading-normal hidden sm:block">Proven track record across leading Indian &amp; global enterprises.</p>
+    <div class="mt-6 sm:mt-8 border-t border-white/10 pt-3.5 sm:pt-4">
+      <div class="grid grid-cols-2 gap-2.5 sm:gap-4 sm:grid-cols-4">
+        <div class="rounded-xl border border-white/10 bg-white/[0.04] px-3.5 py-2.5 sm:px-4 sm:py-3 backdrop-blur-md transition-colors hover:border-violet-400/30">
+          <div class="text-xl sm:text-2xl font-extrabold text-white">15+</div>
+          <div class="text-[10px] sm:text-[11px] font-semibold text-fuchsia-300">Years Experience</div>
         </div>
 
-        <div class="glass-card rounded-2xl p-5 sm:p-6 border border-white/10 hover:border-violet-400/40 transition duration-300">
-          <div class="text-3xl sm:text-4xl font-extrabold text-white">500+</div>
-          <div class="mt-1 text-[10px] sm:text-xs font-bold uppercase tracking-wider text-violet-300">Events Delivered</div>
-          <p class="mt-2 text-xs text-slate-400 leading-normal hidden sm:block">Conventions, dealer meets, launches, and retail rollouts.</p>
+        <div class="rounded-xl border border-white/10 bg-white/[0.04] px-3.5 py-2.5 sm:px-4 sm:py-3 backdrop-blur-md transition-colors hover:border-violet-400/30">
+          <div class="text-xl sm:text-2xl font-extrabold text-white">500+</div>
+          <div class="text-[10px] sm:text-[11px] font-semibold text-violet-300">Events Delivered</div>
         </div>
 
-        <div class="glass-card rounded-2xl p-5 sm:p-6 border border-white/10 hover:border-violet-400/40 transition duration-300">
-          <div class="text-3xl sm:text-4xl font-extrabold text-white">50+</div>
-          <div class="mt-1 text-[10px] sm:text-xs font-bold uppercase tracking-wider text-violet-300">Cities Activated</div>
-          <p class="mt-2 text-xs text-slate-400 leading-normal hidden sm:block">Pan-India on-ground production and operational network.</p>
+        <div class="rounded-xl border border-white/10 bg-white/[0.04] px-3.5 py-2.5 sm:px-4 sm:py-3 backdrop-blur-md transition-colors hover:border-violet-400/30">
+          <div class="text-xl sm:text-2xl font-extrabold text-white">50+</div>
+          <div class="text-[10px] sm:text-[11px] font-semibold text-violet-300">Cities Activated</div>
         </div>
 
-        <div class="glass-card rounded-2xl p-5 sm:p-6 border border-white/10 hover:border-violet-400/40 transition duration-300">
-          <div class="text-3xl sm:text-4xl font-extrabold text-white">100%</div>
-          <div class="mt-1 text-[10px] sm:text-xs font-bold uppercase tracking-wider text-fuchsia-300">On-Ground Control</div>
-          <p class="mt-2 text-xs text-slate-400 leading-normal hidden sm:block">Direct execution accountability without vendor delegation.</p>
+        <div class="rounded-xl border border-white/10 bg-white/[0.04] px-3.5 py-2.5 sm:px-4 sm:py-3 backdrop-blur-md transition-colors hover:border-violet-400/30">
+          <div class="text-xl sm:text-2xl font-extrabold text-white">100%</div>
+          <div class="text-[10px] sm:text-[11px] font-semibold text-fuchsia-300">On-Ground Control</div>
         </div>
       </div>
     </div>
@@ -436,11 +399,11 @@
 
     dots.forEach((d, i) => {
       if (i === current) {
-        d.classList.add('active', 'w-7', 'bg-white');
-        d.classList.remove('w-2', 'bg-white/40');
+        d.classList.add('active', 'w-6', 'bg-white');
+        d.classList.remove('w-1.5', 'bg-white/40');
       } else {
-        d.classList.remove('active', 'w-7', 'bg-white');
-        d.classList.add('w-2', 'bg-white/40');
+        d.classList.remove('active', 'w-6', 'bg-white');
+        d.classList.add('w-1.5', 'bg-white/40');
       }
     });
 
@@ -481,7 +444,7 @@
      ORGANIC MOTION SYSTEM & INTER FONT STYLES
 ========================================================== -->
 <style>
-  /* Inter Font from escanav.com */
+  /* Inter Font */
   #hero,
   #hero * {
     font-family: Inter, "Segoe UI", Arial, sans-serif !important;
@@ -568,8 +531,8 @@
   /* Organic Ring Halo */
   .hero-organic-ring {
     position: absolute;
-    inset: -12px;
-    border-radius: 2.8rem 1.5rem 2.8rem 1.5rem;
+    inset: -8px;
+    border-radius: 2.2rem 1.2rem 2.2rem 1.2rem;
     border: 1px solid rgba(168, 85, 247, 0.25);
     transform: rotate(1deg);
     animation: heroRingGlow 6s ease-in-out infinite alternate;
@@ -586,48 +549,18 @@
     }
   }
 
-  /* Floating Satellite Cards */
-  .hero-floating-card-1 {
-    animation: heroFloatCard 8s ease-in-out infinite;
-  }
-
-  .hero-floating-card-2 {
-    animation: heroFloatCardReverse 9s ease-in-out infinite;
-  }
-
-  @keyframes heroFloatCard {
-    0%, 100% {
-      transform: translateY(0);
-    }
-    50% {
-      transform: translateY(-8px);
-    }
-  }
-
-  @keyframes heroFloatCardReverse {
-    0%, 100% {
-      transform: translateY(0);
-    }
-    50% {
-      transform: translateY(7px);
-    }
-  }
-
   @media (prefers-reduced-motion: reduce) {
     .hero-organic-blob,
     .hero-contour-line,
-    .hero-organic-ring,
-    .hero-floating-card-1,
-    .hero-floating-card-2 {
+    .hero-organic-ring {
       animation: none !important;
     }
   }
 </style>
 
 <!-- WHAT TRENDZ DOES -->
-<section class="relative overflow-hidden bg-white py-20 sm:py-24 lg:py-28">
+<!--<section class="relative overflow-hidden bg-white py-20 sm:py-24 lg:py-28">
 
-    <!-- Ambient background -->
     <div class="pointer-events-none absolute inset-0">
         <div class="absolute -left-32 top-20 h-96 w-96 rounded-full bg-purple-100/50 blur-3xl"></div>
         <div class="absolute -right-32 bottom-10 h-96 w-96 rounded-full bg-indigo-100/40 blur-3xl"></div>
@@ -639,7 +572,6 @@
 
     <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
-        <!-- Header -->
         <div class="mx-auto mb-14 max-w-4xl text-center">
 
             <span class="inline-flex items-center gap-2 rounded-full border border-purple-200
@@ -662,10 +594,8 @@
             </p>
         </div>
 
-        <!-- Capability Cards -->
         <div class="grid gap-6 lg:grid-cols-3">
 
-            <!-- CORPORATE -->
             <article class="group relative min-h-[470px] overflow-hidden rounded-[2rem]
                             border border-indigo-100 bg-indigo-950 shadow-xl
                             shadow-indigo-100/40 transition-all duration-700
@@ -731,8 +661,6 @@
                 </div>
             </article>
 
-
-            <!-- BTL -->
             <article class="group relative min-h-[470px] overflow-hidden rounded-[2rem]
                             border border-fuchsia-100 bg-fuchsia-950 shadow-xl
                             shadow-fuchsia-100/40 transition-all duration-700
@@ -799,8 +727,6 @@
                 </div>
             </article>
 
-
-            <!-- RETAIL -->
             <article class="group relative min-h-[470px] overflow-hidden rounded-[2rem]
                             border border-emerald-100 bg-emerald-950 shadow-xl
                             shadow-emerald-100/40 transition-all duration-700
@@ -869,7 +795,7 @@
 
         </div>
 
-        <!-- Bottom statement -->
+
         <div class="mt-8 flex flex-col items-center justify-between gap-4 rounded-2xl
                     border border-slate-200 bg-slate-50/80 px-6 py-5 text-center
                     sm:flex-row sm:text-left">
@@ -893,7 +819,7 @@
         </div>
 
     </div>
-</section>
+</section>-->
 
 <script>
     if (window.lucide) {
@@ -907,25 +833,15 @@
      WHY TRENDZ EVENTZ — ORGANIC MOTION SYSTEM
 ========================================================= -->
 
-<section id="why-trendz"
+<!--<section id="why-trendz"
          class="trendz-why relative overflow-hidden bg-[#24113f]
                 py-20 sm:py-24 lg:py-28">
 
-    <!-- =====================================================
-         ORGANIC ATMOSPHERE
-    ====================================================== -->
-
     <div class="pointer-events-none absolute inset-0 overflow-hidden">
-
-        <!-- Floating blobs -->
         <div class="why-blob why-blob-1"></div>
         <div class="why-blob why-blob-2"></div>
         <div class="why-blob why-blob-3"></div>
-
-        <!-- Fine organic grid -->
         <div class="why-grid"></div>
-
-        <!-- Animated contour -->
         <svg class="why-contour absolute left-[-10%] top-[18%]
                     h-[600px] w-[700px] opacity-[0.12]"
              viewBox="0 0 700 600"
@@ -944,8 +860,6 @@
                      C540 380 620 330 700 210"/>
 
         </svg>
-
-        <!-- Shooting particle -->
         <span class="why-particle particle-1"></span>
         <span class="why-particle particle-2"></span>
         <span class="why-particle particle-3"></span>
@@ -954,12 +868,6 @@
 
 
     <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-
-
-        <!-- =================================================
-             HEADER
-        ================================================== -->
-
         <div class="why-reveal max-w-4xl">
 
             <div class="flex flex-wrap items-center gap-4">
@@ -1013,15 +921,7 @@
 
         </div>
 
-
-        <!-- =================================================
-             CAPABILITY CARDS
-        ================================================== -->
-
         <div class="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-
-
-            <!-- CARD 01 -->
             <article class="why-card why-reveal"
                      data-index="1">
 
@@ -1062,13 +962,10 @@
 
                 </div>
 
-                <!-- animated bottom line -->
                 <span class="why-card-line bg-violet-400"></span>
 
             </article>
 
-
-            <!-- CARD 02 -->
             <article class="why-card why-reveal"
                      data-index="2">
 
@@ -1112,9 +1009,6 @@
                 <span class="why-card-line bg-fuchsia-400"></span>
 
             </article>
-
-
-            <!-- CARD 03 -->
             <article class="why-card why-reveal"
                      data-index="3">
 
@@ -1158,9 +1052,6 @@
                 <span class="why-card-line bg-cyan-400"></span>
 
             </article>
-
-
-            <!-- CARD 04 -->
             <article class="why-card why-reveal"
                      data-index="4">
 
@@ -1206,11 +1097,6 @@
             </article>
 
         </div>
-
-
-        <!-- =================================================
-             BOTTOM STATEMENT
-        ================================================== -->
 
         <div class="why-bottom why-reveal">
 
@@ -1264,7 +1150,7 @@
 
     </div>
 
-</section>
+</section> -->
 
 
 <!-- =========================================================
@@ -2112,11 +1998,10 @@ document.addEventListener("DOMContentLoaded", () => {
      TRENDZ — SIX CAPABILITIES / ORGANIC EDITORIAL GRID
 ========================================================= -->
 
-<section id="capabilities"
+<!--<section id="capabilities"
          class="capabilities-section relative overflow-hidden
                 bg-[#24113f] py-20 sm:py-24 lg:py-32">
 
-    <!-- BACKGROUND ATMOSPHERE -->
     <div class="pointer-events-none absolute inset-0 overflow-hidden">
 
         <div class="cap-blob cap-blob-1"></div>
@@ -2143,10 +2028,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-
-        <!-- =================================================
-             HEADER
-        ================================================== -->
 
         <div class="cap-reveal mb-14 flex flex-col gap-7
                     md:flex-row md:items-end md:justify-between">
@@ -2215,17 +2096,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         </div>
 
-
-        <!-- =================================================
-             CAPABILITY GRID
-        ================================================== -->
-
         <div class="grid gap-5 lg:grid-cols-12">
-
-
-            <!-- =================================================
-                 CARD 01 — FEATURED
-            ================================================== -->
 
             <article class="cap-card cap-featured cap-reveal
                             lg:col-span-7">
@@ -2297,11 +2168,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
             </article>
 
-
-            <!-- =================================================
-                 CARD 02
-            ================================================== -->
-
             <article class="cap-card cap-reveal lg:col-span-5">
 
                 <div class="cap-image-wrap">
@@ -2370,11 +2236,6 @@ document.addEventListener("DOMContentLoaded", () => {
                 </div>
 
             </article>
-
-
-            <!-- =================================================
-                 CARD 03
-            ================================================== -->
 
             <article class="cap-card cap-reveal lg:col-span-4">
 
@@ -2445,11 +2306,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
             </article>
 
-
-            <!-- =================================================
-                 CARD 04
-            ================================================== -->
-
             <article class="cap-card cap-reveal lg:col-span-4">
 
                 <div class="cap-image-wrap">
@@ -2519,11 +2375,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
             </article>
 
-
-            <!-- =================================================
-                 CARD 05
-            ================================================== -->
-
             <article class="cap-card cap-reveal lg:col-span-4">
 
                 <div class="cap-image-wrap">
@@ -2592,11 +2443,6 @@ document.addEventListener("DOMContentLoaded", () => {
                 </div>
 
             </article>
-
-
-            <!-- =================================================
-                 CARD 06
-            ================================================== -->
 
             <article class="cap-card cap-reveal lg:col-span-8">
 
@@ -2670,7 +2516,7 @@ document.addEventListener("DOMContentLoaded", () => {
         </div>
 
     </div>
-</section>
+</section>-->
 
 
 <style>
@@ -3753,7 +3599,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
         <!-- Bottom statement -->
-        <div class="exec-bottom exec-reveal">
+        <!--<div class="exec-bottom exec-reveal">
 
             <div class="exec-bottom-mark">
                 <span></span>
@@ -3773,7 +3619,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 <span>Multi-City Execution</span>
             </div>
 
-        </div>
+        </div>-->
 
     </div>
 </section>
@@ -7661,7 +7507,7 @@ document.addEventListener("DOMContentLoaded", () => {
         <h3 class="mb-5 text-[10px] font-extrabold uppercase tracking-[.22em] text-white">Leadership & Scale</h3>
 
         <div class="border-l border-violet-300/20 pl-4">
-          <strong class="block text-sm font-extrabold text-white">Bharat Jadhav</strong>
+          <strong class="block text-sm font-extrabold text-white">Bharat Jadav</strong>
           <span class="mt-1 block text-[10px] font-bold text-violet-300">Founder & Managing Director</span>
         </div>
 

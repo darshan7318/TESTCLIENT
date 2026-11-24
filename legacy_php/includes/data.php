@@ -523,10 +523,10 @@ const APPROACH_DATA = [
 
 // 6. Leadership & Founder Profile
 const FOUNDER_DATA = [
-    'name' => 'Bharat Jadhav',
+    'name' => 'Bharat Jadav',
     'title' => 'Founder & Managing Director',
     'statement' => 'Great events do not happen by chance. They happen when audacious creative meets relentless execution discipline.',
-    'bio' => 'With over 15 years leading Trendz Eventz, Bharat Jadhav has spearheaded more than 500 high-stakes corporate productions, multi-city dealer tours, and complex retail rollouts across India. Under his leadership, Trendz provides enterprise brands with a single point of accountability from initial ideation to on-ground execution.',
+    'bio' => 'With over 15 years leading Trendz Eventz, Bharat Jadav has spearheaded more than 500 high-stakes corporate productions, multi-city dealer tours, and complex retail rollouts across India. Under his leadership, Trendz provides enterprise brands with a single point of accountability from initial ideation to on-ground execution.',
     'signature_image' => 'assets/img/brand/founder-signature.png',
     'location' => 'Mumbai, India'
 ];

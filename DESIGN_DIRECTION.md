@@ -98,7 +98,7 @@ The typography marries corporate authority with bespoke editorial confidence:
 | **Overdone unreadable glassmorphism** | Solid charcoal card backgrounds (`#14141A`) with subtle 1px border contrast for pristine readability. |
 | **Meaningless generic vector icons** | Authentic client event photography, verified scale badges, and explicit textual capability tags. |
 | **Generic "Why Choose Us" 3x2 icon grids** | Narrative "Execution System" detailing the 5-step operating process (Understand → Ideate → Plan → Execute → Report). |
-| **Fake testimonials with stock headshots** | Verified client quotes and authentic leadership statements by Founder & MD Bharat Jadhav. |
+| **Fake testimonials with stock headshots** | Verified client quotes and authentic leadership statements by Founder & MD Bharat Jadav. |
 | **Endless repetitive card templates** | Visually differentiated service blocks (staggered layouts, capability lists, featured case studies). |
 | **Senseless bouncy hover animations** | Crisp, disciplined 200ms ease-out transitions and subtle magnetic CTA feedback. |
 
@@ -130,7 +130,7 @@ The typography marries corporate authority with bespoke editorial confidence:
    - Editorial project cards displaying client name, event scope, scale tag, and authentic photography.
 
 6. **Founder Block:**
-   - Editorial executive profile of Bharat Jadhav, highlighting the core operating philosophy: *"Great events do not happen by chance. They happen when audacious creative meets relentless execution discipline."*
+   - Editorial executive profile of Bharat Jadav, highlighting the core operating philosophy: *"Great events do not happen by chance. They happen when audacious creative meets relentless execution discipline."*
 
 7. **RFP & Inquiry Experience:**
    - High-credibility corporate inquiry form with service checkboxes, project parameters, phone verification, and anti-spam protection.

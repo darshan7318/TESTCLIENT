@@ -8,7 +8,7 @@
 ---
 
 ### 1. Executive Summary & Audit Mandate
-Trendz Eventz is an experiential marketing and corporate event management agency headquartered in Mumbai, Maharashtra, founded and led by Bharat Jadhav (Founder & Managing Director). The company operates nationally across India, delivering large-scale corporate events, BTL activations, retail branding rollouts, and multi-city launch tours for Fortune 500 and leading national enterprises (including Samsung, Philips, TVS Tyres, Lipton, Cadbury, Bombay Dyeing, Maruti Driving School, and Vitra).
+Trendz Eventz is an experiential marketing and corporate event management agency headquartered in Mumbai, Maharashtra, founded and led by Bharat Jadav (Founder & Managing Director). The company operates nationally across India, delivering large-scale corporate events, BTL activations, retail branding rollouts, and multi-city launch tours for Fortune 500 and leading national enterprises (including Samsung, Philips, TVS Tyres, Lipton, Cadbury, Bombay Dyeing, Maruti Driving School, and Vitra).
 
 This audit establishes the baseline environment, inventories all verified physical and digital assets discovered within `/CLIENTDOCS/`, confirms local server and runtime environments, maps security constraints, and formalizes the technical and creative decisions required to build a corporate-grade web presence without relying on costly third-party infrastructure.
 
@@ -52,7 +52,7 @@ The local knowledge base in `CLIENTDOCS/` was scanned recursively. The directory
    - `TRENDZ - ICON ANIMATION.mp4` (2.6 MB): Authentic animated logo sequence demonstrating the dynamic "Z" brand symbol.
    - `TRENDZ EVENTZ - LOGO MEANING.jpg`: Official brand symbolism guide defining the geometric intersection of "Audacious Creative" and "Disciplined Execution".
 4. `CLIENTDOCS/Trendz Eventz/E-SIGNATURE/` & `MAIL SIGNATURE/`
-   - Bharat Jadhav's corporate e-signatures and credentials.
+   - Bharat Jadav's corporate e-signatures and credentials.
 5. `CLIENTDOCS/Trendz Eventz/VC/`
    - Official business cards (`BHARAT/FRONT.jpg` and `BACK.jpg`) confirming executive title: **Founder & Managing Director**.
 

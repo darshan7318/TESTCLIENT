@@ -215,7 +215,7 @@ about_body = about_body.replace('index.php', 'index.html')
 about_html = (
     render_header('about',
                   'About Us | Trendz Eventz — 15+ Years Experiential Agency Mumbai',
-                  'Discover Trendz Eventz: Founded by Bharat Jadhav, we combine audacious creative with relentless execution discipline across 500+ corporate productions.',
+                  'Discover Trendz Eventz: Founded by Bharat Jadav, we combine audacious creative with relentless execution discipline across 500+ corporate productions.',
                   'https://trendzeventz.com/about.html') +
     about_body +
     render_footer()
@@ -393,7 +393,7 @@ form_replacement = '''
                                 <h2 class="tz-success-title">Your Event Brief Has Been Logged.</h2>
                                 <p class="tz-success-copy">
                                     Thank you for contacting Trendz Eventz. Your brief has been transmitted directly
-                                    to Bharat Jadhav (Founder & Managing Director) and our senior production leads. We will
+                                    to Bharat Jadav (Founder & Managing Director) and our senior production leads. We will
                                     review your parameters and respond within 24 business hours.
                                 </p>
                                 <a href="index.html" class="tz-success-action">
@@ -664,7 +664,7 @@ contact_body = contact_body.replace('services.php', 'services.html')
 contact_html = (
     render_header('contact',
                   'Request a Proposal | Trendz Eventz — Contact Mumbai Experiential Agency',
-                  'Initiate your event or activation brief with Trendz Eventz. Connect directly with Bharat Jadhav and our executive production leadership in Mumbai.',
+                  'Initiate your event or activation brief with Trendz Eventz. Connect directly with Bharat Jadav and our executive production leadership in Mumbai.',
                   'https://trendzeventz.com/contact.html') +
     contact_body +
     contact_script +

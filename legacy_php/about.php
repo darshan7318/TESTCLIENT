@@ -7,7 +7,7 @@
 
 $current_page = 'about';
 $page_title = 'About Us | Trendz Eventz — 15+ Years Experiential Agency Mumbai';
-$page_desc = 'Discover Trendz Eventz: Founded by Bharat Jadhav, we combine audacious creative with relentless execution discipline across 500+ corporate productions.';
+$page_desc = 'Discover Trendz Eventz: Founded by Bharat Jadav, we combine audacious creative with relentless execution discipline across 500+ corporate productions.';
 
 include __DIR__ . '/includes/header.php';
 ?>
@@ -1684,7 +1684,7 @@ include __DIR__ . '/includes/header.php';
 
                     <img
                         src="assets/img/brand/bharat-jadhav.jpg"
-                        alt="Bharat Jadhav, Founder and Managing Director of Trendz Eventz"
+                        alt="Bharat Jadav, Founder and Managing Director of Trendz Eventz"
                         loading="lazy"
                     >
 
@@ -1704,7 +1704,7 @@ include __DIR__ . '/includes/header.php';
                     </blockquote>
 
                     <div class="tz-founder-name">
-                        Bharat Jadhav
+                        Bharat Jadav
                     </div>
 
                     <div class="tz-founder-role">
@@ -1713,7 +1713,7 @@ include __DIR__ . '/includes/header.php';
 
                     <img
                         src="assets/img/brand/founder-signature.png"
-                        alt="Bharat Jadhav signature"
+                        alt="Bharat Jadav signature"
                         class="tz-signature"
                         loading="lazy"
                     >

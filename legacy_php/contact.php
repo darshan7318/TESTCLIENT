@@ -7,7 +7,7 @@
 
 $current_page = 'contact';
 $page_title = 'Request a Proposal | Trendz Eventz — Contact Mumbai Experiential Agency';
-$page_desc = 'Initiate your event or activation brief with Trendz Eventz. Connect directly with Bharat Jadhav and our executive production leadership in Mumbai.';
+$page_desc = 'Initiate your event or activation brief with Trendz Eventz. Connect directly with Bharat Jadav and our executive production leadership in Mumbai.';
 
 $submitted = false;
 $error = '';
@@ -1538,7 +1538,7 @@ include __DIR__ . '/includes/header.php';
                         </h2>
 
                         <p class="tz-info-description">
-                            Connect directly with Bharat Jadhav and our senior
+                            Connect directly with Bharat Jadav and our senior
                             production leads. Every corporate brief receives
                             rigorous technical evaluation and rapid turnaround.
                         </p>
@@ -1700,7 +1700,7 @@ include __DIR__ . '/includes/header.php';
                             <div class="tz-trust-item">
                                 <i data-lucide="user-check" class="w-4 h-4"></i>
                                 <span>
-                                    Direct Leadership Oversight (Bharat Jadhav)
+                                    Direct Leadership Oversight (Bharat Jadav)
                                 </span>
                             </div>
 
@@ -1752,7 +1752,7 @@ include __DIR__ . '/includes/header.php';
                                     <p class="tz-success-copy">
                                         Thank you for contacting Trendz Eventz.
                                         Your brief has been transmitted directly
-                                        to Bharat Jadhav (Founder & Managing Director)
+                                        to Bharat Jadav (Founder & Managing Director)
                                         and our senior production leads. We will
                                         review your parameters and respond within
                                         24 business hours.

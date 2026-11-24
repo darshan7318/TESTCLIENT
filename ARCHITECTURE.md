@@ -130,7 +130,7 @@ Inquiries submitted through `/contact.php` follow a rigorous verification pipeli
 Every page dynamically computes:
 1. **Metadata:** Canonical URL, unique title tag (`<Page Title> | Trendz Eventz — Mumbai`), high-converting description, OpenGraph tags, Twitter Card tags.
 2. **Schema.org JSON-LD:**
-   - Global: `Organization` & `LocalBusiness` (Corporate Event Agency, Mumbai, contact points, founder Bharat Jadhav).
+   - Global: `Organization` & `LocalBusiness` (Corporate Event Agency, Mumbai, contact points, founder Bharat Jadav).
    - Work / Case Studies: `CreativeWork` & `Event` schemas documenting actual brand activations.
    - Services: `Service` schema defining B2B event management capabilities.
    - Breadcrumbs: `BreadcrumbList` schema on all secondary pages.

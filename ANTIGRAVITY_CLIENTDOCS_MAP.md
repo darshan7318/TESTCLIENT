@@ -20,7 +20,7 @@ CLIENTDOCS
 │   ├── CLIENTS/                               (13 High-Resolution Client Brand Logos)
 │   ├── COMPANY LOGO/                          (Primary Vector & Raster Logos, Animated Icon, Color Symbolism)
 │   ├── E-SIGNATURE/ & MAIL SIGNATURE/         (Official Executive Signatures & Titles)
-│   └── VC/                                    (Bharat Jadhav Visiting Cards & Mockups)
+│   └── VC/                                    (Bharat Jadav Visiting Cards & Mockups)
 ```
 
 ---
@@ -34,7 +34,7 @@ To adhere strictly to the **Anti-AI-Slop Law** and **Truth Protocol**, every pie
    - **Entity Name:** Trendz Eventz
    - **Tagline / Positioning:** Meaningful experiences. Measurable momentum.
    - **Headquarters / Base:** Mumbai, Maharashtra, India.
-   - **Founder & Leadership:** Bharat Jadhav, Founder & Managing Director.
+   - **Founder & Leadership:** Bharat Jadav, Founder & Managing Director.
    - **Founder Statement:** *"Great events do not happen by chance. They happen when audacious creative meets relentless execution discipline."*
    - **Primary Channels:** Email: `sapna@trendzeventz.com`, Phone: `+91 9811599516`.
    - **Social Channel:** Instagram: `@trendz_eventz`.
@@ -113,6 +113,6 @@ To adhere strictly to the **Anti-AI-Slop Law** and **Truth Protocol**, every pie
 | **6-Pillar Services** | Home, Services | Service Matrix (`ServiceCard`) | Distinctive layouts per service; no identical repeating cards; includes capabilities tags. |
 | **5-Step Approach System** | Home, About | Execution System (`ProcessStep`) | Linear progression showing Understand → Ideate → Plan → Execute → Report. |
 | **12 Case Studies & Imagery** | Home, Work, Case Study | Work Explorer & Case Study Details | Filterable portfolio (Corporate, Experiential, Retail, Launches, Activations) + comprehensive case study views. |
-| **Founder Bharat Jadhav & Quote** | Home, About | Founder Signature Block (`FounderBlock`) | Executive portrait/signature graphic, philosophy quote, leadership credentials. |
+| **Founder Bharat Jadav & Quote** | Home, About | Founder Signature Block (`FounderBlock`) | Executive portrait/signature graphic, philosophy quote, leadership credentials. |
 | **RFP & Inquiry Channels** | Home, Contact | RFP Contact Experience (`ContactForm`) | Multi-select requirement tags, CSRF protection, secure server validation. |
 

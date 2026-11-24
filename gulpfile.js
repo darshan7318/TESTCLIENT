@@ -35,7 +35,7 @@ const paths = {
     jsDest: 'dist/assets/js',
     css: ['assets/css/about.css', 'assets/css/footer.css'],
     cssDest: 'dist/assets/css',
-    meta: ['robots.txt', 'sitemap.xml', '_redirects', '_headers'],
+    meta: ['robots.txt', 'sitemap.xml', '_redirects', '_headers', 'netlify.toml'],
     metaDest: 'dist'
   }
 };

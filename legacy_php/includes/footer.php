@@ -134,7 +134,7 @@
         <h3 class="mb-5 text-[10px] font-extrabold uppercase tracking-[.22em] text-white">Leadership & Scale</h3>
 
         <div class="border-l border-violet-300/20 pl-4">
-          <strong class="block text-sm font-extrabold text-white">Bharat Jadhav</strong>
+          <strong class="block text-sm font-extrabold text-white">Bharat Jadav</strong>
           <span class="mt-1 block text-[10px] font-bold text-violet-300">Founder & Managing Director</span>
         </div>
 

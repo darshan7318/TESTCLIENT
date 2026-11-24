@@ -75,7 +75,7 @@
 - **Infinite Marquee:** Seamless CSS keyframe ticker with linear movement, masked on left and right edges with linear opacity gradients to eliminate hard edges.
 
 #### E. Founder Leadership Block (`.founder-card`)
-- **Executive Profile:** Large italicized leadership statement by Bharat Jadhav with purple accent border.
+- **Executive Profile:** Large italicized leadership statement by Bharat Jadav with purple accent border.
 - **Personal Stature:** Official digitized signature image (`founder-signature.png`), corporate credentials, and 3 high-impact verified proof badges.
 
 #### F. RFP Contact Experience (`.contact-form`)

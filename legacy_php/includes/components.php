@@ -177,7 +177,7 @@ function render_founder_block(array $founder): string {
                         <p class="founder-card__location">' . h($founder['location']) . '</p>
                     </div>
                     <div class="founder-card__signature">
-                        <img src="' . h(asset($founder['signature_image'])) . '" alt="Bharat Jadhav Signature" loading="lazy" class="founder-card__sig-img" width="160" height="60">
+                        <img src="' . h(asset($founder['signature_image'])) . '" alt="Bharat Jadav Signature" loading="lazy" class="founder-card__sig-img" width="160" height="60">
                     </div>
                 </div>
             </div>
@@ -359,7 +359,7 @@ function render_contact_form(string $csrf_token, array $errors = [], array $data
             </button>
             <p class="form-privacy-note">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
-                Strict enterprise privacy. Your brief is reviewed directly by Bharat Jadhav and senior production leads.
+                Strict enterprise privacy. Your brief is reviewed directly by Bharat Jadav and senior production leads.
             </p>
         </div>
     </form>';

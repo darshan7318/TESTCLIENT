@@ -16,7 +16,7 @@
 | **PHP Weight** | Minimal PHP, static-first markup | **PASS** | Simple header/footer includes; direct readable HTML. |
 | **Architecture** | Separation of concerns, thin pages, modular structure | **PASS** | Fast, clean, static-first structure. |
 | **Business** | Buyer journey, clear B2B conversion paths | **PASS** | Executive corporate positioning tailored for enterprise marketing leads. |
-| **Brand** | Purple identity, Bharat Jadhav founder presence | **PASS** | Signature Trendz purple CTAs, badges, and verified credentials. |
+| **Brand** | Purple identity, Bharat Jadav founder presence | **PASS** | Signature Trendz purple CTAs, badges, and verified credentials. |
 | **UX** | Intuitive navigation, clear page hierarchy, portfolio filtering | **PASS** | 6-item primary navigation, responsive tabs, mobile menu. |
 | **UI** | Consistent DaisyUI components, clean typography | **PASS** | Inter + Plus Jakarta Sans + Syne typography; clean cards and badges. |
 | **Responsive** | Explicit support for 320px up to 1440px+ | **PASS** | Fully responsive Tailwind grid and flexbox across all viewports. |

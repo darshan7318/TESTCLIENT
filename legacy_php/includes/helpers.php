@@ -97,7 +97,7 @@ function get_page_meta(string $page_key, array $overrides = []): array {
         ],
         'about' => [
             'title' => 'About Us | Trendz Eventz — 15+ Years Experiential Agency Mumbai',
-            'description' => 'Discover Trendz Eventz: Founded by Bharat Jadhav, we combine audacious creative with relentless execution discipline across 500+ corporate productions.',
+            'description' => 'Discover Trendz Eventz: Founded by Bharat Jadav, we combine audacious creative with relentless execution discipline across 500+ corporate productions.',
             'canonical' => 'about.php',
             'breadcrumbs' => [
                 ['label' => 'Home', 'url' => 'index.php'],
@@ -143,7 +143,7 @@ function get_page_meta(string $page_key, array $overrides = []): array {
         ],
         'contact' => [
             'title' => 'Request a Proposal | Trendz Eventz — Contact Mumbai Experiential Agency',
-            'description' => 'Initiate your event or activation brief with Trendz Eventz. Connect directly with Bharat Jadhav and our executive production leadership in Mumbai.',
+            'description' => 'Initiate your event or activation brief with Trendz Eventz. Connect directly with Bharat Jadav and our executive production leadership in Mumbai.',
             'canonical' => 'contact.php',
             'breadcrumbs' => [
                 ['label' => 'Home', 'url' => 'index.php'],
