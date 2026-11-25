@@ -30,27 +30,6 @@
      SITE HEADER COMPONENT
 ========================================================== -->
 <header id="site-header" class="tz-header">
-  <!--<div class="tz-utility hidden h-8 border-b border-black/[0.045] lg:block">
-    <div class="mx-auto flex h-full max-w-[1440px] items-center justify-between px-6 xl:px-10">
-      <div class="flex items-center gap-3">
-        <span class="font-mono text-[9px] font-medium uppercase tracking-[0.18em] text-trendz-purple">PAN-INDIA</span>
-        <span class="h-3 w-px bg-black/10"></span>
-        <span class="text-[10px] font-medium text-trendz-muted">Headquartered in Mumbai · Delivering across 50+ cities</span>
-      </div>
-      <div class="flex items-center gap-5">
-        <a href="tel:+919987399997" class="flex items-center gap-2 text-[10px] font-medium text-trendz-muted hover:text-trendz-ink">
-          <i data-lucide="phone" class="h-3.5 w-3.5 text-trendz-purple"></i>
-          <span>+91 9811599516</span>
-        </a>
-        <span class="h-3 w-px bg-black/10"></span>
-        <a href="mailto:sapna@trendzeventz.com" class="flex items-center gap-2 text-[10px] font-medium text-trendz-muted hover:text-trendz-ink">
-          <i data-lucide="mail" class="h-3.5 w-3.5 text-trendz-purple"></i>
-          <span>sapna@trendzeventz.com</span>
-        </a>
-      </div>
-    </div>
-  </div>-->
-
   <div class="mx-auto max-w-[1440px] px-4 sm:px-6 xl:px-10">
     <div class="tz-main-nav flex h-[84px] items-center justify-between">
       <a href="index.html" class="tz-brand" aria-label="Trendz Eventz — Home">
@@ -68,7 +47,6 @@
           <li><a href="about.html" class="tz-nav-link">About</a></li>
           <li><a href="services.html" class="tz-nav-link">Services</a></li>
           <li><a href="work.html" class="tz-nav-link">Work</a></li>
-          <li><a href="clients.html" class="tz-nav-link">Clients</a></li>
           <li><a href="contact.html" class="tz-nav-link is-active" aria-current="page">Contact</a></li>
         </ul>
       </nav>
@@ -105,21 +83,10 @@
           <a href="about.html" class="tz-mobile-link"><span>About</span><i data-lucide="arrow-up-right" class="h-4 w-4"></i></a>
           <a href="services.html" class="tz-mobile-link"><span>Services</span><i data-lucide="arrow-up-right" class="h-4 w-4"></i></a>
           <a href="work.html" class="tz-mobile-link"><span>Work</span><i data-lucide="arrow-up-right" class="h-4 w-4"></i></a>
-          <a href="clients.html" class="tz-mobile-link"><span>Clients</span><i data-lucide="arrow-up-right" class="h-4 w-4"></i></a>
           <a href="contact.html" class="tz-mobile-link is-active" aria-current="page"><span>Contact</span><i data-lucide="arrow-up-right" class="h-4 w-4"></i></a>
         </div>
       </nav>
-      <div class="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
-        <a href="tel:+919987399997" class="flex min-h-[48px] items-center gap-3 rounded-xl border border-black/[0.07] bg-white/50 px-4 text-xs font-medium text-trendz-muted">
-          <i data-lucide="phone" class="h-4 w-4 text-trendz-purple"></i>
-          <span>+91 9811599516</span>
-        </a>
-        <a href="mailto:sapna@trendzeventz.com" class="flex min-h-[48px] items-center gap-3 rounded-xl border border-black/[0.07] bg-white/50 px-4 text-xs font-medium text-trendz-muted">
-          <i data-lucide="mail" class="h-4 w-4 text-trendz-purple"></i>
-          <span class="truncate">sapna@trendzeventz.com</span>
-        </a>
-      </div>
-      <a href="contact.html" class="mt-3 flex min-h-[54px] items-center justify-between rounded-xl bg-trendz-ink px-5 text-sm font-bold text-white hover:bg-trendz-purple">
+      <a href="contact.html" class="mt-4 flex min-h-[54px] items-center justify-between rounded-xl bg-trendz-ink px-5 text-sm font-bold text-white hover:bg-trendz-purple">
         <span>Start a conversation</span>
         <span class="flex h-8 w-8 items-center justify-center rounded-full bg-white/10"><i data-lucide="arrow-up-right" class="h-4 w-4"></i></span>
       </a>
@@ -735,7 +702,7 @@
 .tz-contact-main {
     position: relative;
     z-index: 3;
-    padding: 0 0 110px;
+    padding: 82px 0 90px;
 }
 
 .tz-contact-container {
@@ -748,39 +715,56 @@
     display: grid;
     grid-template-columns: minmax(300px, .78fr) minmax(0, 1.22fr);
     gap: 30px;
-    align-items: start;
+    align-items: stretch;
 }
 
-/* ---------- Contact Information ---------- */
+/* ---------- Contact Information (Colored Left Card) ---------- */
 
 .tz-info-panel {
     position: relative;
     overflow: hidden;
     padding: 38px;
-    border: 1px solid rgba(91,33,182,.12);
+    border: 1px solid rgba(168, 85, 247, 0.28);
     border-radius: 34px;
     background:
+        radial-gradient(
+            circle at top right,
+            rgba(213, 45, 145, 0.18) 0%,
+            transparent 50%
+        ),
+        radial-gradient(
+            circle at bottom left,
+            rgba(124, 58, 237, 0.24) 0%,
+            transparent 60%
+        ),
         linear-gradient(
-            145deg,
-            rgba(255,255,255,.94),
-            rgba(249,247,253,.94)
+            155deg,
+            #17122b 0%,
+            #231244 48%,
+            #140d25 100%
         );
     box-shadow:
-        0 25px 80px rgba(36,17,63,.07);
+        0 25px 80px rgba(23, 14, 45, 0.35),
+        0 0 0 1px rgba(255, 255, 255, 0.05) inset;
+    color: #ffffff;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
 }
 
 .tz-info-panel::before {
     content: "";
     position: absolute;
-    width: 240px;
-    height: 240px;
-    right: -120px;
+    width: 280px;
+    height: 280px;
+    right: -100px;
     top: -100px;
     border-radius: 50%;
     background:
         radial-gradient(
             circle,
-            rgba(139,92,246,.15),
+            rgba(213, 45, 145, 0.25),
+            rgba(139, 92, 246, 0.15) 50%,
             transparent 70%
         );
     pointer-events: none;
@@ -789,11 +773,13 @@
 .tz-info-kicker {
     position: relative;
     display: inline-flex;
-    padding: 8px 12px;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 14px;
     border-radius: 999px;
-    background: #f3edff;
-    border: 1px solid #e8ddff;
-    color: var(--tz-violet);
+    background: rgba(139, 92, 246, 0.18);
+    border: 1px solid rgba(168, 85, 247, 0.38);
+    color: #d8b4fe;
     font-size: 10px;
     font-weight: 900;
     letter-spacing: .13em;
@@ -802,34 +788,49 @@
 
 .tz-info-title {
     position: relative;
-    margin: 18px 0 12px;
-    font-size: clamp(2rem, 4vw, 3rem);
-    line-height: 1;
-    letter-spacing: -.045em;
+    margin: 18px 0 10px;
+    font-size: clamp(1.95rem, 3.8vw, 2.7rem);
+    line-height: 1.12;
+    letter-spacing: -.035em;
     font-weight: 900;
-    color: #18131f;
+    color: #ffffff;
+}
+
+.tz-info-title .tz-dot {
+    color: #c084fc;
+}
+
+.tz-info-subtitle {
+    position: relative;
+    margin: 0 0 14px;
+    color: #e9d5ff;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    line-height: 1.5;
 }
 
 .tz-info-description {
     position: relative;
     margin: 0;
-    color: #6f6878;
+    color: #cbd5e1;
     font-size: 14px;
-    line-height: 1.8;
+    line-height: 1.75;
 }
 
 .tz-info-list {
     position: relative;
-    margin-top: 32px;
-    padding-top: 28px;
-    border-top: 1px solid rgba(91,33,182,.1);
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(168, 85, 247, 0.22);
 }
 
 .tz-info-item {
     display: grid;
     grid-template-columns: 46px minmax(0,1fr);
     gap: 15px;
-    padding: 17px 0;
+    padding: 15px 0;
 }
 
 .tz-info-icon {
@@ -839,15 +840,16 @@
     align-items: center;
     justify-content: center;
     border-radius: 15px;
-    background: #f2edff;
-    color: var(--tz-violet);
-    border: 1px solid #e7ddfb;
+    background: rgba(139, 92, 246, 0.16);
+    color: #c084fc;
+    border: 1px solid rgba(168, 85, 247, 0.32);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
 }
 
 .tz-info-label {
     display: block;
     margin-bottom: 4px;
-    color: #9b92a4;
+    color: #a78bfa;
     font-size: 9px;
     font-weight: 900;
     letter-spacing: .13em;
@@ -856,27 +858,32 @@
 
 .tz-info-value {
     display: block;
-    color: #241d29;
-    font-size: 13px;
+    color: #ffffff;
+    font-size: 15px;
     font-weight: 800;
     line-height: 1.5;
+}
+
+.tz-info-value a {
+    color: #f3e8ff;
+    font-size: 16px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.tz-info-value a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 12px rgba(192, 132, 252, 0.6);
+    text-decoration: underline;
 }
 
 .tz-info-sub {
     display: block;
     margin-top: 3px;
-    color: #837b89;
-    font-size: 11px;
-    line-height: 1.6;
-}
-
-.tz-info-value a {
-    color: #5b21b6;
-    text-decoration: none;
-}
-
-.tz-info-value a:hover {
-    text-decoration: underline;
+    color: #94a3b8;
+    font-size: 12px;
+    font-weight: 600;
 }
 
 /* ---------- Map ---------- */
@@ -884,6 +891,9 @@
 .tz-map {
     position: relative;
     margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
 }
 
 .tz-map-header {
@@ -896,7 +906,7 @@
 
 .tz-map-kicker {
     display: block;
-    color: #9b92a4;
+    color: #a78bfa;
     font-size: 9px;
     font-weight: 900;
     letter-spacing: .13em;
@@ -904,34 +914,38 @@
 }
 
 .tz-map-title {
-    margin-top: 4px;
-    color: #241d29;
+    margin: 4px 0 0;
+    color: #ffffff;
     font-size: 13px;
     font-weight: 900;
+    line-height: 1.4;
 }
 
 .tz-map-link {
     display: inline-flex;
     align-items: center;
     gap: 5px;
-    color: var(--tz-violet);
-    font-size: 10px;
-    font-weight: 900;
+    color: #c084fc;
+    font-size: 11px;
+    font-weight: 800;
     text-decoration: none;
     white-space: nowrap;
+    transition: color 0.2s ease;
 }
 
 .tz-map-link:hover {
-    color: #3b0764;
+    color: #ffffff;
 }
 
 .tz-map-frame {
     position: relative;
     overflow: hidden;
-    height: 265px;
-    border: 1px solid rgba(91,33,182,.12);
-    border-radius: 24px;
-    background: #eeeaf3;
+    height: 240px;
+    flex: 1 1 auto;
+    min-height: 220px;
+    border: 1px solid rgba(168, 85, 247, 0.28);
+    border-radius: 20px;
+    background: #1e1b30;
 }
 
 .tz-map-frame iframe {
@@ -939,7 +953,7 @@
     width: 100%;
     height: 100%;
     border: 0;
-    filter: saturate(.78) contrast(.96);
+    filter: saturate(.82) contrast(.98);
 }
 
 .tz-map-location {
@@ -973,18 +987,18 @@
 /* ---------- Trust ---------- */
 
 .tz-trust-list {
-    margin-top: 28px;
-    padding-top: 25px;
-    border-top: 1px solid rgba(91,33,182,.1);
+    margin-top: auto;
+    padding-top: 22px;
+    border-top: 1px solid rgba(168, 85, 247, 0.22);
 }
 
 .tz-trust-item {
     display: flex;
     align-items: center;
-    gap: 9px;
-    margin-top: 9px;
-    color: #665f6d;
-    font-size: 10px;
+    gap: 10px;
+    margin-top: 10px;
+    color: #e2e8f0;
+    font-size: 11px;
     font-weight: 700;
 }
 
@@ -992,8 +1006,9 @@
     margin-top: 0;
 }
 
-.tz-trust-item svg {
-    color: #059669;
+.tz-trust-item svg,
+.tz-trust-item i {
+    color: #34d399;
     flex: 0 0 auto;
 }
 
@@ -1008,6 +1023,15 @@
     border: 1px solid rgba(36,17,63,.1);
     box-shadow:
         0 30px 90px rgba(36,17,63,.09);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+#tz-rfp-form-wrap {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
 }
 
 .tz-rfp-panel::before {
@@ -1081,6 +1105,9 @@
 
 .tz-form {
     position: relative;
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
 }
 
 .tz-form-grid {
@@ -1184,6 +1211,7 @@
     justify-content: space-between;
     gap: 20px;
     padding-top: 8px;
+    margin-top: auto;
 }
 
 .tz-submit {
@@ -1468,6 +1496,9 @@
     transition:
         opacity .8s ease,
         transform .8s cubic-bezier(.2,.8,.2,1);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
 }
 
 .tz-reveal-left.is-visible {
@@ -1481,6 +1512,9 @@
     transition:
         opacity .8s ease,
         transform .8s cubic-bezier(.2,.8,.2,1);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
 }
 
 .tz-reveal-right.is-visible {
@@ -1536,6 +1570,13 @@
         gap: 22px;
     }
 
+    .tz-reveal-left,
+    .tz-reveal-right,
+    .tz-info-panel,
+    .tz-rfp-panel {
+        height: auto;
+    }
+
     .tz-info-panel,
     .tz-rfp-panel {
         padding: 30px 24px;
@@ -1558,6 +1599,11 @@
 }
 
 @media (max-width: 600px) {
+
+    .tz-contact-main {
+        padding-top: 74px;
+        padding-bottom: 50px;
+    }
 
     .tz-contact-hero-inner,
     .tz-contact-container,
@@ -1682,96 +1728,21 @@
 
 
     <!-- =====================================================
-         HERO
-         ===================================================== -->
-
-    <section class="tz-contact-hero">
-
-        <div class="tz-contact-orbit" aria-hidden="true">
-            <div class="tz-contact-orbit-core">
-                <i data-lucide="send" class="w-7 h-7"></i>
-            </div>
-
-            <div class="tz-contact-orbit-label one">
-                <span></span>
-                Brief
-            </div>
-
-            <div class="tz-contact-orbit-label two">
-                <span></span>
-                Strategy
-            </div>
-
-            <div class="tz-contact-orbit-label three">
-                <span></span>
-                Execution
-            </div>
-        </div>
-
-        <div class="tz-contact-hero-inner">
-
-            <!-- Breadcrumbs -->
-            <nav
-                class="tz-contact-breadcrumb"
-                aria-label="Breadcrumb"
-            >
-                <ul>
-                    <li>
-                        <a href="index.html">Home</a>
-                    </li>
-
-                    <li class="text-slate-300">
-                        /
-                    </li>
-
-                    <li class="current">
-                        Contact & RFP
-                    </li>
-                </ul>
-            </nav>
-
-            <div class="tz-contact-hero-grid">
-
-                <div>
-
-                    <span class="tz-contact-eyebrow">
-                        <span class="tz-contact-eyebrow-dot"></span>
-                        Initiate Your Brief
-                    </span>
-
-                    <h1 class="tz-contact-title">
-                        Let's Build
-                        <span class="accent">Meaningful</span>
-                        Experiences Together.
-                    </h1>
-
-                </div>
-
-                <div class="tz-contact-hero-copy">
-
-                    <p>
-                        Whether you are planning a
-                        <strong>500-dealer national convention</strong>,
-                        a multi-city launch tour, or a pan-India retail rollout,
-                        our executive production team is ready to deliver.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- =====================================================
-
          MAIN CONTACT EXPERIENCE
-         ===================================================== -->
-
-    <section class="tz-contact-main">
+         ====================================================== -->
+    <section id="contact" class="tz-contact-main">
 
         <div class="tz-contact-container">
+
+            <!-- Breadcrumb Navigation -->
+            <nav class="mb-6 flex items-center gap-2 text-xs font-mono text-slate-500" aria-label="Breadcrumb">
+                <a href="index.html" class="hover:text-violet-700 transition-colors duration-200 inline-flex items-center gap-1.5 font-medium">
+                    <i data-lucide="home" class="w-3.5 h-3.5 text-violet-600"></i>
+                    <span>Home</span>
+                </a>
+                <span class="text-slate-300">/</span>
+                <span class="text-violet-950 font-bold">Contact Us</span>
+            </nav>
 
             <div class="tz-contact-layout">
 
@@ -1784,21 +1755,24 @@
                     <div class="tz-info-panel">
 
                         <span class="tz-info-kicker">
-                            Direct Channels
+                            Direct Inquiries · Mumbai HQ
                         </span>
 
-                        <h2 class="tz-info-title">
-                            Executive
-                            Headquarters.
-                        </h2>
+                        <h1 class="tz-info-title">
+                            Contact Trendz Eventz<span class="tz-dot">.</span>
+                        </h1>
+
+                        <p class="tz-info-subtitle">
+                            Corporate Event Management &amp; Pan-India Brand Activations
+                        </p>
 
                         <p class="tz-info-description">
-                            Connect directly with Bharat Jadav and our senior
-                            production leads. Every corporate brief receives
-                            rigorous technical evaluation and rapid turnaround.
+                            Connect directly with Bharat Jadav (Founder &amp; Managing Director) and our senior
+                            production leads. Every corporate brief receives rigorous technical evaluation and rapid 24-hour turnaround.
                         </p>
 
                         <!-- Contact Details -->
+                        <h2 class="sr-only">Direct Contact Details &amp; Office Channels</h2>
 
                         <div class="tz-info-list">
 
@@ -1813,16 +1787,11 @@
                                 <div>
 
                                     <span class="tz-info-label">
-                                        Headquarters
+                                        Office Location
                                     </span>
 
                                     <span class="tz-info-value">
                                         Mumbai, Maharashtra, India
-                                    </span>
-
-                                    <span class="tz-info-sub">
-                                        Delivering in Mumbai, Pune, Bangalore,
-                                        Delhi, Goa & Pan-India
                                     </span>
 
                                 </div>
@@ -1840,11 +1809,11 @@
                                 <div>
 
                                     <span class="tz-info-label">
-                                        Telephone / WhatsApp
+                                        Phone &amp; WhatsApp
                                     </span>
 
                                     <span class="tz-info-value">
-                                        <a href="tel:+919987399997">
+                                        <a href="tel:+919811599516">
                                             +91 9811599516
                                         </a>
                                     </span>
@@ -1868,17 +1837,13 @@
                                 <div>
 
                                     <span class="tz-info-label">
-                                        Corporate Email
+                                        Email Inquiries
                                     </span>
 
                                     <span class="tz-info-value">
                                         <a href="mailto:sapna@trendzeventz.com">
                                             sapna@trendzeventz.com
                                         </a>
-                                    </span>
-
-                                    <span class="tz-info-sub">
-                                        Direct RFP submissions & briefs
                                     </span>
 
                                 </div>
@@ -1901,9 +1866,9 @@
                                         Find Us
                                     </span>
 
-                                    <div class="tz-map-title">
-                                        Trendz Eventz · Mumbai
-                                    </div>
+                                    <h2 class="tz-map-title">
+                                        Trendz Eventz · Mumbai Operations Base
+                                    </h2>
 
                                 </div>
 
@@ -1932,11 +1897,6 @@
                                     allowfullscreen>
                                 </iframe>
 
-                                <div class="tz-map-location">
-                                    <span class="tz-map-location-dot"></span>
-                                    Mumbai · Maharashtra · India
-                                </div>
-
                             </div>
 
                         </div>
@@ -1944,6 +1904,7 @@
                         <!-- Trust -->
 
                         <div class="tz-trust-list">
+                            <h3 class="sr-only">Corporate Service Guarantees</h3>
 
                             <div class="tz-trust-item">
                                 <i data-lucide="shield-check" class="w-4 h-4"></i>
@@ -1960,9 +1921,9 @@
                             </div>
 
                             <div class="tz-trust-item">
-                                <i data-lucide="clock-3" class="w-4 h-4"></i>
+                                <i data-lucide="clock" class="w-4 h-4"></i>
                                 <span>
-                                    24-Hour Business Response Window
+                                    24-Hour Proposal Turnaround Guarantee
                                 </span>
                             </div>
 
@@ -2004,7 +1965,10 @@
                         <!-- RFP FORM CONTAINER -->
                         <div id="tz-rfp-form-wrap">
                             <div class="tz-rfp-header">
-                                <span class="tz-rfp-kicker">Request for Proposal</span>
+                                <div class="inline-flex items-center gap-2 rounded-full border border-violet-200 bg-violet-50 px-3.5 py-1.5 text-[10px] font-bold uppercase tracking-wider text-violet-700 mb-3">
+                                    <span class="flex h-2 w-2 rounded-full bg-violet-600 animate-pulse"></span>
+                                    <span>Fast-Track Corporate RFP · 24-Hr Turnaround</span>
+                                </div>
                                 <h2 class="tz-rfp-title">Submit Your Event Parameters.</h2>
                                 <p class="tz-rfp-description">
                                     Tell us what you are building. Give us the scale, scope, locations and timelines.
@@ -2013,7 +1977,7 @@
                             </div>
 
                             <div id="tz-form-error" class="tz-error" role="alert" style="display: none;">
-                                <i data-lucide="triangle-alert" class="w-5 h-5 flex-shrink-0"></i>
+                                <i data-lucide="alert-triangle" class="w-5 h-5 flex-shrink-0"></i>
                                 <span id="tz-form-error-msg">Please fill out all required fields marked with an asterisk (*).</span>
                             </div>
 
@@ -2138,7 +2102,7 @@
                                 </div>
 
                                 <div class="tz-form-footer">
-                                    <button type="submit" id="rfp-submit-btn" class="tz-submit-btn">
+                                    <button type="submit" id="rfp-submit-btn" class="tz-submit tz-submit-btn">
                                         <span class="tz-submit-btn-bg"></span>
                                         <span class="tz-submit-btn-content">
                                             <span>Transmit Event Brief</span>
@@ -2152,58 +2116,10 @@
                             </form>
                         </div>
                     </div>
-<!-- =====================================================
-         CLOSING CTA
 
-         ===================================================== -->
-
-    <section class="tz-contact-closing">
-
-        <div class="tz-closing-panel">
-
-            <div class="tz-closing-content">
-
-                <span class="tz-closing-kicker">
-                    From Brief to Reality
-                </span>
-
-                <h2 class="tz-closing-title">
-                    Your brief.
-                    Our execution.
-                </h2>
-
-                <p class="tz-closing-copy">
-                    Bring us the ambition, the audience and the challenge.
-                    We bring the creative thinking, operating discipline and
-                    on-ground execution.
-                </p>
-
-            </div>
-
-            <div class="tz-closing-actions">
-
-                <a
-                    href="services.html"
-                    class="tz-closing-btn secondary"
-                >
-                    Explore Capabilities
-                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                </a>
-
-                <a
-                    href="tel:+919987399997"
-                    class="tz-closing-btn primary"
-                >
-                    Call +91 9811599516
-                    <i data-lucide="phone" class="w-4 h-4"></i>
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
-
+            </div> <!-- /.tz-contact-layout -->
+        </div> <!-- /.tz-contact-container -->
+    </section> <!-- /.tz-contact-main -->
 </main>
 
 
@@ -2451,108 +2367,117 @@ document.addEventListener("DOMContentLoaded", function () {
     <div class="absolute inset-0 opacity-[.035] [background-image:radial-gradient(rgba(255,255,255,.8)_0.6px,transparent_0.6px)] [background-size:28px_28px]"></div>
   </div>
 
-  <div class="relative mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:px-10 lg:py-20">
-    <div class="grid gap-12 lg:grid-cols-[1.45fr_repeat(3,minmax(0,1fr))] lg:gap-10">
+  <div class="relative mx-auto max-w-7xl px-5 py-[50px] sm:px-8 lg:px-10 lg:py-[58px]">
+    <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1.1fr_1.3fr] lg:gap-8 items-start">
 
+      <!-- Column 1: Brand & Location -->
       <div>
-        <a href="index.html"
-           class="inline-flex items-center rounded-[12px_4px_12px_4px] bg-white px-3 py-2 transition duration-300 hover:-translate-y-1 hover:rotate-[-1deg]">
-          <img src="assets/img/brand/logo.png" alt="Trendz Eventz" class="block h-9 w-auto object-contain">
+        <a href="index.html" class="inline-flex items-center" aria-label="Trendz Eventz — Home">
+          <span class="tz-logo-wrap p-1">
+            <img src="assets/img/brand/logo2.gif" alt="Trendz Eventz" width="160" height="54" loading="lazy" decoding="async" class="tz-logo h-10 w-auto">
+          </span>
         </a>
 
-        <p class="mt-6 text-sm font-extrabold leading-6 text-white">
+        <p class="mt-4 text-xs font-bold leading-snug text-white">
           Meaningful experiences.
-          <span class="block text-violet-300">Measurable momentum.</span>
+          <span class="text-violet-300">Measurable momentum.</span>
         </p>
 
-        <p class="mt-3 max-w-sm text-xs leading-7 text-slate-400/60">
-          Trendz Eventz is an experiential marketing and corporate
-          event agency headquartered in Mumbai, delivering pan-India
-          dealer meets, launches, on-ground activations, and retail
-          branding since 2011.
-        </p>
-
-        <div class="mt-6 space-y-3">
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=Mumbai%2C%20Maharashtra%2C%20India" target="_blank" rel="noopener noreferrer" class="group flex items-center gap-3 text-xs text-slate-400/60 transition hover:translate-x-1 hover:text-white">
-            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/[.03] text-violet-300">
-              <i data-lucide="map-pin" class="h-3.5 w-3.5"></i>
-            </span>
-            Mumbai, Maharashtra, India
+        <div class="mt-4 space-y-2">
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Mumbai%2C%20Maharashtra%2C%20India" target="_blank" rel="noopener noreferrer" class="group flex items-center gap-2 text-xs text-slate-400/70 transition hover:text-white">
+            <i data-lucide="map-pin" class="h-3.5 w-3.5 text-violet-400"></i>
+            <span>Mumbai, Maharashtra, India</span>
           </a>
-          <a href="tel:+919987399997" class="group flex items-center gap-3 text-xs text-slate-400/60 transition hover:translate-x-1 hover:text-white">
-            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/[.03] text-violet-300">
-              <i data-lucide="phone" class="h-3.5 w-3.5"></i>
-            </span>
-            +91 9811599516
-          </a>
-          <a href="mailto:sapna@trendzeventz.com" class="group flex items-center gap-3 text-xs text-slate-400/60 transition hover:translate-x-1 hover:text-white">
-            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/[.03] text-violet-300">
-              <i data-lucide="mail" class="h-3.5 w-3.5"></i>
-            </span>
-            sapna@trendzeventz.com
+          <a href="contact.html" class="group flex items-center gap-2 text-xs font-semibold text-violet-300 transition hover:text-white">
+            <i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i>
+            <span>Contact &amp; Event Inquiries</span>
           </a>
         </div>
       </div>
 
+      <!-- Column 2: Navigation -->
       <div>
-        <h3 class="mb-5 text-[10px] font-extrabold uppercase tracking-[.22em] text-white">Navigation</h3>
-        <nav class="space-y-3">
-          <a href="index.html" class="block text-xs leading-5 text-slate-400/55 transition hover:translate-x-1 hover:text-violet-300">Home Overview</a>
-          <a href="about.html" class="block text-xs leading-5 text-slate-400/55 transition hover:translate-x-1 hover:text-violet-300">About Trendz</a>
-          <a href="services.html" class="block text-xs leading-5 text-slate-400/55 transition hover:translate-x-1 hover:text-violet-300">Core Capabilities</a>
-          <a href="work.html" class="block text-xs leading-5 text-slate-400/55 transition hover:translate-x-1 hover:text-violet-300">Case Studies & Work</a>
-          <a href="clients.html" class="block text-xs leading-5 text-slate-400/55 transition hover:translate-x-1 hover:text-violet-300">Client Portfolio</a>
-          <a href="contact.html" class="block text-xs leading-5 text-slate-400/55 transition hover:translate-x-1 hover:text-violet-300">Request a Proposal</a>
+        <h3 class="mb-4 text-[10px] font-extrabold uppercase tracking-[.22em] text-white">Navigation</h3>
+        <nav class="space-y-2">
+          <a href="index.html" class="block text-xs text-slate-400/65 transition hover:text-violet-300">Home Overview</a>
+          <a href="about.html" class="block text-xs text-slate-400/65 transition hover:text-violet-300">About Trendz</a>
+          <a href="services.html" class="block text-xs text-slate-400/65 transition hover:text-violet-300">Core Capabilities</a>
+          <a href="work.html" class="block text-xs text-slate-400/65 transition hover:text-violet-300">Case Studies &amp; Work</a>
+          <a href="contact.html" class="block text-xs text-slate-400/65 transition hover:text-violet-300">Request a Proposal</a>
         </nav>
       </div>
 
+      <!-- Column 3: Capabilities -->
       <div>
-        <h3 class="mb-5 text-[10px] font-extrabold uppercase tracking-[.22em] text-white">Core Capabilities</h3>
-        <nav class="space-y-3">
-          <a href="services.html#corporate-events" class="block text-xs leading-5 text-slate-400/55 transition hover:translate-x-1 hover:text-violet-300">Corporate Events & Dealer Meets</a>
-          <a href="services.html#btl-experiential" class="block text-xs leading-5 text-slate-400/55 transition hover:translate-x-1 hover:text-violet-300">BTL Activations & Mall Takeovers</a>
-          <a href="services.html#retail-branding" class="block text-xs leading-5 text-slate-400/55 transition hover:translate-x-1 hover:text-violet-300">Retail Audits & Store Branding</a>
-          <a href="services.html#digital-marketing" class="block text-xs leading-5 text-slate-400/55 transition hover:translate-x-1 hover:text-violet-300">Digital Campaign Amplification</a>
-          <a href="services.html#mobile-tele-marketing" class="block text-xs leading-5 text-slate-400/55 transition hover:translate-x-1 hover:text-violet-300">Field Force & Candidate Outreach</a>
-          <a href="services.html#broadcast-print-outdoor" class="block text-xs leading-5 text-slate-400/55 transition hover:translate-x-1 hover:text-violet-300">Highway OOH & PR Stunts</a>
+        <h3 class="mb-4 text-[10px] font-extrabold uppercase tracking-[.22em] text-white">Capabilities</h3>
+        <nav class="space-y-2">
+          <a href="services.html#corporate-events" class="block text-xs text-slate-400/65 transition hover:text-violet-300">Corporate Events &amp; Dealer Meets</a>
+          <a href="services.html#btl-experiential" class="block text-xs text-slate-400/65 transition hover:text-violet-300">BTL Activations &amp; Roadshows</a>
+          <a href="services.html#retail-branding" class="block text-xs text-slate-400/65 transition hover:text-violet-300">Retail Audits &amp; Visual Merchandising</a>
+          <a href="services.html#digital-marketing" class="block text-xs text-slate-400/65 transition hover:text-violet-300">Digital Campaign Amplification</a>
+          <a href="services.html#broadcast-print-outdoor" class="block text-xs text-slate-400/65 transition hover:text-violet-300">Highway OOH &amp; PR Stunts</a>
         </nav>
       </div>
 
+      <!-- Column 4: Leadership -->
       <div>
-        <h3 class="mb-5 text-[10px] font-extrabold uppercase tracking-[.22em] text-white">Leadership & Scale</h3>
+        <h3 class="mb-4 text-[10px] font-extrabold uppercase tracking-[.22em] text-white">Leadership</h3>
 
-        <div class="border-l border-violet-300/20 pl-4">
-          <strong class="block text-sm font-extrabold text-white">Bharat Jadav</strong>
-          <span class="mt-1 block text-[10px] font-bold text-violet-300">Founder & Managing Director</span>
+        <div class="border-l-2 border-violet-400 pl-3">
+          <strong class="block text-xl font-black tracking-tight text-white sm:text-2xl">Bharat Jadav</strong>
+          <span class="mt-0.5 block text-xs font-semibold text-violet-300">Founder &amp; Managing Director</span>
+          <a href="mailto:bharat@trendzeventz.com" class="mt-2 inline-flex items-center gap-2 text-xs font-medium text-slate-300 hover:text-white transition">
+            <i data-lucide="mail" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+            <span>bharat@trendzeventz.com</span>
+          </a>
         </div>
 
-        <div class="mt-6 flex flex-wrap gap-2">
-          <span class="rounded-[10px_4px_10px_4px] border border-white/10 bg-white/[.03] px-2.5 py-1.5 text-[9px] font-extrabold text-slate-300/60">15+ Years</span>
-          <span class="rounded-[10px_4px_10px_4px] border border-white/10 bg-white/[.03] px-2.5 py-1.5 text-[9px] font-extrabold text-slate-300/60">500+ Events</span>
-          <span class="rounded-[10px_4px_10px_4px] border border-white/10 bg-white/[.03] px-2.5 py-1.5 text-[9px] font-extrabold text-slate-300/60">Pan-India Footprint</span>
-          <span class="rounded-[10px_4px_10px_4px] border border-white/10 bg-white/[.03] px-2.5 py-1.5 text-[9px] font-extrabold text-slate-300/60">10-City Tours</span>
-          <span class="rounded-[10px_4px_10px_4px] border border-white/10 bg-white/[.03] px-2.5 py-1.5 text-[9px] font-extrabold text-slate-300/60">100 Stores Launched</span>
+        <div class="mt-3.5 flex flex-wrap gap-1.5">
+          <span class="rounded border border-white/10 bg-white/[.03] px-2 py-0.5 text-[9px] font-bold text-slate-400">15+ Years</span>
+          <span class="rounded border border-white/10 bg-white/[.03] px-2 py-0.5 text-[9px] font-bold text-slate-400">500+ Events</span>
+          <span class="rounded border border-white/10 bg-white/[.03] px-2 py-0.5 text-[9px] font-bold text-slate-400">Pan-India Execution</span>
         </div>
       </div>
+
     </div>
 
-    <div class="my-10 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent"></div>
+    <div class="my-8 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent"></div>
 
-    <div class="flex flex-col gap-5 text-[9px] leading-5 text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+    <div class="flex flex-col gap-3 text-[10px] leading-5 text-slate-500 sm:flex-row sm:items-center sm:justify-between">
       <p>
-        &copy; <span data-current-year>2026</span> Trendz Eventz.
-        All rights reserved.
-        <span class="text-slate-400/60">Built for corporate excellence.</span>
+        &copy; <span data-current-year>2026</span> Trendz Eventz. All rights reserved.
+        <span class="text-slate-400/50">Built for corporate excellence.</span>
       </p>
 
-      <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
-        <span>Mumbai · Pune · Bangalore · Delhi · Goa</span>
+      <div class="flex items-center gap-2.5">
+        <span class="mr-1 text-[10px] font-bold uppercase tracking-wider text-slate-400/60 hidden sm:inline-block">Connect</span>
         <a href="https://instagram.com/trendz_eventz"
            target="_blank"
            rel="noopener noreferrer"
-           class="inline-flex items-center gap-1.5 font-extrabold text-violet-300 transition hover:text-fuchsia-300">
+           aria-label="Instagram"
+           class="flex h-7 w-7 items-center justify-center rounded-full border border-white/10 bg-white/[.04] text-slate-300 transition duration-200 hover:-translate-y-0.5 hover:border-violet-400/50 hover:bg-violet-500/20 hover:text-white">
           <i data-lucide="instagram" class="h-3.5 w-3.5"></i>
-          <span>@trendz_eventz</span>
+        </a>
+        <a href="https://www.linkedin.com/company/trendz-eventz"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="LinkedIn"
+           class="flex h-7 w-7 items-center justify-center rounded-full border border-white/10 bg-white/[.04] text-slate-300 transition duration-200 hover:-translate-y-0.5 hover:border-violet-400/50 hover:bg-violet-500/20 hover:text-white">
+          <i data-lucide="linkedin" class="h-3.5 w-3.5"></i>
+        </a>
+        <a href="https://www.facebook.com/trendzeventz"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Facebook"
+           class="flex h-7 w-7 items-center justify-center rounded-full border border-white/10 bg-white/[.04] text-slate-300 transition duration-200 hover:-translate-y-0.5 hover:border-violet-400/50 hover:bg-violet-500/20 hover:text-white">
+          <i data-lucide="facebook" class="h-3.5 w-3.5"></i>
+        </a>
+        <a href="https://www.youtube.com/@trendzeventz"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="YouTube"
+           class="flex h-7 w-7 items-center justify-center rounded-full border border-white/10 bg-white/[.04] text-slate-300 transition duration-200 hover:-translate-y-0.5 hover:border-violet-400/50 hover:bg-violet-500/20 hover:text-white">
+          <i data-lucide="youtube" class="h-3.5 w-3.5"></i>
         </a>
       </div>
     </div>

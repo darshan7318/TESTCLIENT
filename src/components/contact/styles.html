@@ -604,7 +604,7 @@
 .tz-contact-main {
     position: relative;
     z-index: 3;
-    padding: 0 0 110px;
+    padding: 82px 0 90px;
 }
 
 .tz-contact-container {
@@ -617,39 +617,56 @@
     display: grid;
     grid-template-columns: minmax(300px, .78fr) minmax(0, 1.22fr);
     gap: 30px;
-    align-items: start;
+    align-items: stretch;
 }
 
-/* ---------- Contact Information ---------- */
+/* ---------- Contact Information (Colored Left Card) ---------- */
 
 .tz-info-panel {
     position: relative;
     overflow: hidden;
     padding: 38px;
-    border: 1px solid rgba(91,33,182,.12);
+    border: 1px solid rgba(168, 85, 247, 0.28);
     border-radius: 34px;
     background:
+        radial-gradient(
+            circle at top right,
+            rgba(213, 45, 145, 0.18) 0%,
+            transparent 50%
+        ),
+        radial-gradient(
+            circle at bottom left,
+            rgba(124, 58, 237, 0.24) 0%,
+            transparent 60%
+        ),
         linear-gradient(
-            145deg,
-            rgba(255,255,255,.94),
-            rgba(249,247,253,.94)
+            155deg,
+            #17122b 0%,
+            #231244 48%,
+            #140d25 100%
         );
     box-shadow:
-        0 25px 80px rgba(36,17,63,.07);
+        0 25px 80px rgba(23, 14, 45, 0.35),
+        0 0 0 1px rgba(255, 255, 255, 0.05) inset;
+    color: #ffffff;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
 }
 
 .tz-info-panel::before {
     content: "";
     position: absolute;
-    width: 240px;
-    height: 240px;
-    right: -120px;
+    width: 280px;
+    height: 280px;
+    right: -100px;
     top: -100px;
     border-radius: 50%;
     background:
         radial-gradient(
             circle,
-            rgba(139,92,246,.15),
+            rgba(213, 45, 145, 0.25),
+            rgba(139, 92, 246, 0.15) 50%,
             transparent 70%
         );
     pointer-events: none;
@@ -658,11 +675,13 @@
 .tz-info-kicker {
     position: relative;
     display: inline-flex;
-    padding: 8px 12px;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 14px;
     border-radius: 999px;
-    background: #f3edff;
-    border: 1px solid #e8ddff;
-    color: var(--tz-violet);
+    background: rgba(139, 92, 246, 0.18);
+    border: 1px solid rgba(168, 85, 247, 0.38);
+    color: #d8b4fe;
     font-size: 10px;
     font-weight: 900;
     letter-spacing: .13em;
@@ -671,34 +690,49 @@
 
 .tz-info-title {
     position: relative;
-    margin: 18px 0 12px;
-    font-size: clamp(2rem, 4vw, 3rem);
-    line-height: 1;
-    letter-spacing: -.045em;
+    margin: 18px 0 10px;
+    font-size: clamp(1.95rem, 3.8vw, 2.7rem);
+    line-height: 1.12;
+    letter-spacing: -.035em;
     font-weight: 900;
-    color: #18131f;
+    color: #ffffff;
+}
+
+.tz-info-title .tz-dot {
+    color: #c084fc;
+}
+
+.tz-info-subtitle {
+    position: relative;
+    margin: 0 0 14px;
+    color: #e9d5ff;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    line-height: 1.5;
 }
 
 .tz-info-description {
     position: relative;
     margin: 0;
-    color: #6f6878;
+    color: #cbd5e1;
     font-size: 14px;
-    line-height: 1.8;
+    line-height: 1.75;
 }
 
 .tz-info-list {
     position: relative;
-    margin-top: 32px;
-    padding-top: 28px;
-    border-top: 1px solid rgba(91,33,182,.1);
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(168, 85, 247, 0.22);
 }
 
 .tz-info-item {
     display: grid;
     grid-template-columns: 46px minmax(0,1fr);
     gap: 15px;
-    padding: 17px 0;
+    padding: 15px 0;
 }
 
 .tz-info-icon {
@@ -708,15 +742,16 @@
     align-items: center;
     justify-content: center;
     border-radius: 15px;
-    background: #f2edff;
-    color: var(--tz-violet);
-    border: 1px solid #e7ddfb;
+    background: rgba(139, 92, 246, 0.16);
+    color: #c084fc;
+    border: 1px solid rgba(168, 85, 247, 0.32);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
 }
 
 .tz-info-label {
     display: block;
     margin-bottom: 4px;
-    color: #9b92a4;
+    color: #a78bfa;
     font-size: 9px;
     font-weight: 900;
     letter-spacing: .13em;
@@ -725,27 +760,32 @@
 
 .tz-info-value {
     display: block;
-    color: #241d29;
-    font-size: 13px;
+    color: #ffffff;
+    font-size: 15px;
     font-weight: 800;
     line-height: 1.5;
+}
+
+.tz-info-value a {
+    color: #f3e8ff;
+    font-size: 16px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.tz-info-value a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 12px rgba(192, 132, 252, 0.6);
+    text-decoration: underline;
 }
 
 .tz-info-sub {
     display: block;
     margin-top: 3px;
-    color: #837b89;
-    font-size: 11px;
-    line-height: 1.6;
-}
-
-.tz-info-value a {
-    color: #5b21b6;
-    text-decoration: none;
-}
-
-.tz-info-value a:hover {
-    text-decoration: underline;
+    color: #94a3b8;
+    font-size: 12px;
+    font-weight: 600;
 }
 
 /* ---------- Map ---------- */
@@ -753,6 +793,9 @@
 .tz-map {
     position: relative;
     margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
 }
 
 .tz-map-header {
@@ -765,7 +808,7 @@
 
 .tz-map-kicker {
     display: block;
-    color: #9b92a4;
+    color: #a78bfa;
     font-size: 9px;
     font-weight: 900;
     letter-spacing: .13em;
@@ -773,34 +816,38 @@
 }
 
 .tz-map-title {
-    margin-top: 4px;
-    color: #241d29;
+    margin: 4px 0 0;
+    color: #ffffff;
     font-size: 13px;
     font-weight: 900;
+    line-height: 1.4;
 }
 
 .tz-map-link {
     display: inline-flex;
     align-items: center;
     gap: 5px;
-    color: var(--tz-violet);
-    font-size: 10px;
-    font-weight: 900;
+    color: #c084fc;
+    font-size: 11px;
+    font-weight: 800;
     text-decoration: none;
     white-space: nowrap;
+    transition: color 0.2s ease;
 }
 
 .tz-map-link:hover {
-    color: #3b0764;
+    color: #ffffff;
 }
 
 .tz-map-frame {
     position: relative;
     overflow: hidden;
-    height: 265px;
-    border: 1px solid rgba(91,33,182,.12);
-    border-radius: 24px;
-    background: #eeeaf3;
+    height: 240px;
+    flex: 1 1 auto;
+    min-height: 220px;
+    border: 1px solid rgba(168, 85, 247, 0.28);
+    border-radius: 20px;
+    background: #1e1b30;
 }
 
 .tz-map-frame iframe {
@@ -808,7 +855,7 @@
     width: 100%;
     height: 100%;
     border: 0;
-    filter: saturate(.78) contrast(.96);
+    filter: saturate(.82) contrast(.98);
 }
 
 .tz-map-location {
@@ -842,18 +889,18 @@
 /* ---------- Trust ---------- */
 
 .tz-trust-list {
-    margin-top: 28px;
-    padding-top: 25px;
-    border-top: 1px solid rgba(91,33,182,.1);
+    margin-top: auto;
+    padding-top: 22px;
+    border-top: 1px solid rgba(168, 85, 247, 0.22);
 }
 
 .tz-trust-item {
     display: flex;
     align-items: center;
-    gap: 9px;
-    margin-top: 9px;
-    color: #665f6d;
-    font-size: 10px;
+    gap: 10px;
+    margin-top: 10px;
+    color: #e2e8f0;
+    font-size: 11px;
     font-weight: 700;
 }
 
@@ -861,8 +908,9 @@
     margin-top: 0;
 }
 
-.tz-trust-item svg {
-    color: #059669;
+.tz-trust-item svg,
+.tz-trust-item i {
+    color: #34d399;
     flex: 0 0 auto;
 }
 
@@ -877,6 +925,15 @@
     border: 1px solid rgba(36,17,63,.1);
     box-shadow:
         0 30px 90px rgba(36,17,63,.09);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+#tz-rfp-form-wrap {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
 }
 
 .tz-rfp-panel::before {
@@ -950,6 +1007,9 @@
 
 .tz-form {
     position: relative;
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
 }
 
 .tz-form-grid {
@@ -1053,6 +1113,7 @@
     justify-content: space-between;
     gap: 20px;
     padding-top: 8px;
+    margin-top: auto;
 }
 
 .tz-submit {
@@ -1337,6 +1398,9 @@
     transition:
         opacity .8s ease,
         transform .8s cubic-bezier(.2,.8,.2,1);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
 }
 
 .tz-reveal-left.is-visible {
@@ -1350,6 +1414,9 @@
     transition:
         opacity .8s ease,
         transform .8s cubic-bezier(.2,.8,.2,1);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
 }
 
 .tz-reveal-right.is-visible {
@@ -1405,6 +1472,13 @@
         gap: 22px;
     }
 
+    .tz-reveal-left,
+    .tz-reveal-right,
+    .tz-info-panel,
+    .tz-rfp-panel {
+        height: auto;
+    }
+
     .tz-info-panel,
     .tz-rfp-panel {
         padding: 30px 24px;
@@ -1427,6 +1501,11 @@
 }
 
 @media (max-width: 600px) {
+
+    .tz-contact-main {
+        padding-top: 74px;
+        padding-bottom: 50px;
+    }
 
     .tz-contact-hero-inner,
     .tz-contact-container,
