@@ -1,104 +1,117 @@
-<!-- =========================================================
-     THE PEOPLE BEHIND THE JOURNEY — DARK EXPERIENTIAL DESIGN SYSTEM
-========================================================== -->
-<section class="relative isolate overflow-hidden bg-[#16142a] py-20 sm:py-24 lg:py-28" aria-labelledby="people-title">
+<!-- Curvy Divider: Core Values (Light #f8f7fb) to Leadership (Dark #16142a) -->
+<div class="tz-curvy-divider" style="background:#f8f7fb;" aria-hidden="true">
+    <svg viewBox="0 0 1440 100" fill="none" preserveAspectRatio="none">
+        <defs>
+            <linearGradient id="wavePeopleGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#818cf8" stop-opacity="0.28"/>
+                <stop offset="50%" stop-color="#a855f7" stop-opacity="0.24"/>
+                <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.26"/>
+            </linearGradient>
+        </defs>
+        <path d="M0,18 C320,80 740,12 1100,70 C1250,92 1360,48 1440,30 L1440,100 L0,100 Z" fill="url(#wavePeopleGlow)"></path>
+        <path d="M0,42 C360,95 780,26 1140,80 C1270,95 1360,60 1440,46 L1440,100 L0,100 Z" fill="#16142a"></path>
+    </svg>
+</div>
 
-  <!-- Atmospheric Background Elements -->
+<!-- =========================================================
+     LEADERSHIP & PRODUCTION EXCELLENCE — SCULPTED ORGANIC SYSTEM
+     Equal Height Alignment · Organic Squircle Portrait Card
+========================================================== -->
+<section class="relative isolate overflow-hidden bg-[#16142a] py-6 sm:py-8 lg:py-10" aria-labelledby="people-title">
+
+  <!-- Atmospheric Background Elements & Topographic Ribbons -->
   <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
-    <div class="about-grid-bg absolute inset-0 opacity-40"></div>
-    <div class="about-glow absolute top-1/2 -left-20 h-[30rem] w-[30rem] rounded-full bg-indigo-600/15"></div>
-    <div class="about-glow absolute bottom-10 right-10 h-[26rem] w-[26rem] rounded-full bg-violet-600/15"></div>
+    <div class="about-glow organic-glow-float absolute top-1/2 -left-20 h-[30rem] w-[30rem] rounded-full bg-indigo-600/15"></div>
+    <div class="about-glow organic-glow-float absolute bottom-10 right-10 h-[26rem] w-[26rem] rounded-full bg-violet-600/15"></div>
+
+    <!-- Organic Animated Contour Ribbon -->
+    <svg class="about-contour-svg absolute -left-20 top-12 h-[500px] w-[500px] opacity-[0.14]" viewBox="0 0 700 600" fill="none">
+      <path class="about-contour-line" d="M20 440C140 260 290 220 420 300 C540 380 620 330 700 210" />
+      <path class="about-contour-line contour-delay-1" d="M0 370C120 180 270 120 400 220 C520 320 610 240 700 110" />
+    </svg>
   </div>
 
   <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
     <!-- Section Eyebrow -->
-    <div class="flex items-center gap-3 border-b border-white/10 pb-5">
-      <div class="inline-flex items-center gap-2.5 rounded-full border border-violet-400/20 bg-white/[0.06] px-4 py-2 text-[10px] font-mono font-bold uppercase tracking-[0.25em] text-violet-200 backdrop-blur-md">
+    <div class="flex items-center gap-3 border-b border-white/10 pb-4 sm:pb-5">
+      <div class="inline-flex items-center gap-2.5 rounded-full border border-violet-400/20 bg-white/[0.06] px-4 py-1.5 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-violet-200 backdrop-blur-md">
         <span class="h-1.5 w-1.5 rounded-full bg-violet-400"></span>
-        <span>THE MAN BEHIND THE JOURNEY</span>
+        <span>LEADERSHIP &amp; PRODUCTION EXCELLENCE</span>
       </div>
       <span class="h-px flex-1 bg-white/10 hidden sm:block"></span>
+      <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-violet-300/60 hidden sm:inline-block">HANDS-ON GOVERNANCE</span>
     </div>
 
     <!-- Section Title -->
-    <div class="mt-10 max-w-3xl">
+    <div class="mt-8 sm:mt-10 max-w-3xl">
       <h2 id="people-title" class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.04em] text-white font-['Space_Grotesk']">
-        The Man Behind <span class="about-gradient-text">the Journey</span>
+        The Leadership Behind <span class="about-gradient-text">Every Experience</span>
       </h2>
     </div>
 
-    <!-- Main Grid: Gallery + Narrative -->
-    <div class="mt-12 grid gap-12 lg:grid-cols-12 lg:gap-16 items-center">
+    <!-- Main Grid: Gallery + Narrative (items-stretch aligns right text exact height of left image) -->
+    <div class="mt-6 sm:mt-8 grid items-stretch gap-6 lg:grid-cols-12 lg:gap-10 xl:gap-12">
 
-      <!-- Gallery Showcase (5 Cols) -->
-      <div class="lg:col-span-5 space-y-4">
+      <!-- Left Column: Leadership Portrait Card (5 Cols) with Organic Squircle Geometry -->
+      <div class="lg:col-span-5 flex flex-col h-full">
+        <figure class="glass-card organic-squircle-left relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] p-3.5 h-full flex flex-col flex-1 shadow-2xl group">
+          <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] w-full flex-1 min-h-[380px] sm:min-h-[440px] lg:min-h-0">
+            <img src="assets/img/brand/bharat-jadhav.jpg" alt="Bharat Jadav, Founder and Managing Director of Trendz Eventz" width="900" height="1100" loading="lazy" decoding="async" class="h-full w-full object-cover rounded-[2rem_1rem_2rem_1rem] transition-transform duration-500 group-hover:scale-105">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/95 via-[#16142a]/30 to-transparent"></div>
 
-        <!-- Founder Portrait Card -->
-        <figure class="glass-card relative overflow-hidden rounded-3xl p-3">
-          <div class="relative overflow-hidden rounded-2xl aspect-[4/5]">
-            <img src="assets/img/brand/bharat-jadhav.jpg" alt="Bharat Jadav, Founder and Managing Director of Trendz Eventz" width="900" height="1100" loading="lazy" decoding="async" class="h-full w-full object-cover">
-            <div class="absolute inset-0 bg-gradient-to-t from-[#16142a] via-transparent to-transparent"></div>
-            <figcaption class="absolute bottom-4 left-4 right-4 rounded-xl border border-white/10 bg-[#1e1c38]/85 p-4 backdrop-blur-md">
-              <strong class="block text-base font-bold text-white font-['Space_Grotesk']">Bharat Jadav</strong>
+            <!-- Floating Verified Beacon Badge -->
+            <div class="absolute top-4 right-4 z-10 inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-[#16142a]/85 px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-violet-200 backdrop-blur-md shadow-lg">
+              <span class="relative flex h-2 w-2">
+                <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
+                <span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
+              </span>
+              <span>FOUNDER LED</span>
+            </div>
+
+            <!-- Figcaption Overlay -->
+            <figcaption class="absolute bottom-4 left-4 right-4 rounded-2xl border border-white/15 bg-[#16142a]/90 p-4 backdrop-blur-xl shadow-xl">
+              <strong class="block text-lg font-bold text-white font-['Space_Grotesk']">Bharat Jadav</strong>
               <span class="font-mono text-xs uppercase tracking-wider text-violet-300">Founder &amp; Managing Director</span>
             </figcaption>
           </div>
         </figure>
-
-        <!-- Experience Vignettes Grid -->
-        <div class="grid grid-cols-2 gap-4" aria-label="Campaign imagery">
-          <figure class="glass-card relative overflow-hidden rounded-2xl p-2">
-            <div class="relative overflow-hidden rounded-xl aspect-[16/10]">
-              <img src="assets/img/work/bombay-dyeing-sales-meet-1.jpg" alt="Trendz Eventz corporate sales meet experience" width="900" height="600" loading="lazy" decoding="async" class="h-full w-full object-cover">
-              <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
-              <figcaption class="absolute bottom-2 left-2 text-[10px] font-mono font-bold uppercase tracking-wider text-white">
-                Corporate Experience
-              </figcaption>
-            </div>
-          </figure>
-
-          <figure class="glass-card relative overflow-hidden rounded-2xl p-2">
-            <div class="relative overflow-hidden rounded-xl aspect-[16/10]">
-              <img src="assets/img/work/cadbury-shubh-aarambh-1.jpg" alt="Trendz Eventz brand activation experience" width="900" height="600" loading="lazy" decoding="async" class="h-full w-full object-cover">
-              <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
-              <figcaption class="absolute bottom-2 left-2 text-[10px] font-mono font-bold uppercase tracking-wider text-white">
-                Brand Activation
-              </figcaption>
-            </div>
-          </figure>
-        </div>
-
       </div>
 
-      <!-- Narrative Copy (7 Cols) -->
-      <div class="lg:col-span-7 space-y-6">
+      <!-- Right Column: Narrative Copy (7 Cols) — Exact Equal Height to Left Image -->
+      <div class="lg:col-span-7 flex flex-col justify-between h-full space-y-6 lg:space-y-0 py-1">
 
-        <p class="text-xl sm:text-2xl font-bold leading-snug text-white font-['Space_Grotesk']">
-          Direct leadership. Hands-on commitment. Every brand brief is personally steered by Bharat Jadav.
-        </p>
+        <div class="glass-card organic-squircle-right rounded-[1.25rem_2.5rem_1.25rem_2.5rem] p-7 sm:p-8 lg:p-9 shadow-xl">
+          <p class="text-xl sm:text-2xl font-bold leading-snug text-white font-['Space_Grotesk']">
+            Direct leadership. Hands-on commitment. Every brand brief is personally steered by senior production directors.
+          </p>
 
-        <p class="text-base sm:text-lg leading-relaxed text-slate-300 font-['Manrope']">
-          For over 15 years, Bharat Jadav has championed a boutique, high-accountability approach to experiential marketing. Rather than handing clients over to layers of account managers, Bharat stays personally involved in the strategy, technical planning, and on-ground execution of every project.
-        </p>
+          <p class="mt-4 text-sm sm:text-base lg:text-[16px] leading-relaxed text-slate-300 font-['Manrope']">
+            For over 15 years, Trendz Eventz has championed a senior-led, high-accountability approach to experiential marketing. Rather than handing clients over to layers of junior coordinators, our leadership stays actively involved in strategy, technical planning, and live on-ground show execution.
+          </p>
 
-        <p class="text-base sm:text-lg leading-relaxed text-slate-300 font-['Manrope']">
-          This hands-on leadership ensures rapid turnaround, agile problem-solving on ground, and uncompromised quality—backed by a trusted network of seasoned production specialists across 50+ cities in India.
-        </p>
+          <p class="mt-4 text-sm sm:text-base lg:text-[16px] leading-relaxed text-slate-300 font-['Manrope']">
+            This hands-on model ensures rapid turnaround, agile problem-solving on ground, and uncompromised show standards—supported by an extensive network of specialized production crews, technical engineers, and fabrication specialists across 50+ cities in India.
+          </p>
+        </div>
 
-        <!-- Agile Leadership Pillars -->
-        <div class="pt-4 flex flex-wrap gap-2.5">
-          <span class="rounded-full border border-violet-400/20 bg-white/[0.04] px-4 py-2 font-mono text-xs uppercase tracking-wider text-violet-200">
-            Direct Founder Oversight
+        <!-- Agile Leadership Pillars (Sculpted Squircle Pills with Micro-Icons) -->
+        <div class="pt-2 flex flex-wrap gap-2.5">
+          <span class="inline-flex items-center gap-2 rounded-full border border-violet-400/25 bg-white/[0.06] px-4 py-2 font-mono text-xs uppercase tracking-wider text-violet-200 backdrop-blur-md transition-all duration-300 hover:border-violet-400/50 hover:bg-violet-500/15">
+            <i data-lucide="shield-check" class="w-3.5 h-3.5 text-violet-400"></i>
+            <span>Senior Director Oversight</span>
           </span>
-          <span class="rounded-full border border-violet-400/20 bg-white/[0.04] px-4 py-2 font-mono text-xs uppercase tracking-wider text-violet-200">
-            Agile Decision-Making
+          <span class="inline-flex items-center gap-2 rounded-full border border-violet-400/25 bg-white/[0.06] px-4 py-2 font-mono text-xs uppercase tracking-wider text-violet-200 backdrop-blur-md transition-all duration-300 hover:border-violet-400/50 hover:bg-violet-500/15">
+            <i data-lucide="zap" class="w-3.5 h-3.5 text-fuchsia-400"></i>
+            <span>Agile Decision-Making</span>
           </span>
-          <span class="rounded-full border border-violet-400/20 bg-white/[0.04] px-4 py-2 font-mono text-xs uppercase tracking-wider text-violet-200">
-            Zero Corporate Layers
+          <span class="inline-flex items-center gap-2 rounded-full border border-violet-400/25 bg-white/[0.06] px-4 py-2 font-mono text-xs uppercase tracking-wider text-violet-200 backdrop-blur-md transition-all duration-300 hover:border-violet-400/50 hover:bg-violet-500/15">
+            <i data-lucide="clock" class="w-3.5 h-3.5 text-cyan-400"></i>
+            <span>Zero Bureaucratic Delays</span>
           </span>
-          <span class="rounded-full border border-violet-400/20 bg-white/[0.04] px-4 py-2 font-mono text-xs uppercase tracking-wider text-violet-200">
-            Hands-On On-Ground Execution
+          <span class="inline-flex items-center gap-2 rounded-full border border-violet-400/25 bg-white/[0.06] px-4 py-2 font-mono text-xs uppercase tracking-wider text-violet-200 backdrop-blur-md transition-all duration-300 hover:border-violet-400/50 hover:bg-violet-500/15">
+            <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-400"></i>
+            <span>Hands-On On-Ground Execution</span>
           </span>
         </div>
 

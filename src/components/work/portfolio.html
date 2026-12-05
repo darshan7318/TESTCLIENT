@@ -1,864 +1,763 @@
     <!-- =====================================================
-         PORTFOLIO
+         KINETIC STICKY DOCK (LIGHT SURFACE CONTROLLER)
+         Zero Numbers · Direct Category Filters · Active Sync
     ====================================================== -->
 
-    <section class="tz-portfolio">
+    <div class="tz-index-section sticky top-0 z-30 py-3 bg-white/90 backdrop-blur-xl border-b border-violet-900/10 shadow-[0_4px_20px_-4px_rgba(76,29,149,0.05)]"
+         id="portfolio-filters-dock"
+         aria-label="Portfolio Category Navigation">
 
-        <div class="tz-portfolio-inner">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-            <!-- Toolbar -->
+            <nav class="tz-index-nav flex items-center gap-1.5 sm:gap-2 overflow-x-auto scrollbar-none py-1"
+                 role="navigation"
+                 aria-label="Production categories">
 
-            <div class="tz-work-toolbar tz-work-reveal">
-
-                <div>
-                    <span class="tz-work-section-label">
-                        Selected Work
+                <button type="button"
+                        class="tz-filter-link active group relative inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-bold transition-all duration-300 select-none shrink-0 text-white"
+                        data-filter="all">
+                    <span class="relative z-10 flex items-center gap-1.5">
+                        <i data-lucide="sparkles" class="h-3.5 w-3.5"></i>
+                        <span>All Work (12)</span>
                     </span>
+                    <span class="tz-tab-pill absolute inset-0 rounded-full bg-[#16142a] shadow-md transition-all duration-300"></span>
+                </button>
 
-                    <h2 class="tz-work-section-title">
-                        Built on ground.
+                <button type="button"
+                        class="tz-filter-link group relative inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-bold transition-all duration-300 select-none shrink-0 text-slate-700"
+                        data-filter="Corporate">
+                    <span class="relative z-10 flex items-center gap-1.5">
+                        <i data-lucide="building-2" class="h-3.5 w-3.5"></i>
+                        <span>Corporate Events</span>
+                    </span>
+                    <span class="tz-tab-pill absolute inset-0 rounded-full bg-[#16142a] opacity-0 shadow-md transition-all duration-300"></span>
+                </button>
+
+                <button type="button"
+                        class="tz-filter-link group relative inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-bold transition-all duration-300 select-none shrink-0 text-slate-700"
+                        data-filter="Retail">
+                    <span class="relative z-10 flex items-center gap-1.5">
+                        <i data-lucide="store" class="h-3.5 w-3.5"></i>
+                        <span>Retail Branding</span>
+                    </span>
+                    <span class="tz-tab-pill absolute inset-0 rounded-full bg-[#16142a] opacity-0 shadow-md transition-all duration-300"></span>
+                </button>
+
+                <button type="button"
+                        class="tz-filter-link group relative inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-bold transition-all duration-300 select-none shrink-0 text-slate-700"
+                        data-filter="Experiential">
+                    <span class="relative z-10 flex items-center gap-1.5">
+                        <i data-lucide="zap" class="h-3.5 w-3.5"></i>
+                        <span>Experiential &amp; BTL</span>
+                    </span>
+                    <span class="tz-tab-pill absolute inset-0 rounded-full bg-[#16142a] opacity-0 shadow-md transition-all duration-300"></span>
+                </button>
+
+                <button type="button"
+                        class="tz-filter-link group relative inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-bold transition-all duration-300 select-none shrink-0 text-slate-700"
+                        data-filter="Launches">
+                    <span class="relative z-10 flex items-center gap-1.5">
+                        <i data-lucide="rocket" class="h-3.5 w-3.5"></i>
+                        <span>National Launches</span>
+                    </span>
+                    <span class="tz-tab-pill absolute inset-0 rounded-full bg-[#16142a] opacity-0 shadow-md transition-all duration-300"></span>
+                </button>
+
+                <button type="button"
+                        class="tz-filter-link group relative inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-bold transition-all duration-300 select-none shrink-0 text-slate-700"
+                        data-filter="Activations">
+                    <span class="relative z-10 flex items-center gap-1.5">
+                        <i data-lucide="users" class="h-3.5 w-3.5"></i>
+                        <span>Field Outreach</span>
+                    </span>
+                    <span class="tz-tab-pill absolute inset-0 rounded-full bg-[#16142a] opacity-0 shadow-md transition-all duration-300"></span>
+                </button>
+
+            </nav>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         EDITORIAL BENTO GALLERY (LIGHT SURFACE WITH DARK LUXURY TILES)
+         Asymmetric Visual Rhythm · Equal Focus on Image & Copy
+         Zero Links / Zero Buttons · Pure Production Showcase
+    ====================================================== -->
+
+    <section class="tz-portfolio-gallery relative py-12 sm:py-16 lg:py-20 bg-white text-slate-900" id="portfolio-showcase" aria-label="Curated production gallery">
+
+        <!-- Subtle Ambient Halos on Light Surface -->
+        <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+            <div class="about-glow absolute top-1/4 -left-20 h-[32rem] w-[32rem] rounded-full bg-violet-600/[0.04]"></div>
+            <div class="about-glow absolute bottom-1/4 -right-20 h-[32rem] w-[32rem] rounded-full bg-fuchsia-600/[0.04]"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+
+            <!-- Gallery Header Status Ribbon -->
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-8 mb-8 border-b border-slate-200">
+                <div>
+                    <span class="text-[11px] font-mono font-bold uppercase tracking-[0.2em] text-violet-700">CURATED PRODUCTION ARCHIVE</span>
+                    <h2 class="mt-1 text-2xl sm:text-3xl font-extrabold text-[#17131f] tracking-tight font-['Space_Grotesk']">
+                        Built on ground. <span class="text-violet-700">Verified live.</span>
                     </h2>
                 </div>
 
-                <div
-                    class="tz-work-filters"
-                    id="portfolio-filters"
-                    role="group"
-                    aria-label="Filter case studies"
-                >
-
-                    <button
-                        type="button"
-                        class="tz-filter is-active"
-                        data-filter="all"
-                        aria-pressed="true"
-                    >
-                        All Work
-                    </button>
-
-                    <button
-                        type="button"
-                        class="tz-filter"
-                        data-filter="Corporate"
-                        aria-pressed="false"
-                    >
-                        Corporate
-                    </button>
-
-                    <button
-                        type="button"
-                        class="tz-filter"
-                        data-filter="Experiential"
-                        aria-pressed="false"
-                    >
-                        Experiential
-                    </button>
-
-                    <button
-                        type="button"
-                        class="tz-filter"
-                        data-filter="Retail"
-                        aria-pressed="false"
-                    >
-                        Retail
-                    </button>
-
-                    <button
-                        type="button"
-                        class="tz-filter"
-                        data-filter="Launches"
-                        aria-pressed="false"
-                    >
-                        Launches
-                    </button>
-
-                    <button
-                        type="button"
-                        class="tz-filter"
-                        data-filter="Activations"
-                        aria-pressed="false"
-                    >
-                        Activations
-                    </button>
-
+                <div class="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-xs font-mono font-semibold text-slate-700 w-fit">
+                    <span class="h-2 w-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                    <span id="gallery-counter">Showing 12 Selected Works</span>
                 </div>
-
             </div>
 
-            <!-- =================================================
-                 FEATURED PROJECT — SAMSUNG
-            ================================================== -->
+            <!-- DYNAMIC BENTO GRID (12-Column Responsive Layout) -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-8" id="gallery-items">
 
-            <article
-                class="tz-featured tz-work-reveal"
-                data-category="Retail"
-            >
+                <!-- =====================================================
+                     TILE 1: SAMSUNG 100-STORE (BENTO LARGE ANCHOR — 8 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-12 lg:col-span-8 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-8 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl"
+                         data-category="Retail">
 
-                <a
-                    href="case-study.html?slug=samsung-store-launch"
-                    class="tz-featured-link"
-                    aria-label="Read Samsung 100-Store Thematic Retail Launch case study"
-                >
-
-                    <div class="tz-featured-media">
-
-                        <img
-                            src="assets/img/work/samsung-store-launch-1.jpg"
-                            alt="Samsung Store Launch"
-                            loading="eager"
-                        >
-
-                        <span class="tz-featured-index">
-                            01
-                        </span>
-
-                        <span class="tz-featured-tag">
-                            Featured Case Study
-                        </span>
-
+                    <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+                        <div class="about-glow absolute -top-16 -left-16 h-64 w-64 rounded-full bg-indigo-600/20"></div>
                     </div>
 
-                    <div class="tz-featured-copy">
+                    <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 items-stretch h-full">
 
-                        <div>
+                        <div class="flex flex-col justify-between py-1">
+                            <div>
+                                <div class="inline-flex items-center gap-2 rounded-full border border-indigo-400/30 bg-white/[0.06] px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-indigo-200 backdrop-blur-md w-fit">
+                                    <span class="h-1.5 w-1.5 rounded-full bg-indigo-400"></span>
+                                    <span>RETAIL LAUNCH</span>
+                                    <span class="text-indigo-400/40">·</span>
+                                    <span class="text-indigo-300 font-semibold">Samsung</span>
+                                </div>
 
-                            <div class="tz-featured-client">
-                                <span>Samsung</span>
-                                <span>100 Stores</span>
+                                <h3 class="mt-3 text-xl sm:text-2xl lg:text-3xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.14]">
+                                    100-Store Thematic <br class="hidden sm:inline">
+                                    <span class="about-gradient-text">Retail Launch</span>
+                                </h3>
+
+                                <p class="mt-2.5 text-xs sm:text-[13px] font-semibold text-violet-100/90 leading-relaxed font-['Manrope']">
+                                    Give a larger-than-life experience to the consumer target group while creating a high feel-good factor and pride for store owners across Mumbai, Pune and Bangalore.
+                                </p>
+
+                                <div class="mt-3.5 flex flex-wrap gap-1.5 sm:gap-2">
+                                    <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-indigo-200 backdrop-blur-sm">
+                                        <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                        Store thematic branding
+                                    </span>
+                                    <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-indigo-200 backdrop-blur-sm">
+                                        <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                        Visual merchandising
+                                    </span>
+                                    <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-indigo-200 backdrop-blur-sm">
+                                        <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                        Pan-India store rollouts
+                                    </span>
+                                </div>
                             </div>
 
-                            <h2 class="tz-featured-title">
-                                100-Store
-                                Thematic
-                                Retail Launch.
-                            </h2>
-
-                            <p class="tz-featured-description">
-                                Give a larger-than-life experience to the
-                                consumer target group while creating a high
-                                feel-good factor and pride for store owners
-                                across Mumbai, Pune and Bangalore.
-                            </p>
-
+                            <div class="mt-5 pt-3.5 border-t border-white/10 flex items-center justify-between">
+                                <div class="flex items-center gap-1.5 text-[11px] text-violet-300/70 font-mono">
+                                    <i data-lucide="store" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                    <span>100 Stores · 3 Hub Cities</span>
+                                </div>
+                                <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                    <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                    <span>Delivered Live</span>
+                                </span>
+                            </div>
                         </div>
 
-                        <div class="tz-featured-bottom">
-
-                            <div class="tz-featured-meta">
-                                Retail Launch<br>
-                                3 Cities
+                        <div class="relative flex flex-col h-full min-h-[260px] md:min-h-[300px]">
+                            <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 h-full w-full aspect-[4/3] md:aspect-auto group/img shadow-2xl bg-black/40">
+                                <img src="assets/img/work/samsung-store-launch-1.jpg"
+                                     alt="Samsung Store Launch"
+                                     loading="lazy"
+                                     class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                                <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                                <div class="absolute top-3.5 right-3.5 rounded-full border border-white/20 bg-black/40 px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                    Featured Production
+                                </div>
+                                <div class="absolute bottom-3.5 left-3.5 right-3.5 text-white">
+                                    <div class="text-[10px] font-mono uppercase tracking-wider text-indigo-300">Synchronicity</div>
+                                    <div class="text-xs sm:text-sm font-bold text-white mt-0.5">Samsung Thematic Store Launch · Pan-India</div>
+                                </div>
                             </div>
-
-                            <span class="tz-featured-arrow" aria-hidden="true">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
                         </div>
 
                     </div>
 
-                </a>
-
-            </article>
-
-            <!-- =================================================
-                 PROJECT GRID
-            ================================================== -->
-
-            <div
-                class="tz-project-grid"
-                id="portfolio-items"
-            >
-
-                <!-- 02 Philips -->
-
-                <article
-                    class="tz-project tz-work-reveal"
-                    data-category="Corporate"
-                >
-                    <a
-                        href="case-study.html?slug=philips-dealers-meet"
-                        class="tz-project-link"
-                    >
-
-                        <div class="tz-project-media">
-
-                            <img
-                                src="assets/img/work/philips-dealers-meet-1.jpg"
-                                alt="Philips Dealers Meet"
-                                loading="lazy"
-                            >
-
-                            <div class="tz-project-overlay"></div>
-
-                            <div class="tz-project-top">
-                                <span class="tz-project-client">
-                                    Philips
-                                </span>
-
-                                <span class="tz-project-scale">
-                                    ~500 Dealers
-                                </span>
-                            </div>
-
-                            <div class="tz-project-content">
-
-                                <span class="tz-project-category">
-                                    Dealer Meet · Goa
-                                </span>
-
-                                <h3 class="tz-project-title">
-                                    National Dealers Meet in Goa
-                                </h3>
-
-                            </div>
-
-                            <span class="tz-project-arrow">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
-                        </div>
-
-                        <p class="tz-project-description">
-                            Celebrating the ₹100 crore sales milestone with
-                            an invitation gala in Goa hosting approximately
-                            500 dealers nationwide.
-                        </p>
-
-                    </a>
                 </article>
 
 
-                <!-- 03 TVS Tyres -->
+                <!-- =====================================================
+                     TILE 2: PHILIPS GOA (BENTO PORTRAIT — 4 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-6 lg:col-span-4 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-7 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl flex flex-col justify-between"
+                         data-category="Corporate">
 
-                <article
-                    class="tz-project tz-work-reveal"
-                    data-category="Launches"
-                >
-                    <a
-                        href="case-study.html?slug=tvs-tyres-launch"
-                        class="tz-project-link"
-                    >
+                    <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+                        <div class="about-glow absolute -top-16 -right-16 h-56 w-56 rounded-full bg-violet-600/20"></div>
+                    </div>
 
-                        <div class="tz-project-media">
+                    <div class="relative z-10 flex flex-col h-full">
 
-                            <img
-                                src="assets/img/work/tvs-tyres-launch-1.jpg"
-                                alt="TVS Tyres Product Launch"
-                                loading="lazy"
-                            >
-
-                            <div class="tz-project-overlay"></div>
-
-                            <div class="tz-project-top">
-
-                                <span class="tz-project-client">
-                                    TVS Tyres
-                                </span>
-
-                                <span class="tz-project-scale">
-                                    10 Cities
-                                </span>
-
+                        <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 aspect-[16/10] sm:aspect-[4/3] group/img shadow-xl bg-black/40 mb-5">
+                            <img src="assets/img/work/philips-dealers-meet-1.jpg"
+                                 alt="Philips Dealers Meet, Goa"
+                                 loading="lazy"
+                                 class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                            <div class="absolute top-3 right-3 rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                ~500 Delegates
                             </div>
-
-                            <div class="tz-project-content">
-
-                                <span class="tz-project-category">
-                                    Dealer Launch · Pan-India
-                                </span>
-
-                                <h3 class="tz-project-title">
-                                    National 10-City Launch Tour
-                                </h3>
-
-                            </div>
-
-                            <span class="tz-project-arrow">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
                         </div>
 
-                        <p class="tz-project-description">
-                            Launch a new range of tyres amongst regional
-                            dealer networks and internal sales teams across
-                            10 major commercial hub cities.
+                        <div class="inline-flex items-center gap-2 rounded-full border border-violet-400/30 bg-white/[0.06] px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-violet-200 backdrop-blur-md w-fit">
+                            <span class="h-1.5 w-1.5 rounded-full bg-violet-400"></span>
+                            <span>CORPORATE CONVENTION</span>
+                            <span class="text-violet-400/40">·</span>
+                            <span class="text-violet-300 font-semibold">Philips</span>
+                        </div>
+
+                        <h3 class="mt-2.5 text-lg sm:text-xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.18]">
+                            National Dealers Meet in Goa
+                        </h3>
+
+                        <p class="mt-2 text-xs text-violet-100/80 leading-relaxed font-['Manrope']">
+                            Celebrating the ₹100 crore sales milestone with an invitation gala in Goa hosting approximately 500 dealers nationwide.
                         </p>
 
-                    </a>
+                        <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-violet-300/70">Goa · National Milestone</span>
+                            <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                <span>Delivered Live</span>
+                            </span>
+                        </div>
+
+                    </div>
+
                 </article>
 
 
-                <!-- 04 Maruti -->
+                <!-- =====================================================
+                     TILE 3: TVS TYRES (BENTO 4 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-6 lg:col-span-4 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-7 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl flex flex-col justify-between"
+                         data-category="Launches">
 
-                <article
-                    class="tz-project tz-work-reveal"
-                    data-category="Activations"
-                >
-                    <a
-                        href="case-study.html?slug=maruti-driving-school"
-                        class="tz-project-link"
-                    >
+                    <div class="relative z-10 flex flex-col h-full">
 
-                        <div class="tz-project-media">
-
-                            <img
-                                src="assets/img/work/maruti-driving-school-1.jpg"
-                                alt="Maruti Driving School Recruitment Drive"
-                                loading="lazy"
-                            >
-
-                            <div class="tz-project-overlay"></div>
-
-                            <div class="tz-project-top">
-
-                                <span class="tz-project-client">
-                                    Maruti MDS
-                                </span>
-
-                                <span class="tz-project-scale">
-                                    ~50 Centres
-                                </span>
-
+                        <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 aspect-[16/10] sm:aspect-[4/3] group/img shadow-xl bg-black/40 mb-5">
+                            <img src="assets/img/work/tvs-tyres-launch-1.jpg"
+                                 alt="TVS Tyres Launch Tour"
+                                 loading="lazy"
+                                 class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                            <div class="absolute top-3 right-3 rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                10 Cities
                             </div>
-
-                            <div class="tz-project-content">
-
-                                <span class="tz-project-category">
-                                    Recruitment · Metro Cities
-                                </span>
-
-                                <h3 class="tz-project-title">
-                                    MDS Recruitment Drive
-                                </h3>
-
-                            </div>
-
-                            <span class="tz-project-arrow">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
                         </div>
 
-                        <p class="tz-project-description">
-                            Create awareness of MDS amongst the target group,
-                            then recruit, onboard and register them across
-                            around 50 driving school centres in metro cities.
+                        <div class="inline-flex items-center gap-2 rounded-full border border-indigo-400/30 bg-white/[0.06] px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-indigo-200 backdrop-blur-md w-fit">
+                            <span class="h-1.5 w-1.5 rounded-full bg-indigo-400"></span>
+                            <span>DEALER LAUNCH</span>
+                            <span class="text-indigo-400/40">·</span>
+                            <span class="text-indigo-300 font-semibold">TVS Tyres</span>
+                        </div>
+
+                        <h3 class="mt-2.5 text-lg sm:text-xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.18]">
+                            National 10-City Launch Tour
+                        </h3>
+
+                        <p class="mt-2 text-xs text-violet-100/80 leading-relaxed font-['Manrope']">
+                            Launch a new range of tyres amongst regional dealer networks and internal sales teams across 10 major commercial hub cities.
                         </p>
 
-                    </a>
+                        <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-violet-300/70">Pan-India · 10 Hub Cities</span>
+                            <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                <span>Delivered Live</span>
+                            </span>
+                        </div>
+
+                    </div>
+
                 </article>
 
 
-                <!-- 05 Lipton MTO -->
+                <!-- =====================================================
+                     TILE 4: MARUTI MDS (BENTO 4 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-6 lg:col-span-4 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-7 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl flex flex-col justify-between"
+                         data-category="Activations">
 
-                <article
-                    class="tz-project tz-work-reveal"
-                    data-category="Experiential"
-                >
-                    <a
-                        href="case-study.html?slug=lipton-mto-activation"
-                        class="tz-project-link"
-                    >
+                    <div class="relative z-10 flex flex-col h-full">
 
-                        <div class="tz-project-media">
-
-                            <img
-                                src="assets/img/work/lipton-mto-activation-1.jpg"
-                                alt="Lipton Modern Trade Sampling"
-                                loading="lazy"
-                            >
-
-                            <div class="tz-project-overlay"></div>
-
-                            <div class="tz-project-top">
-
-                                <span class="tz-project-client">
-                                    Lipton
-                                </span>
-
-                                <span class="tz-project-scale">
-                                    200 Stores
-                                </span>
-
+                        <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 aspect-[16/10] sm:aspect-[4/3] group/img shadow-xl bg-black/40 mb-5">
+                            <img src="assets/img/work/maruti-driving-school-1.jpg"
+                                 alt="Maruti Driving School"
+                                 loading="lazy"
+                                 class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                            <div class="absolute top-3 right-3 rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                ~50 Centres
                             </div>
-
-                            <div class="tz-project-content">
-
-                                <span class="tz-project-category">
-                                    Sampling · Modern Trade
-                                </span>
-
-                                <h3 class="tz-project-title">
-                                    Modern Trade 200-Store Sampling
-                                </h3>
-
-                            </div>
-
-                            <span class="tz-project-arrow">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
                         </div>
 
-                        <p class="tz-project-description">
-                            Sample Lipton Ice Tea amongst the target group
-                            across 200 Hypercity and Big Bazaar stores
-                            nationwide.
+                        <div class="inline-flex items-center gap-2 rounded-full border border-violet-400/30 bg-white/[0.06] px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-violet-200 backdrop-blur-md w-fit">
+                            <span class="h-1.5 w-1.5 rounded-full bg-violet-400"></span>
+                            <span>FIELD OUTREACH</span>
+                            <span class="text-violet-400/40">·</span>
+                            <span class="text-violet-300 font-semibold">Maruti Suzuki</span>
+                        </div>
+
+                        <h3 class="mt-2.5 text-lg sm:text-xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.18]">
+                            MDS Direct Recruitment Drive
+                        </h3>
+
+                        <p class="mt-2 text-xs text-violet-100/80 leading-relaxed font-['Manrope']">
+                            Create awareness of MDS amongst the target group, then recruit, onboard and register them across around 50 driving school centres in metro cities.
                         </p>
 
-                    </a>
+                        <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-violet-300/70">Metro Hubs · Field Force</span>
+                            <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                <span>Delivered Live</span>
+                            </span>
+                        </div>
+
+                    </div>
+
                 </article>
 
 
-                <!-- 06 Lipton Mall -->
+                <!-- =====================================================
+                     TILE 5: LIPTON MTO (BENTO 4 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-6 lg:col-span-4 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-7 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl flex flex-col justify-between"
+                         data-category="Experiential">
 
-                <article
-                    class="tz-project tz-work-reveal"
-                    data-category="Experiential"
-                >
-                    <a
-                        href="case-study.html?slug=lipton-mall-engagement"
-                        class="tz-project-link"
-                    >
+                    <div class="relative z-10 flex flex-col h-full">
 
-                        <div class="tz-project-media">
-
-                            <img
-                                src="assets/img/work/lipton-mall-engagement-1.jpg"
-                                alt="Lipton Mall Activation"
-                                loading="lazy"
-                            >
-
-                            <div class="tz-project-overlay"></div>
-
-                            <div class="tz-project-top">
-
-                                <span class="tz-project-client">
-                                    Lipton
-                                </span>
-
-                                <span class="tz-project-scale">
-                                    Mall Tour
-                                </span>
-
+                        <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 aspect-[16/10] sm:aspect-[4/3] group/img shadow-xl bg-black/40 mb-5">
+                            <img src="assets/img/work/lipton-mto-activation-1.jpg"
+                                 alt="Lipton Modern Trade Sampling"
+                                 loading="lazy"
+                                 class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                            <div class="absolute top-3 right-3 rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                200 Stores
                             </div>
-
-                            <div class="tz-project-content">
-
-                                <span class="tz-project-category">
-                                    Mall Activation
-                                </span>
-
-                                <h3 class="tz-project-title">
-                                    In-Mall Interactive Games Zone
-                                </h3>
-
-                            </div>
-
-                            <span class="tz-project-arrow">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
                         </div>
 
-                        <p class="tz-project-description">
-                            Live interactive games and branded zones bringing
-                            Lipton Ice Tea directly to mall shoppers.
+                        <div class="inline-flex items-center gap-2 rounded-full border border-fuchsia-400/30 bg-white/[0.06] px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-fuchsia-200 backdrop-blur-md w-fit">
+                            <span class="h-1.5 w-1.5 rounded-full bg-fuchsia-400"></span>
+                            <span>MODERN TRADE</span>
+                            <span class="text-fuchsia-400/40">·</span>
+                            <span class="text-fuchsia-300 font-semibold">Lipton</span>
+                        </div>
+
+                        <h3 class="mt-2.5 text-lg sm:text-xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.18]">
+                            Modern Trade 200-Store Sampling
+                        </h3>
+
+                        <p class="mt-2 text-xs text-violet-100/80 leading-relaxed font-['Manrope']">
+                            Sample Lipton Ice Tea amongst the target group across 200 Hypercity and Big Bazaar stores nationwide.
                         </p>
 
-                    </a>
+                        <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-violet-300/70">Pan-India · 200 Stores</span>
+                            <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                <span>Delivered Live</span>
+                            </span>
+                        </div>
+
+                    </div>
+
                 </article>
 
 
-                <!-- 07 Lipton Flash Mob -->
+                <!-- =====================================================
+                     TILE 6: LIPTON FLASH MOB (BENTO PANORAMIC — 8 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-12 lg:col-span-8 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-8 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl"
+                         data-category="Activations">
 
-                <article
-                    class="tz-project tz-work-reveal"
-                    data-category="Activations"
-                >
-                    <a
-                        href="case-study.html?slug=lipton-flash-mob"
-                        class="tz-project-link"
-                    >
+                    <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+                        <div class="about-glow absolute -top-16 -right-16 h-64 w-64 rounded-full bg-purple-600/20"></div>
+                    </div>
 
-                        <div class="tz-project-media">
+                    <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 items-stretch h-full">
 
-                            <img
-                                src="assets/img/work/lipton-flash-mob-1.jpg"
-                                alt="Lipton Flash Mob PR Stunt"
-                                loading="lazy"
-                            >
+                        <div class="flex flex-col justify-between py-1">
+                            <div>
+                                <div class="inline-flex items-center gap-2 rounded-full border border-purple-400/30 bg-white/[0.06] px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-purple-200 backdrop-blur-md w-fit">
+                                    <span class="h-1.5 w-1.5 rounded-full bg-purple-400"></span>
+                                    <span>GUERRILLA PR</span>
+                                    <span class="text-purple-400/40">·</span>
+                                    <span class="text-purple-300 font-semibold">Lipton</span>
+                                </div>
 
-                            <div class="tz-project-overlay"></div>
-
-                            <div class="tz-project-top">
-
-                                <span class="tz-project-client">
-                                    Lipton
-                                </span>
-
-                                <span class="tz-project-scale">
-                                    PR Stunt
-                                </span>
-
-                            </div>
-
-                            <div class="tz-project-content">
-
-                                <span class="tz-project-category">
-                                    Guerrilla · PR
-                                </span>
-
-                                <h3 class="tz-project-title">
-                                    Mall Atrium Flash Mob PR Stunt
+                                <h3 class="mt-3 text-xl sm:text-2xl lg:text-3xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.14]">
+                                    Mall Atrium Flash Mob <br class="hidden sm:inline">
+                                    <span class="about-gradient-text">PR Stunt</span>
                                 </h3>
 
+                                <p class="mt-2.5 text-xs sm:text-[13px] font-semibold text-violet-100/90 leading-relaxed font-['Manrope']">
+                                    A surprise choreographed flash mob in the central mall atrium that drew massive crowds and viral excitement around the brand.
+                                </p>
+
+                                <div class="mt-3.5 flex flex-wrap gap-1.5 sm:gap-2">
+                                    <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-purple-200 backdrop-blur-sm">
+                                        <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                        Choreographed mob
+                                    </span>
+                                    <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-purple-200 backdrop-blur-sm">
+                                        <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                        Central atrium takeover
+                                    </span>
+                                    <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-purple-200 backdrop-blur-sm">
+                                        <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                        Viral PR content
+                                    </span>
+                                </div>
                             </div>
 
-                            <span class="tz-project-arrow">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
+                            <div class="mt-5 pt-3.5 border-t border-white/10 flex items-center justify-between">
+                                <div class="flex items-center gap-1.5 text-[11px] text-violet-300/70 font-mono">
+                                    <i data-lucide="video" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                    <span>Central Atrium · Viral Crowd Surge</span>
+                                </div>
+                                <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                    <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                    <span>Delivered Live</span>
+                                </span>
+                            </div>
                         </div>
 
-                        <p class="tz-project-description">
-                            A surprise choreographed flash mob in the central
-                            mall atrium that drew massive crowds around the brand.
-                        </p>
+                        <div class="relative flex flex-col h-full min-h-[260px] md:min-h-[300px]">
+                            <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 h-full w-full aspect-[4/3] md:aspect-auto group/img shadow-2xl bg-black/40">
+                                <img src="assets/img/work/lipton-flash-mob-1.jpg"
+                                     alt="Lipton Flash Mob"
+                                     loading="lazy"
+                                     class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                                <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                                <div class="absolute top-3.5 right-3.5 rounded-full border border-white/20 bg-black/40 px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                    Viral PR
+                                </div>
+                                <div class="absolute bottom-3.5 left-3.5 right-3.5 text-white">
+                                    <div class="text-[10px] font-mono uppercase tracking-wider text-purple-300">Social Surge</div>
+                                    <div class="text-xs sm:text-sm font-bold text-white mt-0.5">Lipton Flash Mob · Central Atrium Stunt</div>
+                                </div>
+                            </div>
+                        </div>
 
-                    </a>
+                    </div>
+
                 </article>
 
 
-                <!-- 08 Yokohama -->
+                <!-- =====================================================
+                     TILE 7: LIPTON MALL (BENTO 4 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-6 lg:col-span-4 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-7 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl flex flex-col justify-between"
+                         data-category="Experiential">
 
-                <article
-                    class="tz-project tz-work-reveal"
-                    data-category="Activations"
-                >
-                    <a
-                        href="case-study.html?slug=yokohama-road-safety"
-                        class="tz-project-link"
-                    >
+                    <div class="relative z-10 flex flex-col h-full">
 
-                        <div class="tz-project-media">
-
-                            <img
-                                src="assets/img/work/yokohama-road-safety-1.jpg"
-                                alt="Yokohama Road Safety Week"
-                                loading="lazy"
-                            >
-
-                            <div class="tz-project-overlay"></div>
-
-                            <div class="tz-project-top">
-
-                                <span class="tz-project-client">
-                                    Yokohama
-                                </span>
-
-                                <span class="tz-project-scale">
-                                    Expressway
-                                </span>
-
+                        <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 aspect-[16/10] sm:aspect-[4/3] group/img shadow-xl bg-black/40 mb-5">
+                            <img src="assets/img/work/lipton-mall-engagement-1.jpg"
+                                 alt="Lipton Mall Activation"
+                                 loading="lazy"
+                                 class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                            <div class="absolute top-3 right-3 rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                Mall Tour
                             </div>
-
-                            <div class="tz-project-content">
-
-                                <span class="tz-project-category">
-                                    Public Safety · Expressway
-                                </span>
-
-                                <h3 class="tz-project-title">
-                                    Expressway Road Safety Week
-                                </h3>
-
-                            </div>
-
-                            <span class="tz-project-arrow">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
                         </div>
 
-                        <p class="tz-project-description">
-                            Tyre tag distribution at toll nakas on the
-                            Mumbai-Pune Expressway for Road Safety Week in
-                            collaboration with the Traffic Police.
+                        <div class="inline-flex items-center gap-2 rounded-full border border-fuchsia-400/30 bg-white/[0.06] px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-fuchsia-200 backdrop-blur-md w-fit">
+                            <span class="h-1.5 w-1.5 rounded-full bg-fuchsia-400"></span>
+                            <span>MALL TOUR</span>
+                            <span class="text-fuchsia-400/40">·</span>
+                            <span class="text-fuchsia-300 font-semibold">Lipton</span>
+                        </div>
+
+                        <h3 class="mt-2.5 text-lg sm:text-xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.18]">
+                            In-Mall Interactive Games Zone
+                        </h3>
+
+                        <p class="mt-2 text-xs text-violet-100/80 leading-relaxed font-['Manrope']">
+                            Live interactive games and branded zones bringing Lipton Ice Tea directly to high-footfall mall shoppers.
                         </p>
 
-                    </a>
+                        <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-violet-300/70">Metro Malls · Interactive Zone</span>
+                            <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                <span>Delivered Live</span>
+                            </span>
+                        </div>
+
+                    </div>
+
                 </article>
 
 
-                <!-- 09 Cadbury -->
+                <!-- =====================================================
+                     TILE 8: YOKOHAMA (BENTO 4 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-6 lg:col-span-4 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-7 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl flex flex-col justify-between"
+                         data-category="Activations">
 
-                <article
-                    class="tz-project tz-work-reveal"
-                    data-category="Experiential"
-                >
-                    <a
-                        href="case-study.html?slug=cadbury-shubh-aarambh"
-                        class="tz-project-link"
-                    >
+                    <div class="relative z-10 flex flex-col h-full">
 
-                        <div class="tz-project-media">
-
-                            <img
-                                src="assets/img/work/cadbury-shubh-aarambh-1.jpg"
-                                alt="Cadbury Shubh Aarambh Diwali Activity"
-                                loading="lazy"
-                            >
-
-                            <div class="tz-project-overlay"></div>
-
-                            <div class="tz-project-top">
-
-                                <span class="tz-project-client">
-                                    Cadbury
-                                </span>
-
-                                <span class="tz-project-scale">
-                                    10 Malls
-                                </span>
-
+                        <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 aspect-[16/10] sm:aspect-[4/3] group/img shadow-xl bg-black/40 mb-5">
+                            <img src="assets/img/work/yokohama-road-safety-1.jpg"
+                                 alt="Yokohama Road Safety Week"
+                                 loading="lazy"
+                                 class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                            <div class="absolute top-3 right-3 rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                Expressway
                             </div>
-
-                            <div class="tz-project-content">
-
-                                <span class="tz-project-category">
-                                    Festive Activation · Diwali
-                                </span>
-
-                                <h3 class="tz-project-title">
-                                    Shubh Aarambh Diwali Activity
-                                </h3>
-
-                            </div>
-
-                            <span class="tz-project-arrow">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
                         </div>
 
-                        <p class="tz-project-description">
-                            Celebrate the Diwali festival with Cadbury through
-                            thematic setups and festive gifting moments across
-                            10 premier malls in Mumbai and Delhi.
+                        <div class="inline-flex items-center gap-2 rounded-full border border-pink-400/30 bg-white/[0.06] px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-pink-200 backdrop-blur-md w-fit">
+                            <span class="h-1.5 w-1.5 rounded-full bg-pink-400"></span>
+                            <span>PUBLIC SAFETY</span>
+                            <span class="text-pink-400/40">·</span>
+                            <span class="text-pink-300 font-semibold">Yokohama</span>
+                        </div>
+
+                        <h3 class="mt-2.5 text-lg sm:text-xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.18]">
+                            Expressway Road Safety Week
+                        </h3>
+
+                        <p class="mt-2 text-xs text-violet-100/80 leading-relaxed font-['Manrope']">
+                            Tyre tag distribution at toll nakas on the Mumbai-Pune Expressway for Road Safety Week in collaboration with the Traffic Police.
                         </p>
 
-                    </a>
+                        <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-violet-300/70">Expressway · Traffic Police</span>
+                            <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                <span>Delivered Live</span>
+                            </span>
+                        </div>
+
+                    </div>
+
                 </article>
 
 
-                <!-- 10 Bombay Dyeing -->
+                <!-- =====================================================
+                     TILE 9: CADBURY (BENTO 4 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-6 lg:col-span-4 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-7 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl flex flex-col justify-between"
+                         data-category="Experiential">
 
-                <article
-                    class="tz-project tz-work-reveal"
-                    data-category="Corporate"
-                >
-                    <a
-                        href="case-study.html?slug=bombay-dyeing-sales-meet"
-                        class="tz-project-link"
-                    >
+                    <div class="relative z-10 flex flex-col h-full">
 
-                        <div class="tz-project-media">
-
-                            <img
-                                src="assets/img/work/bombay-dyeing-sales-meet-1.jpg"
-                                alt="Bombay Dyeing Sales Meet"
-                                loading="lazy"
-                            >
-
-                            <div class="tz-project-overlay"></div>
-
-                            <div class="tz-project-top">
-
-                                <span class="tz-project-client">
-                                    Bombay Dyeing
-                                </span>
-
-                                <span class="tz-project-scale">
-                                    ~600 Staff
-                                </span>
-
+                        <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 aspect-[16/10] sm:aspect-[4/3] group/img shadow-xl bg-black/40 mb-5">
+                            <img src="assets/img/work/cadbury-shubh-aarambh-1.jpg"
+                                 alt="Cadbury Shubh Aarambh"
+                                 loading="lazy"
+                                 class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                            <div class="absolute top-3 right-3 rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                10 Malls
                             </div>
-
-                            <div class="tz-project-content">
-
-                                <span class="tz-project-category">
-                                    Sales Meet · Pan-India
-                                </span>
-
-                                <h3 class="tz-project-title">
-                                    National Sales Meet & Awards
-                                </h3>
-
-                            </div>
-
-                            <span class="tz-project-arrow">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
                         </div>
 
-                        <p class="tz-project-description">
-                            Felicitate the top commercial employees nationwide
-                            with a convention inviting around 600 sales staff
-                            across India.
+                        <div class="inline-flex items-center gap-2 rounded-full border border-violet-400/30 bg-white/[0.06] px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-violet-200 backdrop-blur-md w-fit">
+                            <span class="h-1.5 w-1.5 rounded-full bg-violet-400"></span>
+                            <span>FESTIVE ACTIVATION</span>
+                            <span class="text-violet-400/40">·</span>
+                            <span class="text-violet-300 font-semibold">Cadbury</span>
+                        </div>
+
+                        <h3 class="mt-2.5 text-lg sm:text-xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.18]">
+                            Shubh Aarambh Diwali Activity
+                        </h3>
+
+                        <p class="mt-2 text-xs text-violet-100/80 leading-relaxed font-['Manrope']">
+                            Celebrate the Diwali festival with Cadbury through thematic setups and festive gifting moments across 10 premier malls in Mumbai and Delhi.
                         </p>
 
-                    </a>
+                        <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-violet-300/70">Mumbai &amp; Delhi · 10 Malls</span>
+                            <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                <span>Delivered Live</span>
+                            </span>
+                        </div>
+
+                    </div>
+
                 </article>
 
 
-                <!-- 11 Vitra -->
+                <!-- =====================================================
+                     TILE 10: BOMBAY DYEING (BENTO 4 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-6 lg:col-span-4 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-7 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl flex flex-col justify-between"
+                         data-category="Corporate">
 
-                <article
-                    class="tz-project tz-work-reveal"
-                    data-category="Corporate"
-                >
-                    <a
-                        href="case-study.html?slug=vitra-annual-meet"
-                        class="tz-project-link"
-                    >
+                    <div class="relative z-10 flex flex-col h-full">
 
-                        <div class="tz-project-media">
-
-                            <img
-                                src="assets/img/work/vitra-annual-meet-1.jpg"
-                                alt="Vitra Annual Meet"
-                                loading="lazy"
-                            >
-
-                            <div class="tz-project-overlay"></div>
-
-                            <div class="tz-project-top">
-
-                                <span class="tz-project-client">
-                                    Vitra
-                                </span>
-
-                                <span class="tz-project-scale">
-                                    Annual Meet
-                                </span>
-
+                        <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 aspect-[16/10] sm:aspect-[4/3] group/img shadow-xl bg-black/40 mb-5">
+                            <img src="assets/img/work/bombay-dyeing-sales-meet-1.jpg"
+                                 alt="Bombay Dyeing Sales Meet"
+                                 loading="lazy"
+                                 class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                            <div class="absolute top-3 right-3 rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                ~600 Staff
                             </div>
-
-                            <div class="tz-project-content">
-
-                                <span class="tz-project-category">
-                                    Corporate AGM
-                                </span>
-
-                                <h3 class="tz-project-title">
-                                    Corporate AGM & Agenda Strategy
-                                </h3>
-
-                            </div>
-
-                            <span class="tz-project-arrow">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
                         </div>
 
-                        <p class="tz-project-description">
-                            Annual General Meeting convention delivering
-                            keynote staging and setting the strategic agenda
-                            for the upcoming fiscal year.
+                        <div class="inline-flex items-center gap-2 rounded-full border border-violet-400/30 bg-white/[0.06] px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-violet-200 backdrop-blur-md w-fit">
+                            <span class="h-1.5 w-1.5 rounded-full bg-violet-400"></span>
+                            <span>SALES CONVENTION</span>
+                            <span class="text-violet-400/40">·</span>
+                            <span class="text-violet-300 font-semibold">Bombay Dyeing</span>
+                        </div>
+
+                        <h3 class="mt-2.5 text-lg sm:text-xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.18]">
+                            National Sales Meet &amp; Awards
+                        </h3>
+
+                        <p class="mt-2 text-xs text-violet-100/80 leading-relaxed font-['Manrope']">
+                            Felicitate the top commercial employees nationwide with an inspiring convention inviting around 600 sales staff across India.
                         </p>
 
-                    </a>
+                        <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-violet-300/70">Pan-India · ~600 Delegates</span>
+                            <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                <span>Delivered Live</span>
+                            </span>
+                        </div>
+
+                    </div>
+
                 </article>
 
 
-                <!-- 12 Hypercity -->
+                <!-- =====================================================
+                     TILE 11: VITRA (BENTO 6 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-6 lg:col-span-6 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-7 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl flex flex-col justify-between"
+                         data-category="Corporate">
 
-                <article
-                    class="tz-project tz-work-reveal"
-                    data-category="Retail"
-                >
-                    <a
-                        href="case-study.html?slug=hypercity-branding-relaunch"
-                        class="tz-project-link"
-                    >
+                    <div class="relative z-10 flex flex-col h-full">
 
-                        <div class="tz-project-media">
-
-                            <img
-                                src="assets/img/work/hypercity-branding-relaunch-1.jpg"
-                                alt="Hypercity Branding Relaunch"
-                                loading="lazy"
-                            >
-
-                            <div class="tz-project-overlay"></div>
-
-                            <div class="tz-project-top">
-
-                                <span class="tz-project-client">
-                                    Hypercity
-                                </span>
-
-                                <span class="tz-project-scale">
-                                    Pan-India
-                                </span>
-
+                        <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 aspect-[16/9] group/img shadow-xl bg-black/40 mb-5">
+                            <img src="assets/img/work/vitra-annual-meet-1.jpg"
+                                 alt="Vitra Annual Meet"
+                                 loading="lazy"
+                                 class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                            <div class="absolute top-3 right-3 rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                Corporate AGM
                             </div>
-
-                            <div class="tz-project-content">
-
-                                <span class="tz-project-category">
-                                    Retail Branding · Relaunch
-                                </span>
-
-                                <h3 class="tz-project-title">
-                                    Store Branding & Re-Launch Tour
-                                </h3>
-
-                            </div>
-
-                            <span class="tz-project-arrow">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
                         </div>
 
-                        <p class="tz-project-description">
-                            Store branding, customer re-engagement and relaunch
-                            activities rolled out across Hypercity
-                            hypermarkets throughout India.
+                        <div class="inline-flex items-center gap-2 rounded-full border border-violet-400/30 bg-white/[0.06] px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-violet-200 backdrop-blur-md w-fit">
+                            <span class="h-1.5 w-1.5 rounded-full bg-violet-400"></span>
+                            <span>KEYNOTE STAGING</span>
+                            <span class="text-violet-400/40">·</span>
+                            <span class="text-violet-300 font-semibold">Vitra</span>
+                        </div>
+
+                        <h3 class="mt-2.5 text-lg sm:text-xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.18]">
+                            Corporate AGM &amp; Agenda Strategy
+                        </h3>
+
+                        <p class="mt-2 text-xs text-violet-100/80 leading-relaxed font-['Manrope']">
+                            Annual General Meeting convention delivering keynote staging and setting the strategic agenda for the upcoming fiscal year.
                         </p>
 
-                    </a>
+                        <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-violet-300/70">Executive Production · AGM</span>
+                            <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                <span>Delivered Live</span>
+                            </span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =====================================================
+                     TILE 12: HYPERCITY (BENTO 6 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-6 lg:col-span-6 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-7 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl flex flex-col justify-between"
+                         data-category="Retail">
+
+                    <div class="relative z-10 flex flex-col h-full">
+
+                        <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 aspect-[16/9] group/img shadow-xl bg-black/40 mb-5">
+                            <img src="assets/img/work/hypercity-branding-relaunch-1.jpg"
+                                 alt="Hypercity Branding Relaunch"
+                                 loading="lazy"
+                                 class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                            <div class="absolute top-3 right-3 rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                Pan-India Chain
+                            </div>
+                        </div>
+
+                        <div class="inline-flex items-center gap-2 rounded-full border border-indigo-400/30 bg-white/[0.06] px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-indigo-200 backdrop-blur-md w-fit">
+                            <span class="h-1.5 w-1.5 rounded-full bg-indigo-400"></span>
+                            <span>RETAIL RELAUNCH</span>
+                            <span class="text-indigo-400/40">·</span>
+                            <span class="text-indigo-300 font-semibold">Hypercity</span>
+                        </div>
+
+                        <h3 class="mt-2.5 text-lg sm:text-xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.18]">
+                            Store Branding &amp; Re-Launch Tour
+                        </h3>
+
+                        <p class="mt-2 text-xs text-violet-100/80 leading-relaxed font-['Manrope']">
+                            Store branding, customer re-engagement and relaunch activities rolled out across Hypercity hypermarkets throughout India.
+                        </p>
+
+                        <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-violet-300/70">Hypermarkets Nationwide</span>
+                            <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                <span>Delivered Live</span>
+                            </span>
+                        </div>
+
+                    </div>
+
                 </article>
 
             </div>
 
-            <!-- Empty filter state -->
-
-            <div
-                class="tz-work-empty"
-                id="portfolio-empty"
-                aria-live="polite"
-            >
-                <div class="tz-work-empty-icon">
-                    <i data-lucide="search-x"></i>
+            <!-- Empty Filter State -->
+            <div class="hidden py-16 text-center border-2 border-dashed border-slate-200 rounded-3xl mt-8" id="gallery-empty">
+                <div class="h-12 w-12 rounded-full bg-violet-50 text-violet-600 flex items-center justify-center mx-auto mb-3">
+                    <i data-lucide="search-x" class="h-6 w-6"></i>
                 </div>
-
-                <h3>
-                    No projects in this category.
-                </h3>
-
-                <p>
-                    Try another capability filter.
-                </p>
+                <h3 class="text-lg font-extrabold text-slate-800 font-['Space_Grotesk']">No projects in this category.</h3>
+                <p class="text-sm text-slate-500 mt-1">Select another filter or click All Work to view the full archive.</p>
             </div>
 
         </div>
 
     </section>
-

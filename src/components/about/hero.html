@@ -1,129 +1,127 @@
 <!-- =========================================================
-     ABOUT HERO — DARK EXPERIENTIAL DESIGN SYSTEM
+     ABOUT HERO — DISTINCT IDENTITY & INTERACTIVE 3D ICON CLOUD
+     Inspired by MagicUI IconCloud · 3D Spherical Client Logo Orbit
 ========================================================== -->
-<section class="relative isolate overflow-hidden bg-[#16142a] pt-32 pb-20 sm:pt-36 sm:pb-24 lg:pt-40 lg:pb-32" aria-labelledby="about-title">
+<section class="relative isolate overflow-hidden bg-[#16142a] pt-24 pb-6 sm:pt-28 sm:pb-8 lg:pt-28 lg:pb-8" aria-labelledby="about-title">
 
   <!-- Atmospheric Background Elements -->
   <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
-    <div class="about-grid-bg absolute inset-0"></div>
-    <div class="about-noise-bg absolute inset-0"></div>
     <!-- Ambient Glow Orbs -->
     <div class="about-glow absolute -top-24 left-1/4 h-[32rem] w-[32rem] rounded-full bg-violet-600/20"></div>
     <div class="about-glow absolute top-1/3 -right-20 h-[28rem] w-[28rem] rounded-full bg-fuchsia-600/15"></div>
     <div class="about-glow absolute bottom-0 left-10 h-[24rem] w-[24rem] rounded-full bg-indigo-600/15"></div>
+
+    <!-- Animated Organic Contour Ribbon -->
+    <svg class="about-contour-svg absolute -right-24 top-16 h-[550px] w-[550px] opacity-[0.16]" viewBox="0 0 700 600" fill="none">
+      <path class="about-contour-line" d="M30 300C100 100 250 40 380 150 C510 260 600 160 680 40" />
+      <path class="about-contour-line contour-delay-1" d="M0 370C120 180 270 120 400 220 C520 320 610 240 700 110" />
+      <path class="about-contour-line contour-delay-2" d="M20 440C140 260 290 220 420 300 C540 380 620 330 700 210" />
+    </svg>
   </div>
 
   <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
-    <!-- Breadcrumb Navigation -->
-    <nav class="mb-6 flex items-center gap-2 text-xs font-mono text-violet-300/60" aria-label="Breadcrumb">
+    <!-- Breadcrumb Navigation with generous top spacing below header -->
+    <nav class="mb-5 sm:mb-6 mt-1 sm:mt-2 flex items-center gap-2 text-xs font-mono text-violet-300/70" aria-label="Breadcrumb">
       <a href="index.html" class="hover:text-white transition-colors duration-200 inline-flex items-center gap-1.5">
-        <i data-lucide="home" class="w-3.5 h-3.5 text-violet-400"></i>
+        <i data-lucide="home" class="w-3.5 h-3.5 text-fuchsia-400"></i>
         <span>Home</span>
       </a>
       <span class="text-violet-400/40">/</span>
-      <span class="text-violet-400 font-semibold">About Us</span>
+      <span class="text-violet-300 font-semibold">About Us</span>
     </nav>
 
-    <div class="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
+    <div class="grid items-center gap-10 lg:grid-cols-12 lg:gap-12 xl:gap-16">
 
-      <!-- Left Column: Copy & CTAs -->
-      <div class="lg:col-span-7">
+      <!-- LEFT COLUMN: Agency Positioning & Production Identity -->
+      <div class="lg:col-span-6 flex flex-col justify-center">
 
         <!-- Eyebrow Pill Badge -->
-        <div class="inline-flex items-center gap-2.5 rounded-full border border-violet-400/25 bg-white/[0.06] px-4 py-2 text-[10px] font-mono font-bold uppercase tracking-[0.25em] text-violet-200 backdrop-blur-md">
+        <div class="inline-flex items-center gap-2.5 rounded-full border border-violet-400/25 bg-white/[0.06] px-4 py-1.5 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-violet-200 backdrop-blur-md shadow-[0_4px_16px_rgba(0,0,0,0.2)] w-fit">
           <span class="relative flex h-2 w-2">
             <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-fuchsia-400 opacity-75"></span>
             <span class="relative inline-flex h-2 w-2 rounded-full bg-fuchsia-400"></span>
           </span>
-          ABOUT US
+          <span>AGENCY OVERVIEW</span>
           <span class="text-violet-400/40">·</span>
-          <span class="text-violet-300/70">15 YEARS OF EXPERIENCE</span>
+          <span class="text-violet-300/70 font-medium">ESTABLISHED 2009</span>
         </div>
 
-        <!-- H1 Main Heading -->
-        <h1 id="about-title" class="mt-6 text-4xl sm:text-5xl lg:text-7xl font-extrabold tracking-[-0.045em] leading-[0.95] text-white font-['Space_Grotesk']">
-          15 Years of <span class="about-gradient-text">Creating Experiences.</span>
-          <br class="hidden sm:inline">
-          Building Brands.
-          <br class="hidden sm:inline">
-          Delivering <span class="text-violet-300 italic font-['Syne'] font-bold">Impact.</span>
+        <!-- H1 Main Heading (Distinct, authoritative, experiential focus) -->
+        <h1 id="about-title" class="mt-5 text-3xl sm:text-4xl md:text-5xl lg:text-[2.85rem] xl:text-[3.25rem] font-black tracking-[-0.035em] leading-[1.06] text-white font-['Space_Grotesk']">
+          The Production Backbone Behind
+          <span class="about-gradient-text block mt-1 sm:mt-1.5">India’s Leading Brand Experiences.</span>
         </h1>
 
-        <!-- Narrative Subtitle (Unique, non-redundant) -->
-        <p class="mt-6 max-w-2xl text-base sm:text-lg lg:text-xl font-normal leading-relaxed text-violet-100/75">
-          An integrated BTL and experiential marketing powerhouse bringing audacious brand concepts to life through rigorous on-ground execution across India.
+        <!-- Narrative Subtitle (Customer-facing, honest, experiential) -->
+        <p class="mt-4 max-w-xl text-xs sm:text-sm lg:text-[15px] leading-relaxed text-violet-100/80 font-['Manrope']">
+          Trendz Eventz is an integrated experiential marketing and on-ground production agency. For over 15+ years, we have translated ambitious creative briefs into disciplined reality—executing corporate conventions, nationwide dealer summits, and retail brand rollouts across 50+ cities.
         </p>
 
-        <!-- Key Metrics Strip -->
-        <div class="mt-8 grid grid-cols-3 gap-4 border-y border-white/10 py-6 max-w-xl">
-          <div>
-            <div class="font-['Space_Grotesk'] text-3xl sm:text-4xl font-bold text-white">15+</div>
-            <div class="mt-1 font-mono text-[10px] uppercase tracking-wider text-violet-300/60">Years Pan-India</div>
-          </div>
-          <div>
-            <div class="font-['Space_Grotesk'] text-3xl sm:text-4xl font-bold text-white">50+</div>
-            <div class="mt-1 font-mono text-[10px] uppercase tracking-wider text-violet-300/60">Cities Activated</div>
-          </div>
-          <div>
-            <div class="font-['Space_Grotesk'] text-3xl sm:text-4xl font-bold text-white">100%</div>
-            <div class="mt-1 font-mono text-[10px] uppercase tracking-wider text-violet-300/60">On-Ground Execution</div>
-          </div>
+        <!-- Operational Proof Highlights (Non-copied, authentic agency commitments) -->
+        <div class="mt-6 flex flex-wrap gap-2 sm:gap-2.5">
+          <span class="inline-flex items-center gap-1.5 rounded-full border border-violet-400/20 bg-white/[0.04] px-3.5 py-1.5 text-[11px] font-medium text-violet-200">
+            <i data-lucide="check-circle-2" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+            <span>Pan-India On-Ground Execution</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5 rounded-full border border-violet-400/20 bg-white/[0.04] px-3.5 py-1.5 text-[11px] font-medium text-violet-200">
+            <i data-lucide="check-circle-2" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+            <span>Senior Director Show Oversight</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5 rounded-full border border-violet-400/20 bg-white/[0.04] px-3.5 py-1.5 text-[11px] font-medium text-violet-200">
+            <i data-lucide="check-circle-2" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+            <span>Turnkey AV &amp; Fabrication Staging</span>
+          </span>
         </div>
 
-        <!-- Action CTAs -->
-        <div class="mt-8 flex flex-wrap items-center gap-4">
-          <a href="#story" class="group inline-flex items-center gap-3 rounded-full bg-white px-6 py-3.5 text-xs font-bold uppercase tracking-wider text-[#1e1c38] transition-all duration-300 hover:bg-violet-100 hover:shadow-[0_10px_25px_-5px_rgba(255,255,255,0.3)] hover:-translate-y-0.5">
+        <!-- Action Trigger CTAs -->
+        <div class="mt-7 flex flex-wrap items-center gap-3.5">
+          <a href="#story" class="group inline-flex items-center gap-3 rounded-full bg-white px-6 py-3.5 text-xs font-bold uppercase tracking-wider text-[#16142a] transition-all duration-300 hover:bg-violet-100 hover:shadow-[0_10px_25px_-5px_rgba(255,255,255,0.3)] hover:-translate-y-0.5">
             <span>Explore Our Story</span>
-            <span class="flex h-6 w-6 items-center justify-center rounded-full bg-[#1e1c38] text-white transition-transform duration-300 group-hover:translate-y-0.5">
+            <span class="flex h-6 w-6 items-center justify-center rounded-full bg-[#16142a] text-white transition-transform duration-300 group-hover:translate-y-0.5">
               <i data-lucide="arrow-down" class="h-3.5 w-3.5"></i>
             </span>
-          </a>
-          <a href="contact.html" class="inline-flex items-center gap-3 rounded-full border border-white/15 bg-white/[0.04] px-6 py-3.5 text-xs font-bold uppercase tracking-wider text-white backdrop-blur-md transition-all duration-300 hover:border-violet-400/40 hover:bg-white/[0.08] hover:-translate-y-0.5">
-            <span>Start a Conversation</span>
-            <i data-lucide="arrow-up-right" class="h-4 w-4 text-violet-300"></i>
           </a>
         </div>
 
       </div>
 
-      <!-- Right Column: Visual Frame with 15-Year Badge -->
-      <div class="relative lg:col-span-5" aria-hidden="true">
+      <!-- RIGHT COLUMN: INTERACTIVE 3D ICON CLOUD (MagicUI style) -->
+      <div class="lg:col-span-6 flex items-center justify-center">
 
-        <!-- Orbital Ring Outline -->
-        <div class="absolute -inset-4 rounded-3xl border border-violet-400/20 rotate-1 pointer-events-none"></div>
+        <div class="relative flex w-full max-w-[480px] lg:max-w-[520px] aspect-square flex-col items-center justify-center overflow-hidden rounded-3xl border border-white/15 bg-white/[0.03] p-3 sm:p-5 backdrop-blur-xl shadow-[0_20px_50px_-15px_rgba(0,0,0,0.6)]">
 
-        <div class="relative overflow-hidden rounded-2xl sm:rounded-3xl border border-white/15 bg-gradient-to-b from-white/10 to-transparent p-2 shadow-[0_25px_60px_-15px_rgba(0,0,0,0.8)] backdrop-blur-sm">
-          <img src="assets/img/work/case-studies-hero-1.jpg" alt="Trendz Eventz experiential event campaign" width="1200" height="800" loading="eager" decoding="async" class="h-full w-full rounded-xl sm:rounded-2xl object-cover">
-          <!-- Subtle Gradient Overlay -->
-          <div class="absolute inset-0 rounded-xl sm:rounded-2xl bg-gradient-to-t from-[#16142a]/80 via-transparent to-transparent"></div>
-        </div>
-
-        <!-- Floating Capability Icon Cloud Chips -->
-        <div class="glass-card absolute -top-4 -right-3 sm:-top-5 sm:-right-5 flex items-center gap-2 rounded-full px-3.5 py-1.5 border border-white/20 bg-[#16142a]/85 shadow-lg text-[11px] font-bold text-white">
-          <i data-lucide="sparkles" class="h-3.5 w-3.5 text-fuchsia-400"></i>
-          <span>Experiential Design</span>
-        </div>
-
-        <div class="glass-card absolute top-1/3 -left-5 sm:-left-6 hidden sm:flex items-center gap-2 rounded-full px-3 py-1.5 border border-white/20 bg-[#16142a]/85 shadow-lg text-[10px] font-bold text-violet-200">
-          <i data-lucide="map-pin" class="h-3 w-3 text-violet-400"></i>
-          <span>Pan-India BTL</span>
-        </div>
-
-        <div class="glass-card absolute -bottom-3 right-4 sm:-bottom-4 sm:right-6 hidden sm:flex items-center gap-2 rounded-full px-3 py-1.5 border border-white/20 bg-[#16142a]/85 shadow-lg text-[10px] font-bold text-emerald-300">
-          <i data-lucide="shield-check" class="h-3 w-3 text-emerald-400"></i>
-          <span>100% On-Ground</span>
-        </div>
-
-        <!-- Floating 15+ Year Experience Pill Badge -->
-        <div class="glass-card absolute -bottom-6 -left-4 sm:-bottom-8 sm:-left-8 flex items-center gap-4 rounded-2xl p-4 sm:p-5">
-          <div class="flex h-14 w-14 sm:h-16 sm:w-16 items-center justify-center rounded-xl bg-gradient-to-br from-violet-600 to-fuchsia-600 text-white shadow-lg">
-            <span class="font-['Space_Grotesk'] text-2xl sm:text-3xl font-black">15+</span>
+          <!-- Radial Ambient Aura behind sphere -->
+          <div class="pointer-events-none absolute inset-0 flex items-center justify-center" aria-hidden="true">
+            <div class="h-64 w-64 rounded-full bg-gradient-to-tr from-violet-600/20 via-fuchsia-600/20 to-indigo-600/10 blur-3xl"></div>
           </div>
-          <div>
-            <div class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-fuchsia-300">ESTABLISHED TRACK RECORD</div>
-            <div class="text-xs sm:text-sm font-semibold text-white">Years of Experiential Excellence</div>
+
+          <!-- Top Cloud Kicker Pill -->
+          <div class="absolute top-3 left-4 right-4 z-10 flex items-center justify-between text-[10px] font-mono text-violet-200/80">
+            <span class="inline-flex items-center gap-1.5 font-bold uppercase tracking-wider">
+              <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              Client Icon Cloud
+            </span>
+            <span class="text-[9px] text-fuchsia-300/80">15+ Years of Trust</span>
           </div>
+
+          <!-- 3D Spherical Canvas Container -->
+          <div class="relative h-full w-full flex-1 flex items-center justify-center">
+            <canvas id="aboutIconCloud" class="h-full w-full cursor-grab active:cursor-grabbing touch-none select-none" style="max-height: 440px;"></canvas>
+          </div>
+
+          <!-- Bottom Control Assurance -->
+          <div class="absolute bottom-2.5 left-4 right-4 z-10 flex items-center justify-between border-t border-white/10 pt-2 text-[10px] text-violet-300/70">
+            <span class="flex items-center gap-1">
+              <i data-lucide="sparkles" class="h-3 w-3 text-fuchsia-400"></i>
+              <span>Hover or drag to rotate 3D sphere</span>
+            </span>
+            <a href="clients.html" class="inline-flex items-center gap-1 font-bold text-fuchsia-300 hover:text-white transition">
+              <span>View Roster</span>
+              <i data-lucide="arrow-right" class="h-3 w-3"></i>
+            </a>
+          </div>
+
         </div>
 
       </div>
@@ -133,3 +131,242 @@
   </div>
 
 </section>
+
+<!-- =========================================================
+     3D SPHERICAL ICON CLOUD ENGINE (MagicUI Architecture)
+========================================================== -->
+<script>
+(function() {
+  const canvas = document.getElementById('aboutIconCloud');
+  if (!canvas) return;
+
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return;
+
+  // 18 spherical points covering marquee enterprise brand partners
+  const brandList = [
+    { name: 'Samsung', src: 'assets/img/clients/samsung.png' },
+    { name: 'Cadbury', src: 'assets/img/clients/cadbury.png' },
+    { name: 'Philips', src: 'assets/img/clients/philips.png' },
+    { name: 'Bombay Dyeing', src: 'assets/img/clients/bombay-dyeing.png' },
+    { name: 'Lipton', src: 'assets/img/clients/lipton.png' },
+    { name: 'Maruti Suzuki', src: 'assets/img/clients/maruti-driving-school.png' },
+    { name: 'TVS Tyres', src: 'assets/img/clients/tvs-tyres.png' },
+    { name: 'Force Motors', src: 'assets/img/clients/force-motors.png' },
+    { name: 'Vitra', src: 'assets/img/clients/vitra.png' },
+    { name: 'Yamaha', src: 'assets/img/clients/yamaha.png' },
+    { name: 'Radio City', src: 'assets/img/clients/radio-city.png' },
+    { name: 'Big FM', src: 'assets/img/clients/big-fm.png' },
+    // Harmonized distributed points for uniform 3D sphere density
+    { name: 'Samsung', src: 'assets/img/clients/samsung.png' },
+    { name: 'Cadbury', src: 'assets/img/clients/cadbury.png' },
+    { name: 'Philips', src: 'assets/img/clients/philips.png' },
+    { name: 'Bombay Dyeing', src: 'assets/img/clients/bombay-dyeing.png' },
+    { name: 'Lipton', src: 'assets/img/clients/lipton.png' },
+    { name: 'Maruti Suzuki', src: 'assets/img/clients/maruti-driving-school.png' }
+  ];
+
+  const count = brandList.length;
+  const icons = [];
+
+  // Pre-load images & calculate Fibonacci distribution
+  brandList.forEach((brand, idx) => {
+    const img = new Image();
+    img.src = brand.src;
+
+    // Fibonacci sphere point distribution
+    const phi = Math.acos(-1 + (2 * idx + 1) / count);
+    const theta = Math.sqrt(count * Math.PI) * phi;
+
+    icons.push({
+      img: img,
+      name: brand.name,
+      baseX: Math.cos(theta) * Math.sin(phi),
+      baseY: Math.sin(theta) * Math.sin(phi),
+      baseZ: Math.cos(phi),
+      x: 0,
+      y: 0,
+      z: 0,
+      projX: 0,
+      projY: 0,
+      scale: 1,
+      alpha: 1
+    });
+  });
+
+  let radius = 130;
+  let canvasW = 0;
+  let canvasH = 0;
+  let dpr = 1;
+
+  function resizeCanvas() {
+    const rect = canvas.getBoundingClientRect();
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvasW = rect.width;
+    canvasH = rect.height;
+    canvas.width = canvasW * dpr;
+    canvas.height = canvasH * dpr;
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.scale(dpr, dpr);
+    // Radius dynamically calibrated to container
+    radius = Math.min(canvasW, canvasH) * 0.38;
+  }
+
+  resizeCanvas();
+  window.addEventListener('resize', resizeCanvas);
+
+  // Rotation Physics & Interactive Tracking
+  let rotationX = 0.2;
+  let rotationY = 0.3;
+  let targetSpeedX = 0.0035;
+  let targetSpeedY = 0.0045;
+  let speedX = targetSpeedX;
+  let speedY = targetSpeedY;
+  let isDragging = false;
+  let prevX = 0;
+  let prevY = 0;
+
+  // Mouse hover tracking (MagicUI interactive drift)
+  canvas.addEventListener('mousemove', function(e) {
+    const rect = canvas.getBoundingClientRect();
+    const x = e.clientX - rect.left - canvasW / 2;
+    const y = e.clientY - rect.top - canvasH / 2;
+    targetSpeedY = (x / canvasW) * 0.018;
+    targetSpeedX = -(y / canvasH) * 0.018;
+  });
+
+  canvas.addEventListener('mouseleave', function() {
+    targetSpeedX = 0.0035;
+    targetSpeedY = 0.0045;
+  });
+
+  // Touch Drag Support for Mobile & Tablet
+  canvas.addEventListener('touchstart', function(e) {
+    if (e.touches.length === 1) {
+      isDragging = true;
+      prevX = e.touches[0].clientX;
+      prevY = e.touches[0].clientY;
+    }
+  }, { passive: true });
+
+  canvas.addEventListener('touchmove', function(e) {
+    if (isDragging && e.touches.length === 1) {
+      const deltaX = e.touches[0].clientX - prevX;
+      const deltaY = e.touches[0].clientY - prevY;
+      prevX = e.touches[0].clientX;
+      prevY = e.touches[0].clientY;
+      speedY = deltaX * 0.006;
+      speedX = -deltaY * 0.006;
+    }
+  }, { passive: true });
+
+  canvas.addEventListener('touchend', function() {
+    isDragging = false;
+    targetSpeedX = 0.0035;
+    targetSpeedY = 0.0045;
+  });
+
+  // Render & Animation Loop
+  function render() {
+    // Smooth dampening towards target velocity
+    speedX += (targetSpeedX - speedX) * 0.06;
+    speedY += (targetSpeedY - speedY) * 0.06;
+
+    rotationX += speedX;
+    rotationY += speedY;
+
+    const cosX = Math.cos(rotationX);
+    const sinX = Math.sin(rotationX);
+    const cosY = Math.cos(rotationY);
+    const sinY = Math.sin(rotationY);
+
+    ctx.clearRect(0, 0, canvasW, canvasH);
+
+    const centerX = canvasW / 2;
+    const centerY = canvasH / 2;
+    const fov = radius * 1.85;
+
+    // Project 3D points
+    icons.forEach(function(icon) {
+      // Rotation around X
+      const y1 = icon.baseY * cosX - icon.baseZ * sinX;
+      const z1 = icon.baseY * sinX + icon.baseZ * cosX;
+
+      // Rotation around Y
+      const x2 = icon.baseX * cosY + z1 * sinY;
+      const z2 = -icon.baseX * sinY + z1 * cosY;
+
+      icon.x = x2 * radius;
+      icon.y = y1 * radius;
+      icon.z = z2 * radius;
+
+      const scale = fov / (fov - icon.z);
+      icon.projX = centerX + icon.x * scale;
+      icon.projY = centerY + icon.y * scale;
+      icon.scale = scale;
+      // Fade back icons for realistic 3D depth perception
+      icon.alpha = Math.max(0.25, Math.min(1.0, (icon.z + radius * 1.1) / (radius * 2.2)));
+    });
+
+    // Painter's algorithm: sort by Z depth
+    icons.sort(function(a, b) {
+      return a.z - b.z;
+    });
+
+    // Render spherical badges
+    const baseSize = Math.max(28, Math.min(48, canvasW * 0.11));
+
+    icons.forEach(function(icon) {
+      const size = baseSize * icon.scale;
+      const x = icon.projX;
+      const y = icon.projY;
+      const radiusBadge = size / 2;
+
+      ctx.save();
+      ctx.globalAlpha = icon.alpha;
+
+      // Outer glow and circular badge disc
+      ctx.beginPath();
+      ctx.arc(x, y, radiusBadge, 0, Math.PI * 2);
+      ctx.fillStyle = '#ffffff';
+      ctx.shadowColor = 'rgba(192, 132, 252, 0.45)';
+      ctx.shadowBlur = 12 * icon.scale;
+      ctx.fill();
+
+      // Sleek neon rim border
+      ctx.lineWidth = Math.max(1, 1.5 * icon.scale);
+      ctx.strokeStyle = 'rgba(168, 85, 247, 0.35)';
+      ctx.stroke();
+
+      // Clip client logo into circular badge
+      if (icon.img && icon.img.complete && icon.img.naturalWidth > 0) {
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(x, y, radiusBadge - 3, 0, Math.PI * 2);
+        ctx.clip();
+
+        // Fit logo with padding
+        const maxDraw = size * 0.75;
+        const aspect = icon.img.naturalWidth / icon.img.naturalHeight;
+        let drawW = maxDraw;
+        let drawH = maxDraw;
+
+        if (aspect > 1) {
+          drawH = maxDraw / aspect;
+        } else {
+          drawW = maxDraw * aspect;
+        }
+
+        ctx.drawImage(icon.img, x - drawW / 2, y - drawH / 2, drawW, drawH);
+        ctx.restore();
+      }
+
+      ctx.restore();
+    });
+
+    requestAnimationFrame(render);
+  }
+
+  requestAnimationFrame(render);
+})();
+</script>

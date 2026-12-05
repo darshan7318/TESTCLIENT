@@ -1,45 +1,165 @@
     <!-- =====================================================
-         HERO
+         HERO — SCULPTED ORGANIC SYSTEM WITH TRANSITION WAVE
     ====================================================== -->
 
-    <section class="tz-work-hero">
-        <div class="tz-work-hero-inner">
+    <section class="tz-work-hero relative isolate overflow-hidden bg-[#16142a] text-white pt-28 sm:pt-32 lg:pt-36 pb-0" aria-label="Work & Case Studies Hero">
 
-            <nav
-                class="tz-work-breadcrumb tz-work-reveal"
-                aria-label="Breadcrumb"
-            >
-                <a href="index.html" class="inline-flex items-center gap-1.5">
+        <!-- Ambient Atmospheric Glow & Organic Contour Ribbon -->
+        <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+            <div class="about-glow absolute -top-20 left-1/4 h-[32rem] w-[32rem] rounded-full bg-violet-600/20 blur-3xl"></div>
+            <div class="about-glow absolute bottom-10 right-10 h-[28rem] w-[28rem] rounded-full bg-fuchsia-600/15 blur-3xl"></div>
+
+            <svg class="absolute -right-24 top-16 h-[550px] w-[550px] opacity-[0.16] pointer-events-none" viewBox="0 0 700 600" fill="none">
+                <path class="tz-contour-line" d="M30 300C100 100 250 40 380 150 C510 260 600 160 680 40" />
+                <path class="tz-contour-line contour-delay-1" d="M0 370C120 180 270 120 400 220 C520 320 610 240 700 110" />
+                <path class="tz-contour-line contour-delay-2" d="M20 440C140 260 290 220 420 300 C540 380 620 330 700 210" />
+            </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 pb-12 sm:pb-16 lg:pb-20">
+
+            <!-- Breadcrumb Navigation -->
+            <nav class="flex items-center gap-2 text-xs font-mono font-medium text-violet-300/80 uppercase tracking-widest mb-6" aria-label="Breadcrumb">
+                <a href="index.html" class="inline-flex items-center gap-1.5 hover:text-white transition-colors duration-200">
                     <i data-lucide="home" class="w-3.5 h-3.5 text-violet-400"></i>
                     <span>Home</span>
                 </a>
-                <span>/</span>
-                <strong>Work & Case Studies</strong>
+                <span class="text-white/20">/</span>
+                <span class="text-violet-200 font-bold">Selected Work</span>
             </nav>
 
-            <div class="tz-work-hero-layout">
+            <!-- Two-Column Hero Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
 
-                <div class="tz-work-reveal">
+                <!-- Left Column: Primary Narrative -->
+                <div class="lg:col-span-7 flex flex-col justify-center">
 
-                    <span class="tz-work-eyebrow">
-                        Proven Track Record
-                    </span>
+                    <div class="inline-flex items-center gap-2 rounded-full border border-violet-400/30 bg-white/[0.06] px-4 py-1.5 text-xs font-mono font-bold uppercase tracking-[0.2em] text-violet-200 backdrop-blur-md w-fit shadow-sm">
+                        <span class="relative flex h-2 w-2">
+                            <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-fuchsia-400 opacity-75"></span>
+                            <span class="relative inline-flex h-2 w-2 rounded-full bg-fuchsia-400"></span>
+                        </span>
+                        <span>PROVEN TRACK RECORD</span>
+                    </div>
 
-                    <h1 class="tz-work-title">
-                        Work that moved
-                        <span class="accent">people, brands & markets.</span>
+                    <h1 class="mt-4 text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white font-['Space_Grotesk'] leading-[1.08]">
+                        Work that moved <br>
+                        <span class="about-gradient-text">people, brands &amp; markets.</span>
                     </h1>
+
+                    <p class="mt-4 max-w-xl text-xs sm:text-sm lg:text-[15px] leading-relaxed text-violet-100/80 font-['Manrope']">
+                        Every project detailed here was delivered by Trendz Eventz on ground. From 500-dealer national conventions in Goa to synchronized 100-store retail rollouts, explore our delivered scale.
+                    </p>
+
+                    <!-- Operational Highlights -->
+                    <div class="mt-6 flex flex-wrap gap-2 sm:gap-2.5">
+                        <span class="inline-flex items-center gap-1.5 rounded-full border border-violet-400/20 bg-white/[0.04] px-3.5 py-1.5 text-[11px] font-medium text-violet-200">
+                            <i data-lucide="check-circle-2" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                            <span>Pan-India On-Ground Delivery</span>
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 rounded-full border border-violet-400/20 bg-white/[0.04] px-3.5 py-1.5 text-[11px] font-medium text-violet-200">
+                            <i data-lucide="check-circle-2" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                            <span>Senior Director Show Oversight</span>
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 rounded-full border border-violet-400/20 bg-white/[0.04] px-3.5 py-1.5 text-[11px] font-medium text-violet-200">
+                            <i data-lucide="check-circle-2" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                            <span>Zero Intermediaries</span>
+                        </span>
+                    </div>
+
+                    <!-- Action Trigger CTA -->
+                    <div class="mt-7 flex flex-wrap items-center gap-3.5">
+                        <a href="#portfolio-showcase" class="group inline-flex items-center gap-3 rounded-full bg-white px-6 py-3.5 text-xs font-bold uppercase tracking-wider text-[#16142a] transition-all duration-300 hover:bg-violet-100 hover:shadow-[0_10px_25px_-5px_rgba(255,255,255,0.3)] hover:-translate-y-0.5">
+                            <span>Explore Portfolio</span>
+                            <span class="flex h-6 w-6 items-center justify-center rounded-full bg-[#16142a] text-white transition-transform duration-300 group-hover:translate-y-0.5">
+                                <i data-lucide="arrow-down" class="h-3.5 w-3.5"></i>
+                            </span>
+                        </a>
+                    </div>
 
                 </div>
 
-                <p class="tz-work-intro tz-work-reveal">
-                    Every project detailed here was delivered by Trendz Eventz
-                    on ground. From 500-dealer conventions to synchronized
-                    100-store retail launches, explore our verified scale.
-                </p>
+                <!-- Right Column: Delivered Track Record Matrix Card -->
+                <div class="lg:col-span-5 flex items-center justify-center">
+
+                    <div class="relative flex w-full flex-col overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/15 bg-white/[0.04] p-6 sm:p-8 backdrop-blur-xl shadow-[0_25px_60px_-15px_rgba(0,0,0,0.6)]">
+
+                        <!-- Radial Ambient Aura behind matrix -->
+                        <div class="pointer-events-none absolute inset-0 flex items-center justify-center" aria-hidden="true">
+                            <div class="h-64 w-64 rounded-full bg-gradient-to-tr from-violet-600/25 via-fuchsia-600/20 to-indigo-600/15 blur-3xl"></div>
+                        </div>
+
+                        <!-- Top Header -->
+                        <div class="relative z-10 flex items-center justify-between border-b border-white/10 pb-4 text-[10px] font-mono text-violet-200/80">
+                            <span class="uppercase tracking-widest">Delivered Production Scale</span>
+                            <span class="flex items-center gap-1.5 text-emerald-400">
+                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                                Verified Deployments
+                            </span>
+                        </div>
+
+                        <!-- 4 Stat Quadrants -->
+                        <div class="relative z-10 grid grid-cols-2 gap-4 sm:gap-6 pt-5">
+
+                            <div class="flex flex-col p-3 sm:p-4 rounded-2xl bg-white/[0.03] border border-white/10">
+                                <span class="text-2xl sm:text-3xl font-extrabold text-white font-['Space_Grotesk'] tracking-tight">500+</span>
+                                <span class="mt-1 text-[11px] font-mono font-bold uppercase tracking-wider text-violet-300">Productions &amp; Meets</span>
+                                <span class="mt-1 text-[11px] text-violet-200/60 font-['Manrope']">Goa, Mumbai, Delhi &amp; 50+ Cities</span>
+                            </div>
+
+                            <div class="flex flex-col p-3 sm:p-4 rounded-2xl bg-white/[0.03] border border-white/10">
+                                <span class="text-2xl sm:text-3xl font-extrabold text-white font-['Space_Grotesk'] tracking-tight">15+</span>
+                                <span class="mt-1 text-[11px] font-mono font-bold uppercase tracking-wider text-fuchsia-300">Years Experience</span>
+                                <span class="mt-1 text-[11px] text-violet-200/60 font-['Manrope']">Enterprise Client Loyalty</span>
+                            </div>
+
+                            <div class="flex flex-col p-3 sm:p-4 rounded-2xl bg-white/[0.03] border border-white/10">
+                                <span class="text-2xl sm:text-3xl font-extrabold text-white font-['Space_Grotesk'] tracking-tight">10</span>
+                                <span class="mt-1 text-[11px] font-mono font-bold uppercase tracking-wider text-indigo-300">Cities In One Tour</span>
+                                <span class="mt-1 text-[11px] text-violet-200/60 font-['Manrope']">Simultaneous Multi-City Rollouts</span>
+                            </div>
+
+                            <div class="flex flex-col p-3 sm:p-4 rounded-2xl bg-white/[0.03] border border-white/10">
+                                <span class="text-2xl sm:text-3xl font-extrabold text-white font-['Space_Grotesk'] tracking-tight">50+</span>
+                                <span class="mt-1 text-[11px] font-mono font-bold uppercase tracking-wider text-purple-300">MDS Centres</span>
+                                <span class="mt-1 text-[11px] text-violet-200/60 font-['Manrope']">Activated for Maruti Suzuki</span>
+                            </div>
+
+                        </div>
+
+                        <!-- Bottom Telemetry Ribbon -->
+                        <div class="relative z-10 mt-5 pt-3.5 border-t border-white/10 flex items-center justify-between text-[11px] font-mono text-violet-300/70">
+                            <span class="flex items-center gap-1.5">
+                                <i data-lucide="shield-check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                <span>100% Direct Delivery</span>
+                            </span>
+                            <a href="#portfolio-showcase" class="inline-flex items-center gap-1 font-bold text-fuchsia-300 hover:text-white transition">
+                                <span>View Case Studies</span>
+                                <i data-lucide="arrow-down" class="h-3 w-3"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
 
             </div>
 
         </div>
-    </section>
 
+        <!-- Curvy Divider: Dark Hero (#16142a) to Light Surface (#ffffff) -->
+        <div class="tz-curvy-divider" style="background:#16142a;" aria-hidden="true">
+            <svg viewBox="0 0 1440 90" fill="none" preserveAspectRatio="none" class="w-full block">
+                <defs>
+                    <linearGradient id="waveWorkNavTransition" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.28"/>
+                        <stop offset="50%" stop-color="#ec4899" stop-opacity="0.20"/>
+                        <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.25"/>
+                    </linearGradient>
+                </defs>
+                <path d="M0,18 C320,78 780,8 1140,68 C1280,88 1380,48 1440,28 L1440,90 L0,90 Z" fill="url(#waveWorkNavTransition)"></path>
+                <path d="M0,40 C360,88 820,20 1180,72 C1300,88 1380,58 1440,42 L1440,90 L0,90 Z" fill="#ffffff"></path>
+            </svg>
+        </div>
+
+    </section>

@@ -1,15 +1,31 @@
+<!-- Enhanced Multi-Layer Curvy Divider: Why Trendz (Light #ffffff) to Capabilities (Dark #24113f) -->
+<div class="tz-curvy-divider" style="background:#ffffff;" aria-hidden="true">
+    <svg viewBox="0 0 1440 120" fill="none" preserveAspectRatio="none" class="w-full block">
+        <defs>
+            <linearGradient id="waveAccent2" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#a855f7" stop-opacity="0.25"/>
+                <stop offset="50%" stop-color="#ec4899" stop-opacity="0.20"/>
+                <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.25"/>
+            </linearGradient>
+        </defs>
+        <!-- Background organic accent wave -->
+        <path d="M0,15 C340,95 800,10 1160,80 C1300,100 1390,55 1440,35 L1440,120 L0,120 Z" fill="url(#waveAccent2)"></path>
+        <!-- Foreground organic wave flowing into #24113f -->
+        <path d="M0,40 C380,115 840,25 1200,90 C1320,105 1390,70 1440,50 L1440,120 L0,120 Z" fill="#24113f"></path>
+    </svg>
+</div>
 <!-- =========================================================
      TRENDZ — ARTISTIC ORGANIC CAPABILITIES
 ========================================================= -->
 <section id="capabilities" class="trendz-art-section">
 
     <!-- Ambient organic artwork -->
-    <div class="art-bg" aria-hidden="true">
+    <div class="art-bg" data-parallax="0.08" aria-hidden="true">
         <div class="art-blob art-blob-1"></div>
         <div class="art-blob art-blob-2"></div>
         <div class="art-blob art-blob-3"></div>
 
-        <svg class="art-ribbon art-ribbon-1" viewBox="0 0 1200 700"
+        <svg class="art-ribbon art-ribbon-1" data-parallax="0.14" viewBox="0 0 1200 700"
              preserveAspectRatio="none">
             <defs>
                 <linearGradient id="ribbonGradient1"
@@ -32,7 +48,7 @@
                 opacity=".16"/>
         </svg>
 
-        <svg class="art-ribbon art-ribbon-2" viewBox="0 0 1200 700"
+        <svg class="art-ribbon art-ribbon-2" data-parallax="-0.10" viewBox="0 0 1200 700"
              preserveAspectRatio="none">
             <defs>
                 <linearGradient id="ribbonGradient2"
@@ -411,7 +427,7 @@
                 </div>
 
                 <a href="services.html" class="art-main-cta">
-                    <span>View All Services</span>
+                    <span>Explore all capabilities</span>
 
                     <span>
                         <i data-lucide="arrow-up-right"></i>
@@ -426,16 +442,14 @@
 </section>
 
 
-<style>
-
-/* =========================================================
+<style>/* =========================================================
    ARTISTIC TRENDZ SYSTEM
 ========================================================= */
 
 .trendz-art-section {
     position: relative;
     overflow: hidden;
-    padding: 7rem 0;
+    padding: 1.5rem 0 2rem 0;
     color: #fff;
     background:
         radial-gradient(
@@ -573,7 +587,7 @@
 
 .art-header {
     position: relative;
-    margin-bottom: 5rem;
+    margin-bottom: 2.5rem;
 }
 
 .art-eyebrow {
@@ -827,18 +841,22 @@
 
 /* ---------- Grid positioning ---------- */
 
-.art-card,
-.art-card-large,
-.art-card-pink,
-.art-card-orange,
-.art-card-cyan,
-.art-card-violet,
+.art-card-large {
+    grid-column: span 7;
+    min-height: 470px;
+}
+
+
+
+
+
+
+
+
+
 .art-card-wide {
-    grid-column: span 4;
-    min-height: 420px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+    grid-column: span 8;
+    min-height: 430px;
 }
 
 
@@ -859,6 +877,7 @@
 }
 
 .art-card-pink {
+    grid-column: span 5;
     background:
         radial-gradient(
             circle at 90% 10%,
@@ -873,6 +892,7 @@
 }
 
 .art-card-orange {
+    grid-column: span 4;
     background:
         radial-gradient(
             circle at 90% 10%,
@@ -887,6 +907,7 @@
 }
 
 .art-card-cyan {
+    grid-column: span 4;
     background:
         radial-gradient(
             circle at 90% 10%,
@@ -901,6 +922,7 @@
 }
 
 .art-card-violet {
+    grid-column: span 4;
     background:
         radial-gradient(
             circle at 90% 10%,
@@ -1035,9 +1057,9 @@
     margin: 0;
 
     font-size:
-        clamp(1.75rem,2.2vw,2.25rem);
+        clamp(2rem,4vw,3.5rem);
 
-    line-height: 1.05;
+    line-height: .95;
 
     letter-spacing: -.045em;
 
@@ -1073,7 +1095,6 @@
 }
 
 
-/* ---------- Link ---------- */
 
 .art-tags {
     display: flex;
@@ -1093,6 +1114,8 @@
     border: 1px solid rgba(255, 255, 255, .14);
     color: rgba(255, 255, 255, .9);
 }
+
+/* ---------- Link ---------- */
 
 .art-link {
     display: inline-flex;
@@ -1155,7 +1178,6 @@
 
 .art-card-watermark {
     position: absolute;
-    z-index: 1;
 
     right: -1rem;
     bottom: -2rem;
@@ -1169,8 +1191,7 @@
 
     letter-spacing: -.08em;
 
-    color: rgba(255,255,255,.025);
-    opacity: .75;
+    color: rgba(255,255,255,.035);
 
     pointer-events: none;
 
@@ -1352,7 +1373,7 @@
 @media (max-width: 1024px) {
 
     .trendz-art-section {
-        padding: 5.5rem 0;
+        padding: 1.5rem 0 2rem 0;
     }
 
     .art-heading-wrap {
@@ -1364,15 +1385,17 @@
         max-width: 650px;
     }
 
-    .art-card,
     .art-card-large,
-    .art-card-wide,
+    .art-card-wide {
+        grid-column: span 12;
+    }
+
     .art-card-pink,
     .art-card-orange,
     .art-card-cyan,
     .art-card-violet {
+    grid-column: span 4;
         grid-column: span 6;
-        min-height: 400px;
     }
 
     .art-connector {
@@ -1384,7 +1407,7 @@
 @media (max-width: 640px) {
 
     .trendz-art-section {
-        padding: 4.5rem 0;
+        padding: 1.25rem 0 1.5rem 0;
     }
 
     .art-heading {
@@ -1393,7 +1416,7 @@
     }
 
     .art-header {
-        margin-bottom: 3rem;
+        margin-bottom: 1.75rem;
     }
 
     .art-canvas {
@@ -1413,6 +1436,7 @@
     .art-card-orange,
     .art-card-cyan,
     .art-card-violet {
+    grid-column: span 4;
         width: 100%;
         min-height: 350px;
         padding: 1.5rem;
@@ -1488,114 +1512,4 @@
         transform: none;
     }
 }
-
 </style>
-
-
-<script>
-document.addEventListener("DOMContentLoaded", () => {
-
-    /* Lucide icons */
-    if (window.lucide) {
-        lucide.createIcons();
-    }
-
-
-    /* Scroll reveal */
-    const cards = document.querySelectorAll(".art-card");
-
-    if (
-        "IntersectionObserver" in window &&
-        !window.matchMedia(
-            "(prefers-reduced-motion: reduce)"
-        ).matches
-    ) {
-
-        const observer = new IntersectionObserver(
-            (entries) => {
-
-                entries.forEach((entry) => {
-
-                    if (!entry.isIntersecting) return;
-
-                    entry.target.classList.add("is-visible");
-
-                    observer.unobserve(entry.target);
-
-                });
-
-            },
-            {
-                threshold: 0.12
-            }
-        );
-
-        cards.forEach((card, index) => {
-
-            card.style.transitionDelay =
-                `${Math.min(index * 70, 350)}ms`;
-
-            observer.observe(card);
-
-        });
-
-    } else {
-
-        cards.forEach(card => {
-            card.classList.add("is-visible");
-        });
-
-    }
-
-
-    /* Subtle pointer-driven organic movement */
-    const section =
-        document.querySelector(".trendz-art-section");
-
-    if (
-        section &&
-        !window.matchMedia(
-            "(prefers-reduced-motion: reduce)"
-        ).matches
-    ) {
-
-        section.addEventListener(
-            "pointermove",
-            (event) => {
-
-                const rect =
-                    section.getBoundingClientRect();
-
-                const x =
-                    (event.clientX - rect.left) /
-                    rect.width - .5;
-
-                const y =
-                    (event.clientY - rect.top) /
-                    rect.height - .5;
-
-                const blobs =
-                    section.querySelectorAll(".art-blob");
-
-                blobs.forEach((blob, index) => {
-
-                    const strength =
-                        (index + 1) * 10;
-
-                    blob.style.transform =
-                        `translate(
-                            ${x * strength}px,
-                            ${y * strength}px
-                        )`;
-
-                });
-
-            },
-            { passive: true }
-        );
-
-    }
-
-});
-</script>
-

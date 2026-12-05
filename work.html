@@ -96,12 +96,6 @@
 <div id="mobile-menu-backdrop" class="tz-mobile-backdrop lg:hidden" aria-hidden="true"></div>
 
 
-<!-- Swiper -->
-  <link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
-  />
-
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -110,2375 +104,1387 @@
     rel="stylesheet"
   />
 
-  <style>
-    html,
-    body {
-      margin: 0;
-      padding: 0;
-      background: #1e1c38;
-    }
-
-    body {
-      font-family: "Manrope", sans-serif;
-      overflow-x: hidden;
-    }
-
-    .trendz-hero {
-      height: 100svh;
-      height: 100dvh;
-      min-height: 0;
-      max-height: 100dvh;
-      overflow: hidden;
-      isolation: isolate;
-    }
-
-    .hero-grid {
-      background-image:
-        linear-gradient(
-          rgba(255,255,255,.055) 1px,
-          transparent 1px
-        ),
-        linear-gradient(
-          90deg,
-          rgba(255,255,255,.055) 1px,
-          transparent 1px
-        );
-      background-size: 56px 56px;
-    }
-
-    .hero-noise {
-      opacity: .055;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.8'/%3E%3C/svg%3E");
-    }
-
-    .hero-glow {
-      filter: blur(80px);
-      will-change: transform;
-    }
-
-    .hero-image {
-      transform: scale(1.04);
-      transition:
-        transform 1.2s cubic-bezier(.16,1,.3,1),
-        filter 1.2s ease;
-    }
-
-    .swiper-slide-active .hero-image {
-      transform: scale(1);
-    }
-
-    .hero-image-wrap::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background:
-        linear-gradient(
-          90deg,
-          rgba(30,28,56,.16),
-          transparent 50%,
-          rgba(17,16,30,.15)
-        ),
-        linear-gradient(
-          180deg,
-          transparent 55%,
-          rgba(17,16,30,.58)
-        );
-      pointer-events: none;
-    }
-
-    .swiper-slide {
-      overflow: hidden;
-    }
-
-    .hero-progress {
-      width: 100%;
-      height: 2px;
-      background: rgba(255,255,255,.18);
-      overflow: hidden;
-    }
-
-    .hero-progress-fill {
-      width: 0%;
-      height: 100%;
-      background: white;
-      transform-origin: left center;
-    }
-
-    .swiper-slide-active .hero-progress-fill {
-      animation: progress 6.5s linear forwards;
-    }
-
-    @keyframes progress {
-      from {
-        width: 0%;
-      }
-
-      to {
-        width: 100%;
-      }
-    }
-
-    .hero-kicker::before {
-      content: "";
-      display: inline-block;
-      width: 7px;
-      height: 7px;
-      margin-right: 10px;
-      border-radius: 999px;
-      background: #d52d91;
-      box-shadow: 0 0 18px rgba(213,45,145,.8);
-    }
-
-    .hero-word {
-      display: inline-block;
-      overflow: hidden;
-      vertical-align: top;
-    }
-
-    .hero-word-inner {
-      display: inline-block;
-      will-change: transform;
-    }
-
-    .magnetic {
-      will-change: transform;
-    }
-
-    @media (max-width: 767px) {
-      .hero-grid {
-        background-size: 32px 32px;
-      }
-    }
-
-    @media (max-height: 680px) and (min-width: 768px) {
-      .hero-main {
-        padding-top: 1.5rem !important;
-        padding-bottom: 1.5rem !important;
-      }
-
-      .hero-heading {
-        font-size: clamp(3rem, 6vw, 5.8rem) !important;
-      }
-
-      .hero-description {
-        display: none;
-      }
-    }
-
-    @media (max-width: 767px) {
-      .trendz-hero {
-        height: 100svh;
-        height: 100dvh;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *,
-      *::before,
-      *::after {
-        scroll-behavior: auto !important;
-        animation-duration: .01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: .01ms !important;
-      }
-    }
-  </style>
-</head>
-
-<body>
-
 <style>
 /* =========================================================
-   TRENDZ WORK — PREMIUM EDITORIAL PORTFOLIO
+   TRENDZ EVENTZ — WORK & CASE STUDIES GALLERY SYSTEM
+   Editorial Bento Gallery · Modern UI Architecture · Zero Numbers
 ========================================================= */
 
 :root {
-    --tz-violet: #5b21b6;
-    --tz-violet-dark: #35115f;
-    --tz-violet-soft: #f5f0ff;
-    --tz-ink: #18131f;
-    --tz-muted: #716a78;
-    --tz-line: rgba(31, 20, 42, .10);
-    --tz-paper: #fcfbfd;
+    --tz-purple: #6d28d9;
+    --tz-purple-dark: #3b176d;
+    --tz-ink: #17131f;
+    --tz-muted: #6b6475;
+    --tz-border: rgba(109, 40, 217, 0.12);
+    --tz-soft: #faf8ff;
 }
 
-/* ---------- Base ---------- */
+/* ---------- Atmosphere (Matching Home, About & Services) ---------- */
 
-.tz-work {
-    position: relative;
-    overflow: hidden;
-    background:
-        linear-gradient(
-            180deg,
-            #fbf9ff 0%,
-            #ffffff 24%,
-            #ffffff 72%,
-            #faf8fc 100%
-        );
-    color: var(--tz-ink);
+.about-glow {
+    filter: blur(90px);
+    will-change: transform;
 }
 
-.tz-work a {
-    text-decoration: none;
+.about-gradient-text {
+    background: linear-gradient(135deg, #c084fc 0%, #f472b6 50%, #e879f9 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
 }
 
-.tz-work ::selection {
-    background: #ddd0f8;
-    color: #24113f;
+.tz-contour-line {
+    stroke: #c4b5fd;
+    stroke-width: 1.2;
+    stroke-dasharray: 8 14;
+    animation: tzWorkContourMove 22s linear infinite;
 }
 
-/* ---------- Ambient background ---------- */
-
-.tz-work-ambient {
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    overflow: hidden;
-    z-index: 0;
-}
-
-.tz-work-orb {
-    position: absolute;
-    border-radius: 999px;
-    filter: blur(10px);
-    opacity: .42;
-    animation: tzFloat 12s ease-in-out infinite alternate;
-}
-
-.tz-work-orb-1 {
-    width: 420px;
-    height: 420px;
-    top: -180px;
-    right: -100px;
-    background:
-        radial-gradient(
-            circle,
-            rgba(168, 85, 247, .25) 0%,
-            rgba(168, 85, 247, 0) 70%
-        );
-}
-
-.tz-work-orb-2 {
-    width: 360px;
-    height: 360px;
-    top: 700px;
-    left: -180px;
-    background:
-        radial-gradient(
-            circle,
-            rgba(59, 130, 246, .13) 0%,
-            rgba(59, 130, 246, 0) 70%
-        );
-    animation-delay: -4s;
-}
-
-.tz-work-orb-3 {
-    width: 460px;
-    height: 460px;
-    bottom: 400px;
-    right: -240px;
-    background:
-        radial-gradient(
-            circle,
-            rgba(236, 72, 153, .11) 0%,
-            rgba(236, 72, 153, 0) 70%
-        );
+.contour-delay-1 {
     animation-delay: -7s;
 }
 
-.tz-work-grid {
-    position: absolute;
-    inset: 0;
-    opacity: .22;
-    background-image:
-        radial-gradient(
-            rgba(91, 33, 182, .22) 1px,
-            transparent 1px
-        );
-    background-size: 28px 28px;
-    mask-image: linear-gradient(
-        to bottom,
-        black 0%,
-        transparent 38%,
-        transparent 68%,
-        black 100%
-    );
+.contour-delay-2 {
+    animation-delay: -14s;
 }
 
-/* ---------- Hero ---------- */
+@keyframes tzWorkContourMove {
+    from { stroke-dashoffset: 0; }
+    to { stroke-dashoffset: 500; }
+}
 
-.tz-work-hero {
+/* ---------- Base Experience Container ---------- */
+
+.tz-work-experience {
     position: relative;
-    z-index: 1;
-    background: #16142a;
-    color: #ffffff;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    padding:
-        clamp(52px, 8vw, 112px)
-        0
-        clamp(52px, 8vw, 100px);
-}
-
-.tz-work-hero .tz-work-breadcrumb a {
-    color: #94a3b8;
-}
-
-.tz-work-hero .tz-work-breadcrumb a:hover {
-    color: #c084fc;
-}
-
-.tz-work-hero .tz-work-breadcrumb span {
-    color: rgba(255, 255, 255, 0.25);
-}
-
-.tz-work-hero .tz-work-breadcrumb strong {
-    color: #c084fc;
-}
-
-.tz-work-hero .tz-work-eyebrow {
-    color: #c084fc;
-}
-
-.tz-work-hero .tz-work-title {
-    color: #ffffff;
-}
-
-.tz-work-hero .tz-work-title .accent {
-    color: #c084fc;
-}
-
-.tz-work-hero .tz-work-intro {
-    color: #cbd5e1;
-}
-
-.tz-work-hero-inner {
-    max-width: 1280px;
-    margin: 0 auto;
-    padding: 0 20px;
-}
-
-@media (min-width: 640px) {
-    .tz-work-hero-inner {
-        padding: 0 28px;
-    }
-}
-
-@media (min-width: 1024px) {
-    .tz-work-hero-inner {
-        padding: 0 40px;
-    }
-}
-
-.tz-work-breadcrumb {
-    display: flex;
-    align-items: center;
-    gap: 9px;
-    margin-bottom: 30px;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: .14em;
-    text-transform: uppercase;
-}
-
-.tz-work-breadcrumb a {
-    color: #8a8390;
-    transition: color .25s ease;
-}
-
-.tz-work-breadcrumb a:hover {
-    color: var(--tz-violet);
-}
-
-.tz-work-breadcrumb span {
-    color: #c8c2cc;
-}
-
-.tz-work-breadcrumb strong {
-    color: var(--tz-violet);
-}
-
-.tz-work-hero-layout {
-    display: grid;
-    grid-template-columns: minmax(0, 1.3fr) minmax(280px, .7fr);
-    gap: clamp(40px, 7vw, 100px);
-    align-items: end;
-}
-
-@media (max-width: 900px) {
-    .tz-work-hero-layout {
-        grid-template-columns: 1fr;
-        gap: 30px;
-    }
-}
-
-.tz-work-eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    color: var(--tz-violet);
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: .18em;
-    text-transform: uppercase;
-    margin-bottom: 22px;
-}
-
-.tz-work-eyebrow::before {
-    content: "";
-    width: 34px;
-    height: 1px;
-    background: currentColor;
-}
-
-.tz-work-title {
-    max-width: 920px;
-    margin: 0;
-    font-family:
-        var(--font-heading, Inter, system-ui, sans-serif);
-    font-size: clamp(48px, 8vw, 104px);
-    line-height: .91;
-    letter-spacing: -.065em;
-    font-weight: 900;
-    color: #17121c;
-}
-
-.tz-work-title .accent {
-    color: var(--tz-violet);
-    font-style: italic;
-    font-weight: 500;
-}
-
-.tz-work-intro {
-    max-width: 440px;
-    margin: 0 0 6px auto;
-    color: #6d6672;
-    font-size: 16px;
-    line-height: 1.8;
-}
-
-@media (max-width: 900px) {
-    .tz-work-intro {
-        margin-left: 0;
-        max-width: 680px;
-    }
-}
-
-/* ---------- Hero proof line ---------- */
-
-.tz-work-proof {
-    position: relative;
-    z-index: 1;
-    max-width: 1280px;
-    margin: 0 auto;
-    padding: 0 20px 48px;
-}
-
-@media (min-width: 640px) {
-    .tz-work-proof {
-        padding-left: 28px;
-        padding-right: 28px;
-    }
-}
-
-@media (min-width: 1024px) {
-    .tz-work-proof {
-        padding-left: 40px;
-        padding-right: 40px;
-    }
-}
-
-.tz-work-proof-inner {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    border-top: 1px solid var(--tz-line);
-    border-bottom: 1px solid var(--tz-line);
-}
-
-@media (max-width: 700px) {
-    .tz-work-proof-inner {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-.tz-work-proof-item {
-    min-height: 112px;
-    padding: 25px 18px;
-    border-right: 1px solid var(--tz-line);
-}
-
-.tz-work-proof-item:last-child {
-    border-right: 0;
-}
-
-@media (max-width: 700px) {
-    .tz-work-proof-item:nth-child(2) {
-        border-right: 0;
-    }
-
-    .tz-work-proof-item:nth-child(-n+2) {
-        border-bottom: 1px solid var(--tz-line);
-    }
-}
-
-.tz-work-proof-number {
-    display: block;
-    color: var(--tz-violet);
-    font-size: 28px;
-    line-height: 1;
-    font-weight: 900;
-    letter-spacing: -.04em;
-}
-
-.tz-work-proof-label {
-    display: block;
-    margin-top: 9px;
-    color: #8b848f;
-    font-size: 9px;
-    line-height: 1.4;
-    letter-spacing: .16em;
-    text-transform: uppercase;
-    font-weight: 800;
-}
-
-/* ---------- Portfolio section ---------- */
-
-.tz-portfolio {
-    position: relative;
-    z-index: 1;
-    padding:
-        36px 0
-        clamp(90px, 10vw, 140px);
-}
-
-.tz-portfolio-inner {
-    max-width: 1280px;
-    margin: 0 auto;
-    padding: 0 20px;
-}
-
-@media (min-width: 640px) {
-    .tz-portfolio-inner {
-        padding-left: 28px;
-        padding-right: 28px;
-    }
-}
-
-@media (min-width: 1024px) {
-    .tz-portfolio-inner {
-        padding-left: 40px;
-        padding-right: 40px;
-    }
-}
-
-/* ---------- Filter ---------- */
-
-.tz-work-toolbar {
-    display: flex;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 30px;
-    margin-bottom: 54px;
-}
-
-@media (max-width: 850px) {
-    .tz-work-toolbar {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-}
-
-.tz-work-section-label {
-    color: #938b98;
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: .2em;
-    text-transform: uppercase;
-    margin-bottom: 10px;
-}
-
-.tz-work-section-title {
-    margin: 0;
-    font-size: clamp(30px, 5vw, 54px);
-    line-height: 1;
-    letter-spacing: -.045em;
-    font-weight: 900;
-    color: #1a151e;
-}
-
-.tz-work-filters {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: flex-end;
-    gap: 7px;
-}
-
-@media (max-width: 850px) {
-    .tz-work-filters {
-        justify-content: flex-start;
-    }
-}
-
-.tz-filter {
-    appearance: none;
-    border: 1px solid #e7e1eb;
-    background: rgba(255,255,255,.72);
-    color: #6d6672;
-    padding: 10px 15px;
-    border-radius: 999px;
-    font-size: 10px;
-    line-height: 1;
-    font-weight: 800;
-    letter-spacing: .07em;
-    text-transform: uppercase;
-    cursor: pointer;
-    transition:
-        color .25s ease,
-        background .25s ease,
-        border-color .25s ease,
-        transform .25s ease;
-}
-
-.tz-filter:hover {
-    color: var(--tz-violet);
-    border-color: #cbb8e8;
-    transform: translateY(-1px);
-}
-
-.tz-filter.is-active {
-    color: #fff;
-    background: var(--tz-violet);
-    border-color: var(--tz-violet);
-    box-shadow: 0 10px 25px rgba(91,33,182,.18);
-}
-
-/* ---------- Featured project ---------- */
-
-.tz-featured {
-    position: relative;
-    margin-bottom: 26px;
-}
-
-.tz-featured-link {
-    display: grid;
-    grid-template-columns: minmax(0, 1.45fr) minmax(320px, .55fr);
-    min-height: 570px;
-    border-radius: 34px;
-    overflow: hidden;
-    background: #24113f;
-    position: relative;
-    isolation: isolate;
-}
-
-@media (max-width: 900px) {
-    .tz-featured-link {
-        grid-template-columns: 1fr;
-        min-height: auto;
-    }
-}
-
-.tz-featured-media {
-    position: relative;
-    min-height: 570px;
-    overflow: hidden;
-}
-
-@media (max-width: 900px) {
-    .tz-featured-media {
-        min-height: 420px;
-    }
-}
-
-@media (max-width: 600px) {
-    .tz-featured-media {
-        min-height: 330px;
-    }
-}
-
-.tz-featured-media img {
-    width: 100%;
-    height: 100%;
-    display: block;
-    object-fit: cover;
-    transition:
-        transform 1.2s cubic-bezier(.2,.7,.2,1),
-        filter .8s ease;
-}
-
-.tz-featured-link:hover .tz-featured-media img {
-    transform: scale(1.055);
-    filter: saturate(1.08);
-}
-
-.tz-featured-media::after {
-    content: "";
-    position: absolute;
-    inset: 0;
+    overflow: clip;
     background:
-        linear-gradient(
-            90deg,
-            rgba(0,0,0,0) 45%,
-            rgba(20,8,34,.34) 100%
-        );
+        radial-gradient(circle at 10% 12%, rgba(124, 58, 237, 0.04), transparent 32rem),
+        radial-gradient(circle at 90% 36%, rgba(236, 72, 153, 0.035), transparent 32rem),
+        #ffffff;
+}
+
+.tz-work-experience *,
+.tz-work-experience *::before,
+.tz-work-experience *::after {
+    box-sizing: border-box;
+}
+
+.tz-work-experience img {
+    display: block;
+}
+
+/* ---------- Ambient Background System ---------- */
+
+.tz-ambient {
+    position: absolute;
+    inset: 0;
     pointer-events: none;
+    overflow: hidden;
 }
 
-.tz-featured-index {
+.tz-orb {
     position: absolute;
-    top: 24px;
-    left: 24px;
-    z-index: 2;
-    width: 48px;
-    height: 48px;
-    display: grid;
-    place-items: center;
-    border: 1px solid rgba(255,255,255,.35);
-    border-radius: 50%;
-    color: #fff;
-    background: rgba(31,12,49,.26);
-    backdrop-filter: blur(12px);
-    font-size: 11px;
-    font-weight: 900;
-}
-
-.tz-featured-tag {
-    position: absolute;
-    left: 24px;
-    bottom: 24px;
-    z-index: 2;
-    color: #fff;
-    background: rgba(24,13,37,.62);
-    border: 1px solid rgba(255,255,255,.22);
     border-radius: 999px;
-    padding: 9px 13px;
-    font-size: 9px;
-    font-weight: 900;
-    letter-spacing: .14em;
-    text-transform: uppercase;
-    backdrop-filter: blur(14px);
+    filter: blur(60px);
+    opacity: 0.32;
+    animation: tzFloat 14s ease-in-out infinite alternate;
 }
 
-.tz-featured-copy {
-    position: relative;
-    z-index: 2;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    padding: clamp(34px, 5vw, 64px);
-    color: #fff;
-    background:
-        radial-gradient(
-            circle at 90% 10%,
-            rgba(192,132,252,.22),
-            transparent 35%
-        ),
-        linear-gradient(
-            145deg,
-            #281340 0%,
-            #3a1760 100%
-        );
+.tz-orb-1 {
+    width: 320px;
+    height: 320px;
+    top: 6rem;
+    left: -8rem;
+    background: rgba(139, 92, 246, 0.12);
 }
 
-.tz-featured-copy::before {
-    content: "";
-    position: absolute;
+.tz-orb-2 {
+    width: 280px;
+    height: 280px;
+    top: 42rem;
+    right: -7rem;
+    background: rgba(236, 72, 153, 0.09);
+    animation-delay: -4s;
+}
+
+.tz-orb-3 {
     width: 240px;
     height: 240px;
-    right: -110px;
-    bottom: -100px;
-    border: 1px solid rgba(255,255,255,.15);
-    border-radius: 48% 52% 62% 38%;
-    transform: rotate(-22deg);
-    pointer-events: none;
-}
-
-.tz-featured-client {
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 15px;
-    color: rgba(255,255,255,.65);
-    font-size: 10px;
-    font-weight: 900;
-    letter-spacing: .15em;
-    text-transform: uppercase;
-}
-
-.tz-featured-client span:last-child {
-    color: #d9bdfd;
-}
-
-.tz-featured-title {
-    position: relative;
-    margin: 34px 0 18px;
-    max-width: 560px;
-    font-size: clamp(38px, 5vw, 64px);
-    line-height: .94;
-    letter-spacing: -.055em;
-    font-weight: 900;
-}
-
-.tz-featured-description {
-    position: relative;
-    max-width: 520px;
-    color: rgba(255,255,255,.72);
-    font-size: 14px;
-    line-height: 1.75;
-}
-
-.tz-featured-bottom {
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-    padding-top: 30px;
-    margin-top: 35px;
-    border-top: 1px solid rgba(255,255,255,.15);
-}
-
-.tz-featured-meta {
-    color: rgba(255,255,255,.48);
-    font-size: 9px;
-    line-height: 1.6;
-    letter-spacing: .14em;
-    text-transform: uppercase;
-    font-weight: 800;
-}
-
-.tz-featured-arrow {
-    width: 50px;
-    height: 50px;
-    display: grid;
-    place-items: center;
-    border: 1px solid rgba(255,255,255,.28);
-    border-radius: 50%;
-    color: #fff;
-    transition:
-        transform .35s ease,
-        background .35s ease,
-        border-color .35s ease;
-}
-
-.tz-featured-link:hover .tz-featured-arrow {
-    transform: translate(5px, -5px);
-    background: rgba(255,255,255,.1);
-    border-color: rgba(255,255,255,.55);
-}
-
-/* ---------- Project grid ---------- */
-
-.tz-project-grid {
-    display: grid;
-    grid-template-columns: repeat(12, minmax(0, 1fr));
-    gap: 26px;
-}
-
-@media (max-width: 900px) {
-    .tz-project-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-@media (max-width: 620px) {
-    .tz-project-grid {
-        grid-template-columns: 1fr;
-    }
-}
-
-/* ---------- Project item ---------- */
-
-.tz-project {
-    position: relative;
-    min-width: 0;
-}
-
-.tz-project:nth-child(1) {
-    grid-column: span 7;
-}
-
-.tz-project:nth-child(2) {
-    grid-column: span 5;
-}
-
-.tz-project:nth-child(3) {
-    grid-column: span 5;
-}
-
-.tz-project:nth-child(4) {
-    grid-column: span 7;
-}
-
-.tz-project:nth-child(5) {
-    grid-column: span 4;
-}
-
-.tz-project:nth-child(6) {
-    grid-column: span 8;
-}
-
-.tz-project:nth-child(7) {
-    grid-column: span 8;
-}
-
-.tz-project:nth-child(8) {
-    grid-column: span 4;
-}
-
-.tz-project:nth-child(9) {
-    grid-column: span 5;
-}
-
-.tz-project:nth-child(10) {
-    grid-column: span 7;
-}
-
-.tz-project:nth-child(11) {
-    grid-column: span 7;
-}
-
-.tz-project:nth-child(12) {
-    grid-column: span 5;
-}
-
-@media (max-width: 900px) {
-    .tz-project {
-        grid-column: span 1 !important;
-    }
-}
-
-.tz-project.is-hidden {
-    display: none;
-}
-
-.tz-project-link {
-    display: block;
-    color: inherit;
-}
-
-.tz-project-media {
-    position: relative;
-    aspect-ratio: 1.38 / 1;
-    overflow: hidden;
-    border-radius: 26px;
-    background: #eeeaf0;
-}
-
-.tz-project:nth-child(2n) .tz-project-media {
-    aspect-ratio: 1 / 1.03;
-}
-
-.tz-project:nth-child(3n) .tz-project-media {
-    aspect-ratio: 1.55 / 1;
-}
-
-.tz-project-media img {
-    width: 100%;
-    height: 100%;
-    display: block;
-    object-fit: cover;
-    transition:
-        transform 1s cubic-bezier(.2,.7,.2,1),
-        filter .8s ease;
-}
-
-.tz-project-link:hover .tz-project-media img {
-    transform: scale(1.065);
-    filter: saturate(1.06);
-}
-
-.tz-project-overlay {
-    position: absolute;
-    inset: 0;
-    background:
-        linear-gradient(
-            to top,
-            rgba(24,13,34,.72) 0%,
-            rgba(24,13,34,.08) 48%,
-            transparent 70%
-        );
-    opacity: .72;
-    transition: opacity .45s ease;
-}
-
-.tz-project-link:hover .tz-project-overlay {
-    opacity: .9;
-}
-
-.tz-project-top {
-    position: absolute;
-    top: 17px;
-    left: 17px;
-    right: 17px;
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 12px;
-    z-index: 2;
-}
-
-.tz-project-client {
-    display: inline-flex;
-    align-items: center;
-    min-height: 28px;
-    padding: 0 11px;
-    border-radius: 999px;
-    background: rgba(255,255,255,.91);
-    color: #211b25;
-    font-size: 9px;
-    line-height: 1;
-    font-weight: 900;
-    letter-spacing: .1em;
-    text-transform: uppercase;
-    backdrop-filter: blur(12px);
-}
-
-.tz-project-scale {
-    display: inline-flex;
-    align-items: center;
-    min-height: 28px;
-    padding: 0 11px;
-    border-radius: 999px;
-    background: rgba(91,33,182,.92);
-    color: #fff;
-    font-size: 9px;
-    line-height: 1;
-    font-weight: 900;
-    letter-spacing: .07em;
-    text-transform: uppercase;
-    box-shadow: 0 8px 20px rgba(44,15,82,.18);
-}
-
-.tz-project-content {
-    position: absolute;
-    left: 22px;
-    right: 22px;
-    bottom: 20px;
-    z-index: 3;
-    color: #fff;
-}
-
-.tz-project-category {
-    display: block;
-    margin-bottom: 7px;
-    color: rgba(255,255,255,.65);
-    font-size: 9px;
-    line-height: 1.3;
-    font-weight: 900;
-    letter-spacing: .16em;
-    text-transform: uppercase;
-}
-
-.tz-project-title {
-    margin: 0;
-    font-size: clamp(23px, 3vw, 35px);
-    line-height: .98;
-    letter-spacing: -.045em;
-    font-weight: 900;
-}
-
-.tz-project-arrow {
-    position: absolute;
-    right: 21px;
-    bottom: 21px;
-    width: 39px;
-    height: 39px;
-    display: grid;
-    place-items: center;
-    border: 1px solid rgba(255,255,255,.4);
-    border-radius: 50%;
-    color: #fff;
-    background: rgba(20,10,29,.18);
-    backdrop-filter: blur(10px);
-    opacity: 0;
-    transform: translate(-6px, 6px);
-    transition:
-        opacity .35s ease,
-        transform .35s ease;
-}
-
-.tz-project-link:hover .tz-project-arrow {
-    opacity: 1;
-    transform: translate(0, 0);
-}
-
-.tz-project-description {
-    max-width: 540px;
-    margin: 15px 0 0;
-    color: #6d6672;
-    font-size: 13px;
-    line-height: 1.65;
-}
-
-/* ---------- Empty state ---------- */
-
-.tz-work-empty {
-    display: none;
-    padding: 70px 20px;
-    text-align: center;
-    border: 1px dashed #dcd5e2;
-    border-radius: 28px;
-    background: #fcfbfd;
-}
-
-.tz-work-empty.is-visible {
-    display: block;
-}
-
-.tz-work-empty-icon {
-    width: 50px;
-    height: 50px;
-    margin: 0 auto 15px;
-    display: grid;
-    place-items: center;
-    border-radius: 50%;
-    background: #f1eafd;
-    color: var(--tz-violet);
-}
-
-.tz-work-empty h3 {
-    margin: 0 0 7px;
-    font-size: 22px;
-    font-weight: 900;
-}
-
-.tz-work-empty p {
-    margin: 0;
-    color: #817985;
-    font-size: 13px;
-}
-
-/* ---------- Bottom CTA ---------- */
-
-.tz-work-cta {
-    position: relative;
-    z-index: 1;
-    padding: 0 20px 100px;
-}
-
-.tz-work-cta-inner {
-    max-width: 1280px;
-    margin: 0 auto;
-    position: relative;
-    overflow: hidden;
-    border-radius: 36px;
-    padding: clamp(42px, 7vw, 80px);
-    background:
-        radial-gradient(
-            circle at 85% 20%,
-            rgba(192,132,252,.26),
-            transparent 30%
-        ),
-        radial-gradient(
-            circle at 10% 100%,
-            rgba(236,72,153,.15),
-            transparent 28%
-        ),
-        linear-gradient(
-            135deg,
-            #24113f 0%,
-            #431766 100%
-        );
-    color: #fff;
-}
-
-.tz-work-cta-inner::before {
-    content: "";
-    position: absolute;
-    width: 390px;
-    height: 180px;
-    right: -90px;
-    bottom: -90px;
-    border: 1px solid rgba(255,255,255,.14);
-    border-radius: 50%;
-    transform: rotate(-12deg);
-}
-
-.tz-work-cta-inner::after {
-    content: "";
-    position: absolute;
-    width: 220px;
-    height: 220px;
-    left: -120px;
-    top: -130px;
-    border: 1px solid rgba(255,255,255,.1);
-    border-radius: 44% 56% 52% 48%;
-    transform: rotate(28deg);
-}
-
-.tz-work-cta-content {
-    position: relative;
-    z-index: 2;
-    max-width: 820px;
-}
-
-.tz-work-cta-kicker {
-    display: block;
-    margin-bottom: 17px;
-    color: #d9bdfd;
-    font-size: 10px;
-    font-weight: 900;
-    letter-spacing: .2em;
-    text-transform: uppercase;
-}
-
-.tz-work-cta-title {
-    margin: 0;
-    font-size: clamp(38px, 6vw, 72px);
-    line-height: .94;
-    letter-spacing: -.055em;
-    font-weight: 900;
-}
-
-.tz-work-cta-copy {
-    max-width: 650px;
-    margin: 22px 0 30px;
-    color: rgba(255,255,255,.68);
-    font-size: 15px;
-    line-height: 1.75;
-}
-
-.tz-work-cta-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
-.tz-work-cta-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    min-height: 48px;
-    padding: 0 20px;
-    border-radius: 999px;
-    font-size: 10px;
-    font-weight: 900;
-    letter-spacing: .1em;
-    text-transform: uppercase;
-    transition:
-        transform .25s ease,
-        box-shadow .25s ease,
-        background .25s ease;
-}
-
-.tz-work-cta-btn-primary {
-    background: #fff;
-    color: #2c1742;
-}
-
-.tz-work-cta-btn-primary:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 14px 35px rgba(0,0,0,.18);
-}
-
-.tz-work-cta-btn-outline {
-    color: #fff;
-    border: 1px solid rgba(255,255,255,.28);
-    background: rgba(255,255,255,.06);
-}
-
-.tz-work-cta-btn-outline:hover {
-    transform: translateY(-2px);
-    background: rgba(255,255,255,.1);
-}
-
-/* ---------- Reveal ---------- */
-
-.tz-work-reveal {
-    opacity: 0;
-    transform: translateY(30px);
-}
-
-.tz-work-reveal.is-visible {
-    opacity: 1;
-    transform: translateY(0);
-    transition:
-        opacity .85s cubic-bezier(.2,.7,.2,1),
-        transform .85s cubic-bezier(.2,.7,.2,1);
-}
-
-/* ---------- Responsive ---------- */
-
-@media (max-width: 600px) {
-    .tz-work-hero {
-        padding-top: 42px;
-    }
-
-    .tz-work-title {
-        font-size: clamp(43px, 15vw, 70px);
-    }
-
-    .tz-work-proof-item {
-        min-height: 92px;
-        padding: 19px 14px;
-    }
-
-    .tz-work-proof-number {
-        font-size: 24px;
-    }
-
-    .tz-work-toolbar {
-        margin-bottom: 35px;
-    }
-
-    .tz-work-filters {
-        width: 100%;
-    }
-
-    .tz-filter {
-        font-size: 9px;
-        padding: 9px 12px;
-    }
-
-    .tz-featured-link {
-        border-radius: 24px;
-    }
-
-    .tz-featured-copy {
-        padding: 30px 25px 34px;
-    }
-
-    .tz-featured-title {
-        font-size: 40px;
-    }
-
-    .tz-project-media,
-    .tz-project:nth-child(2n) .tz-project-media,
-    .tz-project:nth-child(3n) .tz-project-media {
-        aspect-ratio: 1.18 / 1;
-    }
-
-    .tz-project-arrow {
-        opacity: 1;
-        transform: none;
-    }
-
-    .tz-work-cta {
-        padding-bottom: 70px;
-    }
-
-    .tz-work-cta-inner {
-        border-radius: 27px;
-    }
-}
-
-/* ---------- Reduced motion ---------- */
-
-@media (prefers-reduced-motion: reduce) {
-    .tz-work-orb {
-        animation: none !important;
-    }
-
-    .tz-project-media img,
-    .tz-featured-media img,
-    .tz-featured-arrow,
-    .tz-project-arrow,
-    .tz-filter {
-        transition: none !important;
-    }
-
-    .tz-work-reveal {
-        opacity: 1 !important;
-        transform: none !important;
-    }
+    top: 90rem;
+    left: 6%;
+    background: rgba(59, 130, 246, 0.07);
+    animation-delay: -7s;
 }
 
 @keyframes tzFloat {
     from {
         transform: translate3d(0, 0, 0) scale(1);
     }
-
     to {
-        transform: translate3d(0, 24px, 0) scale(1.04);
+        transform: translate3d(24px, -28px, 0) scale(1.06);
+    }
+}
+
+/* =========================================================
+   PORTFOLIO STICKY FILTER DOCK (LIGHT SURFACE CONTROLLER)
+========================================================= */
+
+.tz-index-section {
+    position: relative;
+    padding: 0.6rem 0;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(109, 40, 217, 0.08);
+    z-index: 20;
+}
+
+.tz-index-nav {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.tz-index-nav::-webkit-scrollbar {
+    display: none;
+}
+
+.tz-filter-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.45rem 1rem;
+    color: #475569;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+    text-decoration: none;
+    border-radius: 999px;
+    border: none;
+    background: transparent;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.tz-filter-link:hover:not(.active) {
+    color: #16142a;
+    background: rgba(109, 40, 217, 0.05);
+}
+
+.tz-filter-link.active {
+    color: #ffffff;
+}
+
+.tz-tab-pill {
+    position: absolute;
+    inset: 0;
+    border-radius: 999px;
+    background: #16142a;
+    box-shadow: 0 4px 16px rgba(22, 20, 42, 0.3);
+    opacity: 0;
+    transform: scale(0.96);
+    transition: opacity 0.3s ease, transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    pointer-events: none;
+}
+
+.tz-filter-link.active .tz-tab-pill {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* =========================================================
+   EDITORIAL BENTO GALLERY TILES (DARK LUXURY ON LIGHT SURFACE)
+========================================================= */
+
+.tz-portfolio-gallery {
+    position: relative;
+    background: #ffffff;
+}
+
+.gallery-tile {
+    will-change: transform, opacity;
+    transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+                box-shadow 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+                border-color 0.45s ease;
+}
+
+.gallery-tile:hover {
+    transform: translateY(-4px) scale(1.004);
+    box-shadow: 0 24px 50px -12px rgba(124, 58, 237, 0.25), 0 0 0 1px rgba(192, 132, 252, 0.25);
+    border-color: rgba(192, 132, 252, 0.4);
+}
+
+.gallery-tile.is-filtered-out {
+    display: none !important;
+}
+
+/* =========================================================
+   WORK CLOSING CTA STATEMENT (DARK LUXURY ON WHITE SURFACE)
+========================================================= */
+
+.tz-work-cta {
+    position: relative;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 3rem 1.25rem 4rem;
+}
+
+.tz-work-cta-inner {
+    position: relative;
+    overflow: hidden;
+    min-height: 360px;
+    display: flex;
+    align-items: center;
+    padding: clamp(2.5rem, 5vw, 4.5rem);
+    border-radius: 4rem 1.25rem 4rem 1.25rem;
+    background: linear-gradient(125deg, #16142a 0%, #2e1065 48%, #5b21b6 100%);
+    box-shadow: 0 30px 85px rgba(22, 20, 42, 0.28);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.tz-work-cta-inner::before {
+    content: "";
+    position: absolute;
+    width: 480px;
+    height: 480px;
+    right: -160px;
+    top: -220px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 0 0 65px rgba(255, 255, 255, 0.02), 0 0 0 130px rgba(255, 255, 255, 0.015);
+    pointer-events: none;
+}
+
+.tz-work-cta-inner::after {
+    content: "";
+    position: absolute;
+    width: 280px;
+    height: 180px;
+    left: -70px;
+    bottom: -80px;
+    border-radius: 50%;
+    background: rgba(236, 72, 153, 0.18);
+    filter: blur(32px);
+    pointer-events: none;
+}
+
+.tz-work-cta-content {
+    position: relative;
+    z-index: 3;
+    max-width: 740px;
+}
+
+.tz-work-cta-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.tz-work-cta-title {
+    margin-top: 1rem;
+    color: #ffffff;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(2.4rem, 5.5vw, 5rem);
+    line-height: 0.94;
+    letter-spacing: -0.05em;
+    font-weight: 800;
+}
+
+.tz-work-cta-title span {
+    background: linear-gradient(135deg, #c084fc 0%, #f472b6 50%, #e879f9 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.tz-work-cta-copy {
+    max-width: 620px;
+    margin-top: 1.25rem;
+    color: rgba(255, 255, 255, 0.78);
+    font-family: 'Manrope', sans-serif;
+    font-size: 1rem;
+    line-height: 1.72;
+}
+
+.tz-work-cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.tz-work-cta-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.85rem 1.75rem;
+    border-radius: 999px;
+    color: #16142a;
+    background: #ffffff;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+.tz-work-cta-btn-primary:hover {
+    color: #3b0764;
+    background: #faf5ff;
+    transform: translateY(-2px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+}
+
+/* =========================================================
+   ACCESSIBILITY / REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    .tz-orb,
+    .tz-contour-line {
+        animation: none !important;
+    }
+
+    .gallery-tile,
+    .tz-work-cta-btn-primary {
+        transition: none !important;
     }
 }
 </style>
 
-<main class="tz-work">
+<!-- =========================================================
+     WORK EXPERIENCE CONTAINER
+========================================================= -->
+
+<main class="tz-work-experience">
+
+    <!-- Ambient Floating Halo Halos (Zero Grid / Dotted Patterns) -->
+    <div class="tz-ambient" aria-hidden="true">
+        <div class="tz-orb tz-orb-1"></div>
+        <div class="tz-orb tz-orb-2"></div>
+        <div class="tz-orb tz-orb-3"></div>
+    </div>
 
     <!-- =====================================================
-         AMBIENT ART DIRECTION
+         HERO — SCULPTED ORGANIC SYSTEM WITH TRANSITION WAVE
     ====================================================== -->
 
-    <div class="tz-work-ambient" aria-hidden="true">
-        <div class="tz-work-grid"></div>
-        <div class="tz-work-orb tz-work-orb-1"></div>
-        <div class="tz-work-orb tz-work-orb-2"></div>
-        <div class="tz-work-orb tz-work-orb-3"></div>
+    <section class="tz-work-hero relative isolate overflow-hidden bg-[#16142a] text-white pt-28 sm:pt-32 lg:pt-36 pb-0" aria-label="Work & Case Studies Hero">
+
+        <!-- Ambient Atmospheric Glow & Organic Contour Ribbon -->
+        <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+            <div class="about-glow absolute -top-20 left-1/4 h-[32rem] w-[32rem] rounded-full bg-violet-600/20 blur-3xl"></div>
+            <div class="about-glow absolute bottom-10 right-10 h-[28rem] w-[28rem] rounded-full bg-fuchsia-600/15 blur-3xl"></div>
+
+            <svg class="absolute -right-24 top-16 h-[550px] w-[550px] opacity-[0.16] pointer-events-none" viewBox="0 0 700 600" fill="none">
+                <path class="tz-contour-line" d="M30 300C100 100 250 40 380 150 C510 260 600 160 680 40" />
+                <path class="tz-contour-line contour-delay-1" d="M0 370C120 180 270 120 400 220 C520 320 610 240 700 110" />
+                <path class="tz-contour-line contour-delay-2" d="M20 440C140 260 290 220 420 300 C540 380 620 330 700 210" />
+            </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 pb-12 sm:pb-16 lg:pb-20">
+
+            <!-- Breadcrumb Navigation -->
+            <nav class="flex items-center gap-2 text-xs font-mono font-medium text-violet-300/80 uppercase tracking-widest mb-6" aria-label="Breadcrumb">
+                <a href="index.html" class="inline-flex items-center gap-1.5 hover:text-white transition-colors duration-200">
+                    <i data-lucide="home" class="w-3.5 h-3.5 text-violet-400"></i>
+                    <span>Home</span>
+                </a>
+                <span class="text-white/20">/</span>
+                <span class="text-violet-200 font-bold">Selected Work</span>
+            </nav>
+
+            <!-- Two-Column Hero Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+
+                <!-- Left Column: Primary Narrative -->
+                <div class="lg:col-span-7 flex flex-col justify-center">
+
+                    <div class="inline-flex items-center gap-2 rounded-full border border-violet-400/30 bg-white/[0.06] px-4 py-1.5 text-xs font-mono font-bold uppercase tracking-[0.2em] text-violet-200 backdrop-blur-md w-fit shadow-sm">
+                        <span class="relative flex h-2 w-2">
+                            <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-fuchsia-400 opacity-75"></span>
+                            <span class="relative inline-flex h-2 w-2 rounded-full bg-fuchsia-400"></span>
+                        </span>
+                        <span>PROVEN TRACK RECORD</span>
+                    </div>
+
+                    <h1 class="mt-4 text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white font-['Space_Grotesk'] leading-[1.08]">
+                        Work that moved <br>
+                        <span class="about-gradient-text">people, brands &amp; markets.</span>
+                    </h1>
+
+                    <p class="mt-4 max-w-xl text-xs sm:text-sm lg:text-[15px] leading-relaxed text-violet-100/80 font-['Manrope']">
+                        Every project detailed here was delivered by Trendz Eventz on ground. From 500-dealer national conventions in Goa to synchronized 100-store retail rollouts, explore our delivered scale.
+                    </p>
+
+                    <!-- Operational Highlights -->
+                    <div class="mt-6 flex flex-wrap gap-2 sm:gap-2.5">
+                        <span class="inline-flex items-center gap-1.5 rounded-full border border-violet-400/20 bg-white/[0.04] px-3.5 py-1.5 text-[11px] font-medium text-violet-200">
+                            <i data-lucide="check-circle-2" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                            <span>Pan-India On-Ground Delivery</span>
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 rounded-full border border-violet-400/20 bg-white/[0.04] px-3.5 py-1.5 text-[11px] font-medium text-violet-200">
+                            <i data-lucide="check-circle-2" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                            <span>Senior Director Show Oversight</span>
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 rounded-full border border-violet-400/20 bg-white/[0.04] px-3.5 py-1.5 text-[11px] font-medium text-violet-200">
+                            <i data-lucide="check-circle-2" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                            <span>Zero Intermediaries</span>
+                        </span>
+                    </div>
+
+                    <!-- Action Trigger CTA -->
+                    <div class="mt-7 flex flex-wrap items-center gap-3.5">
+                        <a href="#portfolio-showcase" class="group inline-flex items-center gap-3 rounded-full bg-white px-6 py-3.5 text-xs font-bold uppercase tracking-wider text-[#16142a] transition-all duration-300 hover:bg-violet-100 hover:shadow-[0_10px_25px_-5px_rgba(255,255,255,0.3)] hover:-translate-y-0.5">
+                            <span>Explore Portfolio</span>
+                            <span class="flex h-6 w-6 items-center justify-center rounded-full bg-[#16142a] text-white transition-transform duration-300 group-hover:translate-y-0.5">
+                                <i data-lucide="arrow-down" class="h-3.5 w-3.5"></i>
+                            </span>
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- Right Column: Delivered Track Record Matrix Card -->
+                <div class="lg:col-span-5 flex items-center justify-center">
+
+                    <div class="relative flex w-full flex-col overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/15 bg-white/[0.04] p-6 sm:p-8 backdrop-blur-xl shadow-[0_25px_60px_-15px_rgba(0,0,0,0.6)]">
+
+                        <!-- Radial Ambient Aura behind matrix -->
+                        <div class="pointer-events-none absolute inset-0 flex items-center justify-center" aria-hidden="true">
+                            <div class="h-64 w-64 rounded-full bg-gradient-to-tr from-violet-600/25 via-fuchsia-600/20 to-indigo-600/15 blur-3xl"></div>
+                        </div>
+
+                        <!-- Top Header -->
+                        <div class="relative z-10 flex items-center justify-between border-b border-white/10 pb-4 text-[10px] font-mono text-violet-200/80">
+                            <span class="uppercase tracking-widest">Delivered Production Scale</span>
+                            <span class="flex items-center gap-1.5 text-emerald-400">
+                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                                Verified Deployments
+                            </span>
+                        </div>
+
+                        <!-- 4 Stat Quadrants -->
+                        <div class="relative z-10 grid grid-cols-2 gap-4 sm:gap-6 pt-5">
+
+                            <div class="flex flex-col p-3 sm:p-4 rounded-2xl bg-white/[0.03] border border-white/10">
+                                <span class="text-2xl sm:text-3xl font-extrabold text-white font-['Space_Grotesk'] tracking-tight">500+</span>
+                                <span class="mt-1 text-[11px] font-mono font-bold uppercase tracking-wider text-violet-300">Productions &amp; Meets</span>
+                                <span class="mt-1 text-[11px] text-violet-200/60 font-['Manrope']">Goa, Mumbai, Delhi &amp; 50+ Cities</span>
+                            </div>
+
+                            <div class="flex flex-col p-3 sm:p-4 rounded-2xl bg-white/[0.03] border border-white/10">
+                                <span class="text-2xl sm:text-3xl font-extrabold text-white font-['Space_Grotesk'] tracking-tight">15+</span>
+                                <span class="mt-1 text-[11px] font-mono font-bold uppercase tracking-wider text-fuchsia-300">Years Experience</span>
+                                <span class="mt-1 text-[11px] text-violet-200/60 font-['Manrope']">Enterprise Client Loyalty</span>
+                            </div>
+
+                            <div class="flex flex-col p-3 sm:p-4 rounded-2xl bg-white/[0.03] border border-white/10">
+                                <span class="text-2xl sm:text-3xl font-extrabold text-white font-['Space_Grotesk'] tracking-tight">10</span>
+                                <span class="mt-1 text-[11px] font-mono font-bold uppercase tracking-wider text-indigo-300">Cities In One Tour</span>
+                                <span class="mt-1 text-[11px] text-violet-200/60 font-['Manrope']">Simultaneous Multi-City Rollouts</span>
+                            </div>
+
+                            <div class="flex flex-col p-3 sm:p-4 rounded-2xl bg-white/[0.03] border border-white/10">
+                                <span class="text-2xl sm:text-3xl font-extrabold text-white font-['Space_Grotesk'] tracking-tight">50+</span>
+                                <span class="mt-1 text-[11px] font-mono font-bold uppercase tracking-wider text-purple-300">MDS Centres</span>
+                                <span class="mt-1 text-[11px] text-violet-200/60 font-['Manrope']">Activated for Maruti Suzuki</span>
+                            </div>
+
+                        </div>
+
+                        <!-- Bottom Telemetry Ribbon -->
+                        <div class="relative z-10 mt-5 pt-3.5 border-t border-white/10 flex items-center justify-between text-[11px] font-mono text-violet-300/70">
+                            <span class="flex items-center gap-1.5">
+                                <i data-lucide="shield-check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                <span>100% Direct Delivery</span>
+                            </span>
+                            <a href="#portfolio-showcase" class="inline-flex items-center gap-1 font-bold text-fuchsia-300 hover:text-white transition">
+                                <span>View Case Studies</span>
+                                <i data-lucide="arrow-down" class="h-3 w-3"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Curvy Divider: Dark Hero (#16142a) to Light Surface (#ffffff) -->
+        <div class="tz-curvy-divider" style="background:#16142a;" aria-hidden="true">
+            <svg viewBox="0 0 1440 90" fill="none" preserveAspectRatio="none" class="w-full block">
+                <defs>
+                    <linearGradient id="waveWorkNavTransition" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.28"/>
+                        <stop offset="50%" stop-color="#ec4899" stop-opacity="0.20"/>
+                        <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.25"/>
+                    </linearGradient>
+                </defs>
+                <path d="M0,18 C320,78 780,8 1140,68 C1280,88 1380,48 1440,28 L1440,90 L0,90 Z" fill="url(#waveWorkNavTransition)"></path>
+                <path d="M0,40 C360,88 820,20 1180,72 C1300,88 1380,58 1440,42 L1440,90 L0,90 Z" fill="#ffffff"></path>
+            </svg>
+        </div>
+
+    </section>
+
+    <!-- =====================================================
+         INTRO PRELUDE — BORDERLESS TYPOGRAPHIC SYSTEM
+         Light Surface Architecture · Pure Editorial Flow
+    ====================================================== -->
+
+    <section class="tz-work-intro-section relative overflow-hidden pt-10 pb-6 sm:pt-14 sm:pb-8 bg-white text-slate-800" aria-label="Portfolio overview">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 pb-6 border-b border-violet-900/10">
+
+                <div class="max-w-2xl">
+                    <div class="inline-flex items-center gap-2 rounded-full border border-violet-500/20 bg-violet-50 px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-violet-700">
+                        <span class="h-1.5 w-1.5 rounded-full bg-violet-600"></span>
+                        <span>DELIVERED PRODUCTIONS</span>
+                    </div>
+
+                    <h2 class="mt-3 text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#17131f] tracking-tight font-['Space_Grotesk'] leading-[1.12]">
+                        Selected Production Archive. <br class="hidden sm:inline">
+                        <span class="text-violet-700">Real Deployments. Zero Theory.</span>
+                    </h2>
+                </div>
+
+                <p class="max-w-xl text-xs sm:text-sm lg:text-[15px] leading-relaxed text-slate-600 font-['Manrope'] lg:pb-1">
+                    Every case study represents live production verified on ground. From 500-delegate conventions in Goa to synchronized 100-store retail rollouts, explore our delivered craft.
+                </p>
+
+            </div>
+
+            <!-- Borderless Operational Horizon Line -->
+            <div class="mt-6 flex flex-wrap items-center justify-between gap-y-3 text-xs sm:text-sm font-medium text-slate-700 font-['Manrope']">
+                <span class="inline-flex items-center gap-2">
+                    <i data-lucide="check" class="h-4 w-4 text-violet-600"></i>
+                    <span>500+ National Events</span>
+                </span>
+                <span class="text-violet-300 hidden sm:inline">/</span>
+                <span class="inline-flex items-center gap-2">
+                    <i data-lucide="check" class="h-4 w-4 text-violet-600"></i>
+                    <span>100-Store Pan-India Retail Audits</span>
+                </span>
+                <span class="text-violet-300 hidden sm:inline">/</span>
+                <span class="inline-flex items-center gap-2">
+                    <i data-lucide="check" class="h-4 w-4 text-violet-600"></i>
+                    <span>Guerrilla Ambient PR Stunts</span>
+                </span>
+                <span class="text-violet-300 hidden sm:inline">/</span>
+                <span class="inline-flex items-center gap-2">
+                    <i data-lucide="check" class="h-4 w-4 text-violet-600"></i>
+                    <span>Zero Intermediaries</span>
+                </span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================================
+         KINETIC STICKY DOCK (LIGHT SURFACE CONTROLLER)
+         Zero Numbers · Direct Category Filters · Active Sync
+    ====================================================== -->
+
+    <div class="tz-index-section sticky top-0 z-30 py-3 bg-white/90 backdrop-blur-xl border-b border-violet-900/10 shadow-[0_4px_20px_-4px_rgba(76,29,149,0.05)]"
+         id="portfolio-filters-dock"
+         aria-label="Portfolio Category Navigation">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <nav class="tz-index-nav flex items-center gap-1.5 sm:gap-2 overflow-x-auto scrollbar-none py-1"
+                 role="navigation"
+                 aria-label="Production categories">
+
+                <button type="button"
+                        class="tz-filter-link active group relative inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-bold transition-all duration-300 select-none shrink-0 text-white"
+                        data-filter="all">
+                    <span class="relative z-10 flex items-center gap-1.5">
+                        <i data-lucide="sparkles" class="h-3.5 w-3.5"></i>
+                        <span>All Work (12)</span>
+                    </span>
+                    <span class="tz-tab-pill absolute inset-0 rounded-full bg-[#16142a] shadow-md transition-all duration-300"></span>
+                </button>
+
+                <button type="button"
+                        class="tz-filter-link group relative inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-bold transition-all duration-300 select-none shrink-0 text-slate-700"
+                        data-filter="Corporate">
+                    <span class="relative z-10 flex items-center gap-1.5">
+                        <i data-lucide="building-2" class="h-3.5 w-3.5"></i>
+                        <span>Corporate Events</span>
+                    </span>
+                    <span class="tz-tab-pill absolute inset-0 rounded-full bg-[#16142a] opacity-0 shadow-md transition-all duration-300"></span>
+                </button>
+
+                <button type="button"
+                        class="tz-filter-link group relative inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-bold transition-all duration-300 select-none shrink-0 text-slate-700"
+                        data-filter="Retail">
+                    <span class="relative z-10 flex items-center gap-1.5">
+                        <i data-lucide="store" class="h-3.5 w-3.5"></i>
+                        <span>Retail Branding</span>
+                    </span>
+                    <span class="tz-tab-pill absolute inset-0 rounded-full bg-[#16142a] opacity-0 shadow-md transition-all duration-300"></span>
+                </button>
+
+                <button type="button"
+                        class="tz-filter-link group relative inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-bold transition-all duration-300 select-none shrink-0 text-slate-700"
+                        data-filter="Experiential">
+                    <span class="relative z-10 flex items-center gap-1.5">
+                        <i data-lucide="zap" class="h-3.5 w-3.5"></i>
+                        <span>Experiential &amp; BTL</span>
+                    </span>
+                    <span class="tz-tab-pill absolute inset-0 rounded-full bg-[#16142a] opacity-0 shadow-md transition-all duration-300"></span>
+                </button>
+
+                <button type="button"
+                        class="tz-filter-link group relative inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-bold transition-all duration-300 select-none shrink-0 text-slate-700"
+                        data-filter="Launches">
+                    <span class="relative z-10 flex items-center gap-1.5">
+                        <i data-lucide="rocket" class="h-3.5 w-3.5"></i>
+                        <span>National Launches</span>
+                    </span>
+                    <span class="tz-tab-pill absolute inset-0 rounded-full bg-[#16142a] opacity-0 shadow-md transition-all duration-300"></span>
+                </button>
+
+                <button type="button"
+                        class="tz-filter-link group relative inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-bold transition-all duration-300 select-none shrink-0 text-slate-700"
+                        data-filter="Activations">
+                    <span class="relative z-10 flex items-center gap-1.5">
+                        <i data-lucide="users" class="h-3.5 w-3.5"></i>
+                        <span>Field Outreach</span>
+                    </span>
+                    <span class="tz-tab-pill absolute inset-0 rounded-full bg-[#16142a] opacity-0 shadow-md transition-all duration-300"></span>
+                </button>
+
+            </nav>
+
+        </div>
+
     </div>
 
 
     <!-- =====================================================
-         HERO
+         EDITORIAL BENTO GALLERY (LIGHT SURFACE WITH DARK LUXURY TILES)
+         Asymmetric Visual Rhythm · Equal Focus on Image & Copy
+         Zero Links / Zero Buttons · Pure Production Showcase
     ====================================================== -->
 
-    <section class="tz-work-hero">
-        <div class="tz-work-hero-inner">
+    <section class="tz-portfolio-gallery relative py-12 sm:py-16 lg:py-20 bg-white text-slate-900" id="portfolio-showcase" aria-label="Curated production gallery">
 
-            <nav
-                class="tz-work-breadcrumb tz-work-reveal"
-                aria-label="Breadcrumb"
-            >
-                <a href="index.html" class="inline-flex items-center gap-1.5">
-                    <i data-lucide="home" class="w-3.5 h-3.5 text-violet-400"></i>
-                    <span>Home</span>
-                </a>
-                <span>/</span>
-                <strong>Work & Case Studies</strong>
-            </nav>
-
-            <div class="tz-work-hero-layout">
-
-                <div class="tz-work-reveal">
-
-                    <span class="tz-work-eyebrow">
-                        Proven Track Record
-                    </span>
-
-                    <h1 class="tz-work-title">
-                        Work that moved
-                        <span class="accent">people, brands & markets.</span>
-                    </h1>
-
-                </div>
-
-                <p class="tz-work-intro tz-work-reveal">
-                    Every project detailed here was delivered by Trendz Eventz
-                    on ground. From 500-dealer conventions to synchronized
-                    100-store retail launches, explore our verified scale.
-                </p>
-
-            </div>
-
+        <!-- Subtle Ambient Halos on Light Surface -->
+        <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+            <div class="about-glow absolute top-1/4 -left-20 h-[32rem] w-[32rem] rounded-full bg-violet-600/[0.04]"></div>
+            <div class="about-glow absolute bottom-1/4 -right-20 h-[32rem] w-[32rem] rounded-full bg-fuchsia-600/[0.04]"></div>
         </div>
-    </section>
 
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
-    <!-- =====================================================
-         PROOF STRIP
-    ====================================================== -->
-
-    <section
-        class="tz-work-proof"
-        aria-label="Portfolio statistics"
-    >
-        <div class="tz-work-proof-inner tz-work-reveal">
-
-            <div class="tz-work-proof-item">
-                <span class="tz-work-proof-number">500+</span>
-                <span class="tz-work-proof-label">
-                    Productions & Meets
-                </span>
-            </div>
-
-            <div class="tz-work-proof-item">
-                <span class="tz-work-proof-number">15+</span>
-                <span class="tz-work-proof-label">
-                    Years Experience
-                </span>
-            </div>
-
-            <div class="tz-work-proof-item">
-                <span class="tz-work-proof-number">10</span>
-                <span class="tz-work-proof-label">
-                    Cities in One Tour
-                </span>
-            </div>
-
-            <div class="tz-work-proof-item">
-                <span class="tz-work-proof-number">50+</span>
-                <span class="tz-work-proof-label">
-                    MDS Centres Activated
-                </span>
-            </div>
-
-        </div>
-    </section>
-
-
-    <!-- =====================================================
-         PORTFOLIO
-    ====================================================== -->
-
-    <section class="tz-portfolio">
-
-        <div class="tz-portfolio-inner">
-
-            <!-- Toolbar -->
-
-            <div class="tz-work-toolbar tz-work-reveal">
-
+            <!-- Gallery Header Status Ribbon -->
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-8 mb-8 border-b border-slate-200">
                 <div>
-                    <span class="tz-work-section-label">
-                        Selected Work
-                    </span>
-
-                    <h2 class="tz-work-section-title">
-                        Built on ground.
+                    <span class="text-[11px] font-mono font-bold uppercase tracking-[0.2em] text-violet-700">CURATED PRODUCTION ARCHIVE</span>
+                    <h2 class="mt-1 text-2xl sm:text-3xl font-extrabold text-[#17131f] tracking-tight font-['Space_Grotesk']">
+                        Built on ground. <span class="text-violet-700">Verified live.</span>
                     </h2>
                 </div>
 
-                <div
-                    class="tz-work-filters"
-                    id="portfolio-filters"
-                    role="group"
-                    aria-label="Filter case studies"
-                >
-
-                    <button
-                        type="button"
-                        class="tz-filter is-active"
-                        data-filter="all"
-                        aria-pressed="true"
-                    >
-                        All Work
-                    </button>
-
-                    <button
-                        type="button"
-                        class="tz-filter"
-                        data-filter="Corporate"
-                        aria-pressed="false"
-                    >
-                        Corporate
-                    </button>
-
-                    <button
-                        type="button"
-                        class="tz-filter"
-                        data-filter="Experiential"
-                        aria-pressed="false"
-                    >
-                        Experiential
-                    </button>
-
-                    <button
-                        type="button"
-                        class="tz-filter"
-                        data-filter="Retail"
-                        aria-pressed="false"
-                    >
-                        Retail
-                    </button>
-
-                    <button
-                        type="button"
-                        class="tz-filter"
-                        data-filter="Launches"
-                        aria-pressed="false"
-                    >
-                        Launches
-                    </button>
-
-                    <button
-                        type="button"
-                        class="tz-filter"
-                        data-filter="Activations"
-                        aria-pressed="false"
-                    >
-                        Activations
-                    </button>
-
+                <div class="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-xs font-mono font-semibold text-slate-700 w-fit">
+                    <span class="h-2 w-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                    <span id="gallery-counter">Showing 12 Selected Works</span>
                 </div>
-
             </div>
 
-            <!-- =================================================
-                 FEATURED PROJECT — SAMSUNG
-            ================================================== -->
+            <!-- DYNAMIC BENTO GRID (12-Column Responsive Layout) -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-8" id="gallery-items">
 
-            <article
-                class="tz-featured tz-work-reveal"
-                data-category="Retail"
-            >
+                <!-- =====================================================
+                     TILE 1: SAMSUNG 100-STORE (BENTO LARGE ANCHOR — 8 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-12 lg:col-span-8 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-8 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl"
+                         data-category="Retail">
 
-                <a
-                    href="case-study.html?slug=samsung-store-launch"
-                    class="tz-featured-link"
-                    aria-label="Read Samsung 100-Store Thematic Retail Launch case study"
-                >
-
-                    <div class="tz-featured-media">
-
-                        <img
-                            src="assets/img/work/samsung-store-launch-1.jpg"
-                            alt="Samsung Store Launch"
-                            loading="eager"
-                        >
-
-                        <span class="tz-featured-index">
-                            01
-                        </span>
-
-                        <span class="tz-featured-tag">
-                            Featured Case Study
-                        </span>
-
+                    <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+                        <div class="about-glow absolute -top-16 -left-16 h-64 w-64 rounded-full bg-indigo-600/20"></div>
                     </div>
 
-                    <div class="tz-featured-copy">
+                    <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 items-stretch h-full">
 
-                        <div>
+                        <div class="flex flex-col justify-between py-1">
+                            <div>
+                                <div class="inline-flex items-center gap-2 rounded-full border border-indigo-400/30 bg-white/[0.06] px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-indigo-200 backdrop-blur-md w-fit">
+                                    <span class="h-1.5 w-1.5 rounded-full bg-indigo-400"></span>
+                                    <span>RETAIL LAUNCH</span>
+                                    <span class="text-indigo-400/40">·</span>
+                                    <span class="text-indigo-300 font-semibold">Samsung</span>
+                                </div>
 
-                            <div class="tz-featured-client">
-                                <span>Samsung</span>
-                                <span>100 Stores</span>
+                                <h3 class="mt-3 text-xl sm:text-2xl lg:text-3xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.14]">
+                                    100-Store Thematic <br class="hidden sm:inline">
+                                    <span class="about-gradient-text">Retail Launch</span>
+                                </h3>
+
+                                <p class="mt-2.5 text-xs sm:text-[13px] font-semibold text-violet-100/90 leading-relaxed font-['Manrope']">
+                                    Give a larger-than-life experience to the consumer target group while creating a high feel-good factor and pride for store owners across Mumbai, Pune and Bangalore.
+                                </p>
+
+                                <div class="mt-3.5 flex flex-wrap gap-1.5 sm:gap-2">
+                                    <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-indigo-200 backdrop-blur-sm">
+                                        <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                        Store thematic branding
+                                    </span>
+                                    <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-indigo-200 backdrop-blur-sm">
+                                        <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                        Visual merchandising
+                                    </span>
+                                    <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-indigo-200 backdrop-blur-sm">
+                                        <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                        Pan-India store rollouts
+                                    </span>
+                                </div>
                             </div>
 
-                            <h2 class="tz-featured-title">
-                                100-Store
-                                Thematic
-                                Retail Launch.
-                            </h2>
-
-                            <p class="tz-featured-description">
-                                Give a larger-than-life experience to the
-                                consumer target group while creating a high
-                                feel-good factor and pride for store owners
-                                across Mumbai, Pune and Bangalore.
-                            </p>
-
+                            <div class="mt-5 pt-3.5 border-t border-white/10 flex items-center justify-between">
+                                <div class="flex items-center gap-1.5 text-[11px] text-violet-300/70 font-mono">
+                                    <i data-lucide="store" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                    <span>100 Stores · 3 Hub Cities</span>
+                                </div>
+                                <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                    <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                    <span>Delivered Live</span>
+                                </span>
+                            </div>
                         </div>
 
-                        <div class="tz-featured-bottom">
-
-                            <div class="tz-featured-meta">
-                                Retail Launch<br>
-                                3 Cities
+                        <div class="relative flex flex-col h-full min-h-[260px] md:min-h-[300px]">
+                            <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 h-full w-full aspect-[4/3] md:aspect-auto group/img shadow-2xl bg-black/40">
+                                <img src="assets/img/work/samsung-store-launch-1.jpg"
+                                     alt="Samsung Store Launch"
+                                     loading="lazy"
+                                     class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                                <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                                <div class="absolute top-3.5 right-3.5 rounded-full border border-white/20 bg-black/40 px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                    Featured Production
+                                </div>
+                                <div class="absolute bottom-3.5 left-3.5 right-3.5 text-white">
+                                    <div class="text-[10px] font-mono uppercase tracking-wider text-indigo-300">Synchronicity</div>
+                                    <div class="text-xs sm:text-sm font-bold text-white mt-0.5">Samsung Thematic Store Launch · Pan-India</div>
+                                </div>
                             </div>
-
-                            <span class="tz-featured-arrow" aria-hidden="true">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
                         </div>
 
                     </div>
 
-                </a>
-
-            </article>
-
-            <!-- =================================================
-                 PROJECT GRID
-            ================================================== -->
-
-            <div
-                class="tz-project-grid"
-                id="portfolio-items"
-            >
-
-                <!-- 02 Philips -->
-
-                <article
-                    class="tz-project tz-work-reveal"
-                    data-category="Corporate"
-                >
-                    <a
-                        href="case-study.html?slug=philips-dealers-meet"
-                        class="tz-project-link"
-                    >
-
-                        <div class="tz-project-media">
-
-                            <img
-                                src="assets/img/work/philips-dealers-meet-1.jpg"
-                                alt="Philips Dealers Meet"
-                                loading="lazy"
-                            >
-
-                            <div class="tz-project-overlay"></div>
-
-                            <div class="tz-project-top">
-                                <span class="tz-project-client">
-                                    Philips
-                                </span>
-
-                                <span class="tz-project-scale">
-                                    ~500 Dealers
-                                </span>
-                            </div>
-
-                            <div class="tz-project-content">
-
-                                <span class="tz-project-category">
-                                    Dealer Meet · Goa
-                                </span>
-
-                                <h3 class="tz-project-title">
-                                    National Dealers Meet in Goa
-                                </h3>
-
-                            </div>
-
-                            <span class="tz-project-arrow">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
-                        </div>
-
-                        <p class="tz-project-description">
-                            Celebrating the ₹100 crore sales milestone with
-                            an invitation gala in Goa hosting approximately
-                            500 dealers nationwide.
-                        </p>
-
-                    </a>
                 </article>
 
 
-                <!-- 03 TVS Tyres -->
+                <!-- =====================================================
+                     TILE 2: PHILIPS GOA (BENTO PORTRAIT — 4 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-6 lg:col-span-4 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-7 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl flex flex-col justify-between"
+                         data-category="Corporate">
 
-                <article
-                    class="tz-project tz-work-reveal"
-                    data-category="Launches"
-                >
-                    <a
-                        href="case-study.html?slug=tvs-tyres-launch"
-                        class="tz-project-link"
-                    >
+                    <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+                        <div class="about-glow absolute -top-16 -right-16 h-56 w-56 rounded-full bg-violet-600/20"></div>
+                    </div>
 
-                        <div class="tz-project-media">
+                    <div class="relative z-10 flex flex-col h-full">
 
-                            <img
-                                src="assets/img/work/tvs-tyres-launch-1.jpg"
-                                alt="TVS Tyres Product Launch"
-                                loading="lazy"
-                            >
-
-                            <div class="tz-project-overlay"></div>
-
-                            <div class="tz-project-top">
-
-                                <span class="tz-project-client">
-                                    TVS Tyres
-                                </span>
-
-                                <span class="tz-project-scale">
-                                    10 Cities
-                                </span>
-
+                        <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 aspect-[16/10] sm:aspect-[4/3] group/img shadow-xl bg-black/40 mb-5">
+                            <img src="assets/img/work/philips-dealers-meet-1.jpg"
+                                 alt="Philips Dealers Meet, Goa"
+                                 loading="lazy"
+                                 class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                            <div class="absolute top-3 right-3 rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                ~500 Delegates
                             </div>
-
-                            <div class="tz-project-content">
-
-                                <span class="tz-project-category">
-                                    Dealer Launch · Pan-India
-                                </span>
-
-                                <h3 class="tz-project-title">
-                                    National 10-City Launch Tour
-                                </h3>
-
-                            </div>
-
-                            <span class="tz-project-arrow">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
                         </div>
 
-                        <p class="tz-project-description">
-                            Launch a new range of tyres amongst regional
-                            dealer networks and internal sales teams across
-                            10 major commercial hub cities.
+                        <div class="inline-flex items-center gap-2 rounded-full border border-violet-400/30 bg-white/[0.06] px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-violet-200 backdrop-blur-md w-fit">
+                            <span class="h-1.5 w-1.5 rounded-full bg-violet-400"></span>
+                            <span>CORPORATE CONVENTION</span>
+                            <span class="text-violet-400/40">·</span>
+                            <span class="text-violet-300 font-semibold">Philips</span>
+                        </div>
+
+                        <h3 class="mt-2.5 text-lg sm:text-xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.18]">
+                            National Dealers Meet in Goa
+                        </h3>
+
+                        <p class="mt-2 text-xs text-violet-100/80 leading-relaxed font-['Manrope']">
+                            Celebrating the ₹100 crore sales milestone with an invitation gala in Goa hosting approximately 500 dealers nationwide.
                         </p>
 
-                    </a>
+                        <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-violet-300/70">Goa · National Milestone</span>
+                            <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                <span>Delivered Live</span>
+                            </span>
+                        </div>
+
+                    </div>
+
                 </article>
 
 
-                <!-- 04 Maruti -->
+                <!-- =====================================================
+                     TILE 3: TVS TYRES (BENTO 4 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-6 lg:col-span-4 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-7 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl flex flex-col justify-between"
+                         data-category="Launches">
 
-                <article
-                    class="tz-project tz-work-reveal"
-                    data-category="Activations"
-                >
-                    <a
-                        href="case-study.html?slug=maruti-driving-school"
-                        class="tz-project-link"
-                    >
+                    <div class="relative z-10 flex flex-col h-full">
 
-                        <div class="tz-project-media">
-
-                            <img
-                                src="assets/img/work/maruti-driving-school-1.jpg"
-                                alt="Maruti Driving School Recruitment Drive"
-                                loading="lazy"
-                            >
-
-                            <div class="tz-project-overlay"></div>
-
-                            <div class="tz-project-top">
-
-                                <span class="tz-project-client">
-                                    Maruti MDS
-                                </span>
-
-                                <span class="tz-project-scale">
-                                    ~50 Centres
-                                </span>
-
+                        <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 aspect-[16/10] sm:aspect-[4/3] group/img shadow-xl bg-black/40 mb-5">
+                            <img src="assets/img/work/tvs-tyres-launch-1.jpg"
+                                 alt="TVS Tyres Launch Tour"
+                                 loading="lazy"
+                                 class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                            <div class="absolute top-3 right-3 rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                10 Cities
                             </div>
-
-                            <div class="tz-project-content">
-
-                                <span class="tz-project-category">
-                                    Recruitment · Metro Cities
-                                </span>
-
-                                <h3 class="tz-project-title">
-                                    MDS Recruitment Drive
-                                </h3>
-
-                            </div>
-
-                            <span class="tz-project-arrow">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
                         </div>
 
-                        <p class="tz-project-description">
-                            Create awareness of MDS amongst the target group,
-                            then recruit, onboard and register them across
-                            around 50 driving school centres in metro cities.
+                        <div class="inline-flex items-center gap-2 rounded-full border border-indigo-400/30 bg-white/[0.06] px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-indigo-200 backdrop-blur-md w-fit">
+                            <span class="h-1.5 w-1.5 rounded-full bg-indigo-400"></span>
+                            <span>DEALER LAUNCH</span>
+                            <span class="text-indigo-400/40">·</span>
+                            <span class="text-indigo-300 font-semibold">TVS Tyres</span>
+                        </div>
+
+                        <h3 class="mt-2.5 text-lg sm:text-xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.18]">
+                            National 10-City Launch Tour
+                        </h3>
+
+                        <p class="mt-2 text-xs text-violet-100/80 leading-relaxed font-['Manrope']">
+                            Launch a new range of tyres amongst regional dealer networks and internal sales teams across 10 major commercial hub cities.
                         </p>
 
-                    </a>
+                        <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-violet-300/70">Pan-India · 10 Hub Cities</span>
+                            <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                <span>Delivered Live</span>
+                            </span>
+                        </div>
+
+                    </div>
+
                 </article>
 
 
-                <!-- 05 Lipton MTO -->
+                <!-- =====================================================
+                     TILE 4: MARUTI MDS (BENTO 4 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-6 lg:col-span-4 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-7 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl flex flex-col justify-between"
+                         data-category="Activations">
 
-                <article
-                    class="tz-project tz-work-reveal"
-                    data-category="Experiential"
-                >
-                    <a
-                        href="case-study.html?slug=lipton-mto-activation"
-                        class="tz-project-link"
-                    >
+                    <div class="relative z-10 flex flex-col h-full">
 
-                        <div class="tz-project-media">
-
-                            <img
-                                src="assets/img/work/lipton-mto-activation-1.jpg"
-                                alt="Lipton Modern Trade Sampling"
-                                loading="lazy"
-                            >
-
-                            <div class="tz-project-overlay"></div>
-
-                            <div class="tz-project-top">
-
-                                <span class="tz-project-client">
-                                    Lipton
-                                </span>
-
-                                <span class="tz-project-scale">
-                                    200 Stores
-                                </span>
-
+                        <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 aspect-[16/10] sm:aspect-[4/3] group/img shadow-xl bg-black/40 mb-5">
+                            <img src="assets/img/work/maruti-driving-school-1.jpg"
+                                 alt="Maruti Driving School"
+                                 loading="lazy"
+                                 class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                            <div class="absolute top-3 right-3 rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                ~50 Centres
                             </div>
-
-                            <div class="tz-project-content">
-
-                                <span class="tz-project-category">
-                                    Sampling · Modern Trade
-                                </span>
-
-                                <h3 class="tz-project-title">
-                                    Modern Trade 200-Store Sampling
-                                </h3>
-
-                            </div>
-
-                            <span class="tz-project-arrow">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
                         </div>
 
-                        <p class="tz-project-description">
-                            Sample Lipton Ice Tea amongst the target group
-                            across 200 Hypercity and Big Bazaar stores
-                            nationwide.
+                        <div class="inline-flex items-center gap-2 rounded-full border border-violet-400/30 bg-white/[0.06] px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-violet-200 backdrop-blur-md w-fit">
+                            <span class="h-1.5 w-1.5 rounded-full bg-violet-400"></span>
+                            <span>FIELD OUTREACH</span>
+                            <span class="text-violet-400/40">·</span>
+                            <span class="text-violet-300 font-semibold">Maruti Suzuki</span>
+                        </div>
+
+                        <h3 class="mt-2.5 text-lg sm:text-xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.18]">
+                            MDS Direct Recruitment Drive
+                        </h3>
+
+                        <p class="mt-2 text-xs text-violet-100/80 leading-relaxed font-['Manrope']">
+                            Create awareness of MDS amongst the target group, then recruit, onboard and register them across around 50 driving school centres in metro cities.
                         </p>
 
-                    </a>
+                        <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-violet-300/70">Metro Hubs · Field Force</span>
+                            <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                <span>Delivered Live</span>
+                            </span>
+                        </div>
+
+                    </div>
+
                 </article>
 
 
-                <!-- 06 Lipton Mall -->
+                <!-- =====================================================
+                     TILE 5: LIPTON MTO (BENTO 4 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-6 lg:col-span-4 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-7 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl flex flex-col justify-between"
+                         data-category="Experiential">
 
-                <article
-                    class="tz-project tz-work-reveal"
-                    data-category="Experiential"
-                >
-                    <a
-                        href="case-study.html?slug=lipton-mall-engagement"
-                        class="tz-project-link"
-                    >
+                    <div class="relative z-10 flex flex-col h-full">
 
-                        <div class="tz-project-media">
-
-                            <img
-                                src="assets/img/work/lipton-mall-engagement-1.jpg"
-                                alt="Lipton Mall Activation"
-                                loading="lazy"
-                            >
-
-                            <div class="tz-project-overlay"></div>
-
-                            <div class="tz-project-top">
-
-                                <span class="tz-project-client">
-                                    Lipton
-                                </span>
-
-                                <span class="tz-project-scale">
-                                    Mall Tour
-                                </span>
-
+                        <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 aspect-[16/10] sm:aspect-[4/3] group/img shadow-xl bg-black/40 mb-5">
+                            <img src="assets/img/work/lipton-mto-activation-1.jpg"
+                                 alt="Lipton Modern Trade Sampling"
+                                 loading="lazy"
+                                 class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                            <div class="absolute top-3 right-3 rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                200 Stores
                             </div>
-
-                            <div class="tz-project-content">
-
-                                <span class="tz-project-category">
-                                    Mall Activation
-                                </span>
-
-                                <h3 class="tz-project-title">
-                                    In-Mall Interactive Games Zone
-                                </h3>
-
-                            </div>
-
-                            <span class="tz-project-arrow">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
                         </div>
 
-                        <p class="tz-project-description">
-                            Live interactive games and branded zones bringing
-                            Lipton Ice Tea directly to mall shoppers.
+                        <div class="inline-flex items-center gap-2 rounded-full border border-fuchsia-400/30 bg-white/[0.06] px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-fuchsia-200 backdrop-blur-md w-fit">
+                            <span class="h-1.5 w-1.5 rounded-full bg-fuchsia-400"></span>
+                            <span>MODERN TRADE</span>
+                            <span class="text-fuchsia-400/40">·</span>
+                            <span class="text-fuchsia-300 font-semibold">Lipton</span>
+                        </div>
+
+                        <h3 class="mt-2.5 text-lg sm:text-xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.18]">
+                            Modern Trade 200-Store Sampling
+                        </h3>
+
+                        <p class="mt-2 text-xs text-violet-100/80 leading-relaxed font-['Manrope']">
+                            Sample Lipton Ice Tea amongst the target group across 200 Hypercity and Big Bazaar stores nationwide.
                         </p>
 
-                    </a>
+                        <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-violet-300/70">Pan-India · 200 Stores</span>
+                            <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                <span>Delivered Live</span>
+                            </span>
+                        </div>
+
+                    </div>
+
                 </article>
 
 
-                <!-- 07 Lipton Flash Mob -->
+                <!-- =====================================================
+                     TILE 6: LIPTON FLASH MOB (BENTO PANORAMIC — 8 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-12 lg:col-span-8 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-8 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl"
+                         data-category="Activations">
 
-                <article
-                    class="tz-project tz-work-reveal"
-                    data-category="Activations"
-                >
-                    <a
-                        href="case-study.html?slug=lipton-flash-mob"
-                        class="tz-project-link"
-                    >
+                    <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+                        <div class="about-glow absolute -top-16 -right-16 h-64 w-64 rounded-full bg-purple-600/20"></div>
+                    </div>
 
-                        <div class="tz-project-media">
+                    <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 items-stretch h-full">
 
-                            <img
-                                src="assets/img/work/lipton-flash-mob-1.jpg"
-                                alt="Lipton Flash Mob PR Stunt"
-                                loading="lazy"
-                            >
+                        <div class="flex flex-col justify-between py-1">
+                            <div>
+                                <div class="inline-flex items-center gap-2 rounded-full border border-purple-400/30 bg-white/[0.06] px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-purple-200 backdrop-blur-md w-fit">
+                                    <span class="h-1.5 w-1.5 rounded-full bg-purple-400"></span>
+                                    <span>GUERRILLA PR</span>
+                                    <span class="text-purple-400/40">·</span>
+                                    <span class="text-purple-300 font-semibold">Lipton</span>
+                                </div>
 
-                            <div class="tz-project-overlay"></div>
-
-                            <div class="tz-project-top">
-
-                                <span class="tz-project-client">
-                                    Lipton
-                                </span>
-
-                                <span class="tz-project-scale">
-                                    PR Stunt
-                                </span>
-
-                            </div>
-
-                            <div class="tz-project-content">
-
-                                <span class="tz-project-category">
-                                    Guerrilla · PR
-                                </span>
-
-                                <h3 class="tz-project-title">
-                                    Mall Atrium Flash Mob PR Stunt
+                                <h3 class="mt-3 text-xl sm:text-2xl lg:text-3xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.14]">
+                                    Mall Atrium Flash Mob <br class="hidden sm:inline">
+                                    <span class="about-gradient-text">PR Stunt</span>
                                 </h3>
 
+                                <p class="mt-2.5 text-xs sm:text-[13px] font-semibold text-violet-100/90 leading-relaxed font-['Manrope']">
+                                    A surprise choreographed flash mob in the central mall atrium that drew massive crowds and viral excitement around the brand.
+                                </p>
+
+                                <div class="mt-3.5 flex flex-wrap gap-1.5 sm:gap-2">
+                                    <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-purple-200 backdrop-blur-sm">
+                                        <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                        Choreographed mob
+                                    </span>
+                                    <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-purple-200 backdrop-blur-sm">
+                                        <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                        Central atrium takeover
+                                    </span>
+                                    <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-purple-200 backdrop-blur-sm">
+                                        <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                        Viral PR content
+                                    </span>
+                                </div>
                             </div>
 
-                            <span class="tz-project-arrow">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
+                            <div class="mt-5 pt-3.5 border-t border-white/10 flex items-center justify-between">
+                                <div class="flex items-center gap-1.5 text-[11px] text-violet-300/70 font-mono">
+                                    <i data-lucide="video" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                    <span>Central Atrium · Viral Crowd Surge</span>
+                                </div>
+                                <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                    <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                    <span>Delivered Live</span>
+                                </span>
+                            </div>
                         </div>
 
-                        <p class="tz-project-description">
-                            A surprise choreographed flash mob in the central
-                            mall atrium that drew massive crowds around the brand.
-                        </p>
+                        <div class="relative flex flex-col h-full min-h-[260px] md:min-h-[300px]">
+                            <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 h-full w-full aspect-[4/3] md:aspect-auto group/img shadow-2xl bg-black/40">
+                                <img src="assets/img/work/lipton-flash-mob-1.jpg"
+                                     alt="Lipton Flash Mob"
+                                     loading="lazy"
+                                     class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                                <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                                <div class="absolute top-3.5 right-3.5 rounded-full border border-white/20 bg-black/40 px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                    Viral PR
+                                </div>
+                                <div class="absolute bottom-3.5 left-3.5 right-3.5 text-white">
+                                    <div class="text-[10px] font-mono uppercase tracking-wider text-purple-300">Social Surge</div>
+                                    <div class="text-xs sm:text-sm font-bold text-white mt-0.5">Lipton Flash Mob · Central Atrium Stunt</div>
+                                </div>
+                            </div>
+                        </div>
 
-                    </a>
+                    </div>
+
                 </article>
 
 
-                <!-- 08 Yokohama -->
+                <!-- =====================================================
+                     TILE 7: LIPTON MALL (BENTO 4 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-6 lg:col-span-4 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-7 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl flex flex-col justify-between"
+                         data-category="Experiential">
 
-                <article
-                    class="tz-project tz-work-reveal"
-                    data-category="Activations"
-                >
-                    <a
-                        href="case-study.html?slug=yokohama-road-safety"
-                        class="tz-project-link"
-                    >
+                    <div class="relative z-10 flex flex-col h-full">
 
-                        <div class="tz-project-media">
-
-                            <img
-                                src="assets/img/work/yokohama-road-safety-1.jpg"
-                                alt="Yokohama Road Safety Week"
-                                loading="lazy"
-                            >
-
-                            <div class="tz-project-overlay"></div>
-
-                            <div class="tz-project-top">
-
-                                <span class="tz-project-client">
-                                    Yokohama
-                                </span>
-
-                                <span class="tz-project-scale">
-                                    Expressway
-                                </span>
-
+                        <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 aspect-[16/10] sm:aspect-[4/3] group/img shadow-xl bg-black/40 mb-5">
+                            <img src="assets/img/work/lipton-mall-engagement-1.jpg"
+                                 alt="Lipton Mall Activation"
+                                 loading="lazy"
+                                 class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                            <div class="absolute top-3 right-3 rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                Mall Tour
                             </div>
-
-                            <div class="tz-project-content">
-
-                                <span class="tz-project-category">
-                                    Public Safety · Expressway
-                                </span>
-
-                                <h3 class="tz-project-title">
-                                    Expressway Road Safety Week
-                                </h3>
-
-                            </div>
-
-                            <span class="tz-project-arrow">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
                         </div>
 
-                        <p class="tz-project-description">
-                            Tyre tag distribution at toll nakas on the
-                            Mumbai-Pune Expressway for Road Safety Week in
-                            collaboration with the Traffic Police.
+                        <div class="inline-flex items-center gap-2 rounded-full border border-fuchsia-400/30 bg-white/[0.06] px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-fuchsia-200 backdrop-blur-md w-fit">
+                            <span class="h-1.5 w-1.5 rounded-full bg-fuchsia-400"></span>
+                            <span>MALL TOUR</span>
+                            <span class="text-fuchsia-400/40">·</span>
+                            <span class="text-fuchsia-300 font-semibold">Lipton</span>
+                        </div>
+
+                        <h3 class="mt-2.5 text-lg sm:text-xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.18]">
+                            In-Mall Interactive Games Zone
+                        </h3>
+
+                        <p class="mt-2 text-xs text-violet-100/80 leading-relaxed font-['Manrope']">
+                            Live interactive games and branded zones bringing Lipton Ice Tea directly to high-footfall mall shoppers.
                         </p>
 
-                    </a>
+                        <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-violet-300/70">Metro Malls · Interactive Zone</span>
+                            <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                <span>Delivered Live</span>
+                            </span>
+                        </div>
+
+                    </div>
+
                 </article>
 
 
-                <!-- 09 Cadbury -->
+                <!-- =====================================================
+                     TILE 8: YOKOHAMA (BENTO 4 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-6 lg:col-span-4 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-7 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl flex flex-col justify-between"
+                         data-category="Activations">
 
-                <article
-                    class="tz-project tz-work-reveal"
-                    data-category="Experiential"
-                >
-                    <a
-                        href="case-study.html?slug=cadbury-shubh-aarambh"
-                        class="tz-project-link"
-                    >
+                    <div class="relative z-10 flex flex-col h-full">
 
-                        <div class="tz-project-media">
-
-                            <img
-                                src="assets/img/work/cadbury-shubh-aarambh-1.jpg"
-                                alt="Cadbury Shubh Aarambh Diwali Activity"
-                                loading="lazy"
-                            >
-
-                            <div class="tz-project-overlay"></div>
-
-                            <div class="tz-project-top">
-
-                                <span class="tz-project-client">
-                                    Cadbury
-                                </span>
-
-                                <span class="tz-project-scale">
-                                    10 Malls
-                                </span>
-
+                        <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 aspect-[16/10] sm:aspect-[4/3] group/img shadow-xl bg-black/40 mb-5">
+                            <img src="assets/img/work/yokohama-road-safety-1.jpg"
+                                 alt="Yokohama Road Safety Week"
+                                 loading="lazy"
+                                 class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                            <div class="absolute top-3 right-3 rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                Expressway
                             </div>
-
-                            <div class="tz-project-content">
-
-                                <span class="tz-project-category">
-                                    Festive Activation · Diwali
-                                </span>
-
-                                <h3 class="tz-project-title">
-                                    Shubh Aarambh Diwali Activity
-                                </h3>
-
-                            </div>
-
-                            <span class="tz-project-arrow">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
                         </div>
 
-                        <p class="tz-project-description">
-                            Celebrate the Diwali festival with Cadbury through
-                            thematic setups and festive gifting moments across
-                            10 premier malls in Mumbai and Delhi.
+                        <div class="inline-flex items-center gap-2 rounded-full border border-pink-400/30 bg-white/[0.06] px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-pink-200 backdrop-blur-md w-fit">
+                            <span class="h-1.5 w-1.5 rounded-full bg-pink-400"></span>
+                            <span>PUBLIC SAFETY</span>
+                            <span class="text-pink-400/40">·</span>
+                            <span class="text-pink-300 font-semibold">Yokohama</span>
+                        </div>
+
+                        <h3 class="mt-2.5 text-lg sm:text-xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.18]">
+                            Expressway Road Safety Week
+                        </h3>
+
+                        <p class="mt-2 text-xs text-violet-100/80 leading-relaxed font-['Manrope']">
+                            Tyre tag distribution at toll nakas on the Mumbai-Pune Expressway for Road Safety Week in collaboration with the Traffic Police.
                         </p>
 
-                    </a>
+                        <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-violet-300/70">Expressway · Traffic Police</span>
+                            <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                <span>Delivered Live</span>
+                            </span>
+                        </div>
+
+                    </div>
+
                 </article>
 
 
-                <!-- 10 Bombay Dyeing -->
+                <!-- =====================================================
+                     TILE 9: CADBURY (BENTO 4 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-6 lg:col-span-4 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-7 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl flex flex-col justify-between"
+                         data-category="Experiential">
 
-                <article
-                    class="tz-project tz-work-reveal"
-                    data-category="Corporate"
-                >
-                    <a
-                        href="case-study.html?slug=bombay-dyeing-sales-meet"
-                        class="tz-project-link"
-                    >
+                    <div class="relative z-10 flex flex-col h-full">
 
-                        <div class="tz-project-media">
-
-                            <img
-                                src="assets/img/work/bombay-dyeing-sales-meet-1.jpg"
-                                alt="Bombay Dyeing Sales Meet"
-                                loading="lazy"
-                            >
-
-                            <div class="tz-project-overlay"></div>
-
-                            <div class="tz-project-top">
-
-                                <span class="tz-project-client">
-                                    Bombay Dyeing
-                                </span>
-
-                                <span class="tz-project-scale">
-                                    ~600 Staff
-                                </span>
-
+                        <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 aspect-[16/10] sm:aspect-[4/3] group/img shadow-xl bg-black/40 mb-5">
+                            <img src="assets/img/work/cadbury-shubh-aarambh-1.jpg"
+                                 alt="Cadbury Shubh Aarambh"
+                                 loading="lazy"
+                                 class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                            <div class="absolute top-3 right-3 rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                10 Malls
                             </div>
-
-                            <div class="tz-project-content">
-
-                                <span class="tz-project-category">
-                                    Sales Meet · Pan-India
-                                </span>
-
-                                <h3 class="tz-project-title">
-                                    National Sales Meet & Awards
-                                </h3>
-
-                            </div>
-
-                            <span class="tz-project-arrow">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
                         </div>
 
-                        <p class="tz-project-description">
-                            Felicitate the top commercial employees nationwide
-                            with a convention inviting around 600 sales staff
-                            across India.
+                        <div class="inline-flex items-center gap-2 rounded-full border border-violet-400/30 bg-white/[0.06] px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-violet-200 backdrop-blur-md w-fit">
+                            <span class="h-1.5 w-1.5 rounded-full bg-violet-400"></span>
+                            <span>FESTIVE ACTIVATION</span>
+                            <span class="text-violet-400/40">·</span>
+                            <span class="text-violet-300 font-semibold">Cadbury</span>
+                        </div>
+
+                        <h3 class="mt-2.5 text-lg sm:text-xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.18]">
+                            Shubh Aarambh Diwali Activity
+                        </h3>
+
+                        <p class="mt-2 text-xs text-violet-100/80 leading-relaxed font-['Manrope']">
+                            Celebrate the Diwali festival with Cadbury through thematic setups and festive gifting moments across 10 premier malls in Mumbai and Delhi.
                         </p>
 
-                    </a>
+                        <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-violet-300/70">Mumbai &amp; Delhi · 10 Malls</span>
+                            <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                <span>Delivered Live</span>
+                            </span>
+                        </div>
+
+                    </div>
+
                 </article>
 
 
-                <!-- 11 Vitra -->
+                <!-- =====================================================
+                     TILE 10: BOMBAY DYEING (BENTO 4 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-6 lg:col-span-4 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-7 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl flex flex-col justify-between"
+                         data-category="Corporate">
 
-                <article
-                    class="tz-project tz-work-reveal"
-                    data-category="Corporate"
-                >
-                    <a
-                        href="case-study.html?slug=vitra-annual-meet"
-                        class="tz-project-link"
-                    >
+                    <div class="relative z-10 flex flex-col h-full">
 
-                        <div class="tz-project-media">
-
-                            <img
-                                src="assets/img/work/vitra-annual-meet-1.jpg"
-                                alt="Vitra Annual Meet"
-                                loading="lazy"
-                            >
-
-                            <div class="tz-project-overlay"></div>
-
-                            <div class="tz-project-top">
-
-                                <span class="tz-project-client">
-                                    Vitra
-                                </span>
-
-                                <span class="tz-project-scale">
-                                    Annual Meet
-                                </span>
-
+                        <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 aspect-[16/10] sm:aspect-[4/3] group/img shadow-xl bg-black/40 mb-5">
+                            <img src="assets/img/work/bombay-dyeing-sales-meet-1.jpg"
+                                 alt="Bombay Dyeing Sales Meet"
+                                 loading="lazy"
+                                 class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                            <div class="absolute top-3 right-3 rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                ~600 Staff
                             </div>
-
-                            <div class="tz-project-content">
-
-                                <span class="tz-project-category">
-                                    Corporate AGM
-                                </span>
-
-                                <h3 class="tz-project-title">
-                                    Corporate AGM & Agenda Strategy
-                                </h3>
-
-                            </div>
-
-                            <span class="tz-project-arrow">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
                         </div>
 
-                        <p class="tz-project-description">
-                            Annual General Meeting convention delivering
-                            keynote staging and setting the strategic agenda
-                            for the upcoming fiscal year.
+                        <div class="inline-flex items-center gap-2 rounded-full border border-violet-400/30 bg-white/[0.06] px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-violet-200 backdrop-blur-md w-fit">
+                            <span class="h-1.5 w-1.5 rounded-full bg-violet-400"></span>
+                            <span>SALES CONVENTION</span>
+                            <span class="text-violet-400/40">·</span>
+                            <span class="text-violet-300 font-semibold">Bombay Dyeing</span>
+                        </div>
+
+                        <h3 class="mt-2.5 text-lg sm:text-xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.18]">
+                            National Sales Meet &amp; Awards
+                        </h3>
+
+                        <p class="mt-2 text-xs text-violet-100/80 leading-relaxed font-['Manrope']">
+                            Felicitate the top commercial employees nationwide with an inspiring convention inviting around 600 sales staff across India.
                         </p>
 
-                    </a>
+                        <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-violet-300/70">Pan-India · ~600 Delegates</span>
+                            <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                <span>Delivered Live</span>
+                            </span>
+                        </div>
+
+                    </div>
+
                 </article>
 
 
-                <!-- 12 Hypercity -->
+                <!-- =====================================================
+                     TILE 11: VITRA (BENTO 6 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-6 lg:col-span-6 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-7 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl flex flex-col justify-between"
+                         data-category="Corporate">
 
-                <article
-                    class="tz-project tz-work-reveal"
-                    data-category="Retail"
-                >
-                    <a
-                        href="case-study.html?slug=hypercity-branding-relaunch"
-                        class="tz-project-link"
-                    >
+                    <div class="relative z-10 flex flex-col h-full">
 
-                        <div class="tz-project-media">
-
-                            <img
-                                src="assets/img/work/hypercity-branding-relaunch-1.jpg"
-                                alt="Hypercity Branding Relaunch"
-                                loading="lazy"
-                            >
-
-                            <div class="tz-project-overlay"></div>
-
-                            <div class="tz-project-top">
-
-                                <span class="tz-project-client">
-                                    Hypercity
-                                </span>
-
-                                <span class="tz-project-scale">
-                                    Pan-India
-                                </span>
-
+                        <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 aspect-[16/9] group/img shadow-xl bg-black/40 mb-5">
+                            <img src="assets/img/work/vitra-annual-meet-1.jpg"
+                                 alt="Vitra Annual Meet"
+                                 loading="lazy"
+                                 class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                            <div class="absolute top-3 right-3 rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                Corporate AGM
                             </div>
-
-                            <div class="tz-project-content">
-
-                                <span class="tz-project-category">
-                                    Retail Branding · Relaunch
-                                </span>
-
-                                <h3 class="tz-project-title">
-                                    Store Branding & Re-Launch Tour
-                                </h3>
-
-                            </div>
-
-                            <span class="tz-project-arrow">
-                                <i data-lucide="arrow-up-right"></i>
-                            </span>
-
                         </div>
 
-                        <p class="tz-project-description">
-                            Store branding, customer re-engagement and relaunch
-                            activities rolled out across Hypercity
-                            hypermarkets throughout India.
+                        <div class="inline-flex items-center gap-2 rounded-full border border-violet-400/30 bg-white/[0.06] px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-violet-200 backdrop-blur-md w-fit">
+                            <span class="h-1.5 w-1.5 rounded-full bg-violet-400"></span>
+                            <span>KEYNOTE STAGING</span>
+                            <span class="text-violet-400/40">·</span>
+                            <span class="text-violet-300 font-semibold">Vitra</span>
+                        </div>
+
+                        <h3 class="mt-2.5 text-lg sm:text-xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.18]">
+                            Corporate AGM &amp; Agenda Strategy
+                        </h3>
+
+                        <p class="mt-2 text-xs text-violet-100/80 leading-relaxed font-['Manrope']">
+                            Annual General Meeting convention delivering keynote staging and setting the strategic agenda for the upcoming fiscal year.
                         </p>
 
-                    </a>
+                        <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-violet-300/70">Executive Production · AGM</span>
+                            <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                <span>Delivered Live</span>
+                            </span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =====================================================
+                     TILE 12: HYPERCITY (BENTO 6 COLS)
+                ====================================================== -->
+                <article class="gallery-tile col-span-1 md:col-span-6 lg:col-span-6 group relative overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-7 shadow-xl transition-all duration-500 hover:border-violet-500/40 hover:shadow-2xl flex flex-col justify-between"
+                         data-category="Retail">
+
+                    <div class="relative z-10 flex flex-col h-full">
+
+                        <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 aspect-[16/9] group/img shadow-xl bg-black/40 mb-5">
+                            <img src="assets/img/work/hypercity-branding-relaunch-1.jpg"
+                                 alt="Hypercity Branding Relaunch"
+                                 loading="lazy"
+                                 class="h-full w-full object-cover transition-transform duration-700 group-hover/img:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                            <div class="absolute top-3 right-3 rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                Pan-India Chain
+                            </div>
+                        </div>
+
+                        <div class="inline-flex items-center gap-2 rounded-full border border-indigo-400/30 bg-white/[0.06] px-3 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-indigo-200 backdrop-blur-md w-fit">
+                            <span class="h-1.5 w-1.5 rounded-full bg-indigo-400"></span>
+                            <span>RETAIL RELAUNCH</span>
+                            <span class="text-indigo-400/40">·</span>
+                            <span class="text-indigo-300 font-semibold">Hypercity</span>
+                        </div>
+
+                        <h3 class="mt-2.5 text-lg sm:text-xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.18]">
+                            Store Branding &amp; Re-Launch Tour
+                        </h3>
+
+                        <p class="mt-2 text-xs text-violet-100/80 leading-relaxed font-['Manrope']">
+                            Store branding, customer re-engagement and relaunch activities rolled out across Hypercity hypermarkets throughout India.
+                        </p>
+
+                        <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-violet-300/70">Hypermarkets Nationwide</span>
+                            <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400/90 font-semibold">
+                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                <span>Delivered Live</span>
+                            </span>
+                        </div>
+
+                    </div>
+
                 </article>
 
             </div>
 
-            <!-- Empty filter state -->
-
-            <div
-                class="tz-work-empty"
-                id="portfolio-empty"
-                aria-live="polite"
-            >
-                <div class="tz-work-empty-icon">
-                    <i data-lucide="search-x"></i>
+            <!-- Empty Filter State -->
+            <div class="hidden py-16 text-center border-2 border-dashed border-slate-200 rounded-3xl mt-8" id="gallery-empty">
+                <div class="h-12 w-12 rounded-full bg-violet-50 text-violet-600 flex items-center justify-center mx-auto mb-3">
+                    <i data-lucide="search-x" class="h-6 w-6"></i>
                 </div>
-
-                <h3>
-                    No projects in this category.
-                </h3>
-
-                <p>
-                    Try another capability filter.
-                </p>
+                <h3 class="text-lg font-extrabold text-slate-800 font-['Space_Grotesk']">No projects in this category.</h3>
+                <p class="text-sm text-slate-500 mt-1">Select another filter or click All Work to view the full archive.</p>
             </div>
 
         </div>
 
     </section>
 
-
     <!-- =====================================================
-         CTA
+         CLOSING CTA — SCULPTED ORGANIC SYSTEM
+         Dark Luxury Card on Light Surface · Seamless Transition
     ====================================================== -->
 
-    <section class="tz-work-cta">
+    <section class="tz-work-cta" aria-label="Start a project">
 
-        <div class="tz-work-cta-inner">
+        <div class="tz-work-cta-inner organic-squircle-left relative overflow-hidden rounded-[4rem_1.25rem_4rem_1.25rem]">
 
-            <div class="tz-work-cta-content">
+            <!-- Animated Organic Contour Ribbon -->
+            <svg class="absolute -right-20 top-0 h-[450px] w-[450px] opacity-[0.22] pointer-events-none" viewBox="0 0 700 600" fill="none" aria-hidden="true">
+                <path class="tz-contour-line" d="M30 300C100 100 250 40 380 150 C510 260 600 160 680 40" />
+                <path class="tz-contour-line contour-delay-1" d="M0 370C120 180 270 120 400 220 C520 320 610 240 700 110" />
+            </svg>
 
-                <span class="tz-work-cta-kicker">
-                    Have a brief?
-                </span>
+            <div class="tz-work-cta-content relative z-10">
+
+                <div class="tz-work-cta-kicker inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/[0.08] px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-violet-200 backdrop-blur-md">
+                    <span class="relative flex h-2 w-2">
+                        <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-violet-400 opacity-75"></span>
+                        <span class="relative inline-flex h-2 w-2 rounded-full bg-violet-400"></span>
+                    </span>
+                    <span>Have a brief?</span>
+                </div>
 
                 <h2 class="tz-work-cta-title">
                     Your next project
-                    belongs here.
+                    <br>
+                    <span>belongs here.</span>
                 </h2>
 
                 <p class="tz-work-cta-copy">
@@ -2488,16 +1494,27 @@
                     required to make it happen.
                 </p>
 
+                <!-- Quick Verification Badges -->
+                <div class="mt-5 flex flex-wrap gap-2 text-xs font-mono text-violet-200/80">
+                    <span class="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.05] px-3.5 py-1 backdrop-blur-sm">
+                        <i data-lucide="check" class="w-3.5 h-3.5 text-fuchsia-400"></i>
+                        Pan-India Delivery
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.05] px-3.5 py-1 backdrop-blur-sm">
+                        <i data-lucide="check" class="w-3.5 h-3.5 text-fuchsia-400"></i>
+                        Direct Production Leads
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.05] px-3.5 py-1 backdrop-blur-sm">
+                        <i data-lucide="check" class="w-3.5 h-3.5 text-fuchsia-400"></i>
+                        24-Hour Response
+                    </span>
+                </div>
+
                 <div class="tz-work-cta-actions">
-
-                    <a
-                        href="contact.html"
-                        class="tz-work-cta-btn tz-work-cta-btn-primary"
-                    >
-                        Request an Event Proposal
-                        <i data-lucide="arrow-up-right"></i>
+                    <a href="contact.html" class="tz-work-cta-btn-primary group">
+                        <span>Request an Event Proposal</span>
+                        <i data-lucide="arrow-up-right" class="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"></i>
                     </a>
-
                 </div>
 
             </div>
@@ -2506,402 +1523,186 @@
 
     </section>
 
+    <!-- Curvy Divider: Work CTA (White Surface) to Footer (Dark #120f18) -->
+    <div class="tz-curvy-divider" style="background:#ffffff;" aria-hidden="true">
+        <svg viewBox="0 0 1440 100" fill="none" preserveAspectRatio="none" class="w-full block">
+            <defs>
+                <linearGradient id="waveWorkFooterGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.28"/>
+                    <stop offset="50%" stop-color="#a855f7" stop-opacity="0.22"/>
+                    <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.26"/>
+                </linearGradient>
+            </defs>
+            <path d="M0,18 C320,80 760,10 1120,72 C1260,92 1370,48 1440,30 L1440,100 L0,100 Z" fill="url(#waveWorkFooterGlow)"></path>
+            <path d="M0,42 C360,95 800,24 1160,80 C1280,95 1370,60 1440,45 L1440,100 L0,100 Z" fill="#120f18"></path>
+        </svg>
+    </div>
+
 </main>
 
-
 <!-- =========================================================
-     GSAP
+     GSAP + SCROLLTRIGGER
 ========================================================= -->
 
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
-
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
 
 <script>
 document.addEventListener('DOMContentLoaded', function () {
 
-    /*
-     * -------------------------------------------------------
-     * LUCIDE
-     * -------------------------------------------------------
-     */
-
+    /* ---------------------------------------------
+       Lucide
+    --------------------------------------------- */
     if (window.lucide) {
         lucide.createIcons();
     }
 
-
-    /*
-     * -------------------------------------------------------
-     * FILTER SYSTEM
-     * -------------------------------------------------------
-     */
-
-    const filterButtons = document.querySelectorAll('.tz-filter');
-    const projects = document.querySelectorAll('.tz-project');
-    const featured = document.querySelector('.tz-featured');
-    const emptyState = document.getElementById('portfolio-empty');
-
-    function applyFilter(filter) {
-
-        let visibleCount = 0;
-
-        projects.forEach(function (project) {
-
-            const category =
-                project.getAttribute('data-category');
-
-            const shouldShow =
-                filter === 'all' ||
-                category === filter;
-
-            if (shouldShow) {
-
-                project.classList.remove('is-hidden');
-
-                visibleCount++;
-
-                if (window.gsap) {
-
-                    gsap.fromTo(
-                        project,
-                        {
-                            opacity: 0,
-                            y: 24
-                        },
-                        {
-                            opacity: 1,
-                            y: 0,
-                            duration: .55,
-                            ease: 'power3.out',
-                            overwrite: true
-                        }
-                    );
-
-                }
-
-            } else {
-
-                project.classList.add('is-hidden');
-
-            }
-
-        });
-
-        /*
-         * Featured Samsung project remains visible
-         * because it is the primary portfolio anchor.
-         */
-
-        if (featured) {
-            featured.style.display = 'block';
-        }
-
-        if (emptyState) {
-            emptyState.classList.toggle(
-                'is-visible',
-                visibleCount === 0
-            );
-        }
-    }
-
-
-    filterButtons.forEach(function (button) {
-
-        button.addEventListener('click', function () {
-
-            const filter =
-                this.getAttribute('data-filter');
-
-            filterButtons.forEach(function (btn) {
-
-                btn.classList.remove('is-active');
-
-                btn.setAttribute(
-                    'aria-pressed',
-                    'false'
-                );
-
-            });
-
-            this.classList.add('is-active');
-
-            this.setAttribute(
-                'aria-pressed',
-                'true'
-            );
-
-            applyFilter(filter);
-
-        });
-
-    });
-
-
-    /*
-     * -------------------------------------------------------
-     * SCROLL REVEALS
-     * -------------------------------------------------------
-     */
-
-    const revealElements =
-        document.querySelectorAll('.tz-work-reveal');
-
+    /* ---------------------------------------------
+       Reduced motion
+    --------------------------------------------- */
     const reduceMotion =
-        window.matchMedia(
-            '(prefers-reduced-motion: reduce)'
-        ).matches;
+        window.matchMedia &&
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-
-    if (
-        !reduceMotion &&
-        window.gsap &&
-        window.ScrollTrigger
-    ) {
-
+    /* ---------------------------------------------
+       GSAP reveals
+    --------------------------------------------- */
+    if (!reduceMotion && window.gsap && window.ScrollTrigger) {
         gsap.registerPlugin(ScrollTrigger);
 
-        revealElements.forEach(function (element) {
-
-            gsap.fromTo(
-                element,
-                {
-                    opacity: 0,
-                    y: 32
-                },
-                {
-                    opacity: 1,
-                    y: 0,
-                    duration: .8,
-                    ease: 'power3.out',
-                    scrollTrigger: {
-                        trigger: element,
-                        start: 'top 88%',
-                        once: true
-                    }
+        gsap.utils.toArray('.tz-work-reveal').forEach(function (element) {
+            gsap.fromTo(element, {
+                opacity: 0,
+                y: 32
+            }, {
+                opacity: 1,
+                y: 0,
+                duration: 0.8,
+                ease: 'power3.out',
+                scrollTrigger: {
+                    trigger: element,
+                    start: 'top 88%',
+                    once: true
                 }
-            );
-
-        });
-
-
-        /*
-         * Subtle featured media parallax.
-         */
-
-        const featuredImage =
-            document.querySelector(
-                '.tz-featured-media img'
-            );
-
-        if (featuredImage) {
-
-            gsap.to(
-                featuredImage,
-                {
-                    yPercent: 5,
-                    ease: 'none',
-                    scrollTrigger: {
-                        trigger: '.tz-featured',
-                        start: 'top bottom',
-                        end: 'bottom top',
-                        scrub: 1
-                    }
-                }
-            );
-
-        }
-
-    } else {
-
-        revealElements.forEach(function (element) {
-
-            element.classList.add('is-visible');
-
-        });
-
-    }
-
-
-    /*
-     * -------------------------------------------------------
-     * POINTER-BASED IMAGE MOVEMENT
-     * -------------------------------------------------------
-     *
-     * Only active for fine pointer devices.
-     */
-
-    const finePointer =
-        window.matchMedia(
-            '(hover: hover) and (pointer: fine)'
-        ).matches;
-
-    if (
-        finePointer &&
-        !reduceMotion
-    ) {
-
-        document
-            .querySelectorAll('.tz-project-link')
-            .forEach(function (card) {
-
-                const image =
-                    card.querySelector('img');
-
-                if (!image) {
-                    return;
-                }
-
-                card.addEventListener(
-                    'mousemove',
-                    function (event) {
-
-                        const rect =
-                            card.getBoundingClientRect();
-
-                        const x =
-                            (event.clientX - rect.left)
-                            / rect.width
-                            - .5;
-
-                        const y =
-                            (event.clientY - rect.top)
-                            / rect.height
-                            - .5;
-
-                        image.style.transform =
-                            `scale(1.045)
-                             translate(${x * 5}px, ${y * 5}px)`;
-
-                    }
-                );
-
-                card.addEventListener(
-                    'mouseleave',
-                    function () {
-
-                        image.style.transform =
-                            '';
-
-                    }
-                );
-
             });
-
+        });
     }
 
+    /* =========================================================
+       EDITORIAL BENTO GALLERY FILTERING ENGINE
+       Instant Dynamic Category Filtering + Counter
+    ========================================================= */
+    const filterButtons = Array.from(document.querySelectorAll('.tz-filter-link'));
+    const galleryTiles = Array.from(document.querySelectorAll('.gallery-tile'));
+    const counterEl = document.getElementById('gallery-counter');
+    const emptyState = document.getElementById('gallery-empty');
+    const gallerySection = document.getElementById('portfolio-showcase');
 
-    /*
-     * -------------------------------------------------------
-     * FEATURED CARD POINTER LIGHT
-     * -------------------------------------------------------
-     */
+    const categoryNames = {
+        'all': 'All Work',
+        'Corporate': 'Corporate Events',
+        'Retail': 'Retail Branding',
+        'Experiential': 'Experiential & BTL',
+        'Launches': 'National Launches',
+        'Activations': 'Field Outreach'
+    };
 
-    if (
-        finePointer &&
-        !reduceMotion
-    ) {
+    function applyGalleryFilter(category) {
+        let visibleCount = 0;
 
-        const featuredCard =
-            document.querySelector(
-                '.tz-featured-link'
-            );
+        // Update filter button UI states
+        filterButtons.forEach(btn => {
+            const isActive = btn.getAttribute('data-filter') === category;
+            btn.classList.toggle('active', isActive);
+            btn.classList.toggle('text-white', isActive);
+            btn.classList.toggle('text-slate-700', !isActive);
+            const pill = btn.querySelector('.tz-tab-pill');
+            if (pill) pill.classList.toggle('opacity-0', !isActive);
+        });
 
-        if (featuredCard) {
+        // Filter tiles
+        galleryTiles.forEach((tile, index) => {
+            const tileCategory = tile.getAttribute('data-category');
+            const shouldShow = category === 'all' || tileCategory === category;
 
-            featuredCard.addEventListener(
-                'mousemove',
-                function (event) {
+            if (shouldShow) {
+                visibleCount++;
+                tile.classList.remove('is-filtered-out');
 
-                    const rect =
-                        featuredCard.getBoundingClientRect();
-
-                    const x =
-                        event.clientX - rect.left;
-
-                    const y =
-                        event.clientY - rect.top;
-
-                    featuredCard.style.background =
-                        `
-                        radial-gradient(
-                            450px circle at ${x}px ${y}px,
-                            rgba(192,132,252,.13),
-                            transparent 60%
-                        ),
-                        linear-gradient(
-                            145deg,
-                            #281340 0%,
-                            #3a1760 100%
-                        )
-                        `;
-
+                if (window.gsap && !reduceMotion) {
+                    gsap.fromTo(tile, {
+                        opacity: 0,
+                        y: 20
+                    }, {
+                        opacity: 1,
+                        y: 0,
+                        duration: 0.45,
+                        delay: index * 0.04,
+                        ease: 'power3.out',
+                        overwrite: true
+                    });
                 }
-            );
+            } else {
+                tile.classList.add('is-filtered-out');
+            }
+        });
 
-            featuredCard.addEventListener(
-                'mouseleave',
-                function () {
-
-                    featuredCard.style.background = '';
-
-                }
-            );
-
+        // Update counter label
+        if (counterEl) {
+            const catLabel = categoryNames[category] || category;
+            counterEl.textContent = `Showing ${visibleCount} Selected Works (${catLabel})`;
         }
 
+        // Toggle empty state
+        if (emptyState) {
+            emptyState.classList.toggle('hidden', visibleCount > 0);
+        }
     }
 
-
-    /*
-     * -------------------------------------------------------
-     * SMOOTH FILTER SCROLL POSITION
-     * -------------------------------------------------------
-     */
-
-    const filterContainer =
-        document.getElementById(
-            'portfolio-filters'
-        );
-
-    if (filterContainer) {
-
-        filterContainer
-            .addEventListener(
-                'wheel',
-                function (event) {
-
-                    if (
-                        window.innerWidth < 850 &&
-                        Math.abs(event.deltaY)
-                    ) {
-
-                        event.preventDefault();
-
-                        filterContainer.scrollLeft +=
-                            event.deltaY;
-
+    // Attach click listeners to filter pills
+    filterButtons.forEach(btn => {
+        btn.addEventListener('click', function (e) {
+            e.preventDefault();
+            const filter = btn.getAttribute('data-filter');
+            if (filter) {
+                if (gallerySection) {
+                    const rect = gallerySection.getBoundingClientRect();
+                    if (rect.top > 120 || rect.bottom < 100) {
+                        const y = rect.top + window.pageYOffset - 80;
+                        window.scrollTo({ top: y, behavior: reduceMotion ? 'auto' : 'smooth' });
                     }
-
-                },
-                {
-                    passive: false
                 }
-            );
+                applyGalleryFilter(filter);
+            }
+        });
+    });
 
-    }
+    /* ---------------------------------------------
+       Smooth anchor navigation
+    --------------------------------------------- */
+    document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+        link.addEventListener('click', function (event) {
+            const targetId = link.getAttribute('href');
+            if (!targetId || targetId === '#' || !targetId.startsWith('#')) return;
+            const target = document.querySelector(targetId);
+            if (!target) return;
+
+            event.preventDefault();
+            const yOffset = -80;
+            const y = target.getBoundingClientRect().top + window.pageYOffset + yOffset;
+            window.scrollTo({
+                top: y,
+                behavior: reduceMotion ? 'auto' : 'smooth'
+            });
+        });
+    });
 
 });
 </script>
 
-<!-- =========================================================
-     TRENDZ — ARTISTIC PRE-FOOTER + FOOTER
-========================================================= -->
-
-
 
 <div id="trendz-shared-footer" class="font-sans antialiased">
-<footer class="relative isolate overflow-hidden bg-[#120f18] text-slate-300 border-t border-white/10">
+<footer class="relative isolate overflow-hidden bg-[#120f18] text-slate-300">
   <div aria-hidden="true" class="pointer-events-none absolute inset-0 overflow-hidden">
     <div class="absolute -left-52 top-24 h-96 w-96 rounded-full bg-violet-500/10 blur-3xl"></div>
     <div class="absolute -right-52 bottom-0 h-96 w-96 rounded-full bg-cyan-400/5 blur-3xl"></div>
@@ -2909,7 +1710,7 @@ document.addEventListener('DOMContentLoaded', function () {
     <div class="absolute inset-0 opacity-[.035] [background-image:radial-gradient(rgba(255,255,255,.8)_0.6px,transparent_0.6px)] [background-size:28px_28px]"></div>
   </div>
 
-  <div class="relative mx-auto max-w-7xl px-5 py-[50px] sm:px-8 lg:px-10 lg:py-[58px]">
+  <div class="relative mx-auto max-w-7xl px-5 py-7 sm:px-8 lg:px-10 lg:py-8">
     <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1.1fr_1.3fr] lg:gap-8 items-start">
 
       <!-- Column 1: Brand & Location -->
@@ -2983,7 +1784,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     </div>
 
-    <div class="my-8 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent"></div>
+    <div class="my-5 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent"></div>
 
     <div class="flex flex-col gap-3 text-[10px] leading-5 text-slate-500 sm:flex-row sm:items-center sm:justify-between">
       <p>
@@ -3027,6 +1828,16 @@ document.addEventListener('DOMContentLoaded', function () {
 </footer>
 </div>
 
+
+<!-- =========================================================
+     FLOATING LUXURY BACK TO TOP BUTTON
+========================================================== -->
+<button id="tz-back-to-top"
+        type="button"
+        aria-label="Back to top"
+        class="fixed bottom-6 right-6 z-50 flex h-11 w-11 sm:h-12 sm:w-12 items-center justify-center rounded-full border border-violet-400/30 bg-[#16142a]/85 text-violet-300 shadow-[0_10px_30px_rgba(0,0,0,0.4)] backdrop-blur-md opacity-0 pointer-events-none translate-y-4 transition-all duration-300 hover:scale-110 hover:border-violet-400 hover:bg-violet-600 hover:text-white focus:outline-none focus:ring-2 focus:ring-violet-400">
+  <i data-lucide="arrow-up" class="h-5 w-5"></i>
+</button>
 
 <!-- =========================================================
      SHARED CORE SCRIPTS
@@ -3095,8 +1906,80 @@ document.addEventListener('DOMContentLoaded', function () {
       }
     }, { passive: true });
   }
+
+  // 4. Floating Back to Top Controller
+  var backToTopBtn = document.getElementById('tz-back-to-top');
+  if (backToTopBtn) {
+    var toggleBackToTop = function () {
+      if (window.scrollY > 350) {
+        backToTopBtn.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+        backToTopBtn.classList.add('opacity-100', 'pointer-events-auto', 'translate-y-0');
+      } else {
+        backToTopBtn.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+        backToTopBtn.classList.remove('opacity-100', 'pointer-events-auto', 'translate-y-0');
+      }
+    };
+    window.addEventListener('scroll', toggleBackToTop, { passive: true });
+    toggleBackToTop();
+
+    backToTopBtn.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  // 5. Performant Parallax Engine using requestAnimationFrame
+  (function () {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    var parallaxElements = document.querySelectorAll('[data-parallax]');
+    if (!parallaxElements.length) return;
+
+    var ticking = false;
+    var onParallaxScroll = function () {
+      if (!ticking) {
+        window.requestAnimationFrame(function () {
+          var scrollY = window.pageYOffset || document.documentElement.scrollTop;
+          parallaxElements.forEach(function (el) {
+            var speed = parseFloat(el.getAttribute('data-parallax'));
+            if (!isNaN(speed)) {
+              var yOffset = (scrollY * speed).toFixed(2);
+              el.style.transform = 'translate3d(0, ' + yOffset + 'px, 0)';
+            }
+          });
+          ticking = false;
+        });
+        ticking = true;
+      }
+    };
+
+    window.addEventListener('scroll', onParallaxScroll, { passive: true });
+    onParallaxScroll();
+  })();
+
+  // 6. Unified Scroll Reveal Observer (DRY Principle)
+  var revealElements = document.querySelectorAll('.why-reveal, .art-card, .exec-reveal');
+  if (revealElements.length && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    revealElements.forEach(function (el, index) {
+      if (el.classList.contains('art-card')) {
+        el.style.transitionDelay = Math.min(index * 70, 350) + 'ms';
+      }
+      revealObserver.observe(el);
+    });
+  } else {
+    revealElements.forEach(function (el) {
+      el.classList.add('is-visible');
+    });
+  }
 });
 </script>
 </body>
 </html>
-

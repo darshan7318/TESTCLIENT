@@ -10,3 +10,59 @@
     text-wrap: balance;
   }
 }
+
+
+.tz-curvy-divider {
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+  pointer-events: none;
+  position: relative;
+  z-index: 10;
+  margin-top: -2px;
+  margin-bottom: -2px;
+}
+.tz-curvy-divider svg {
+  display: block;
+  width: 100%;
+  height: clamp(1.25rem, 2vw, 2.25rem);
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.04));
+}
+
+/* Shared Organic UI Accents */
+.tz-contour-line {
+  stroke: #c4b5fd;
+  stroke-width: 1.2;
+  stroke-dasharray: 8 14;
+  animation: tzContourMove 22s linear infinite;
+}
+.contour-delay-1 {
+  animation-delay: -7s;
+}
+.contour-delay-2 {
+  animation-delay: -14s;
+}
+@keyframes tzContourMove {
+  from { stroke-dashoffset: 0; }
+  to { stroke-dashoffset: 500; }
+}
+.organic-glow-float {
+  animation: tzOrganicFloat 16s ease-in-out infinite alternate;
+}
+@keyframes tzOrganicFloat {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(24px, -18px, 0) scale(1.08); }
+  100% { transform: translate3d(-18px, 15px, 0) scale(0.95); }
+}
+.organic-squircle-left {
+  border-radius: 2.5rem 1.25rem 2.5rem 1.25rem;
+}
+.organic-squircle-right {
+  border-radius: 1.25rem 2.5rem 1.25rem 2.5rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  .tz-contour-line,
+  .organic-glow-float {
+    animation: none !important;
+  }
+}

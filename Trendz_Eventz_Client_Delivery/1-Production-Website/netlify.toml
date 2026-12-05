@@ -1,9 +1,7 @@
-# Netlify Configuration for Trendz Eventz
-# Zero-PHP Static Deployment with Native Netlify Forms & CDN Security Headers
-
+# Netlify Configuration for Trendz Eventz — Static Delivery
+# Pre-compiled static output: zero build command required.
 [build]
-  command = "npm run build"
-  publish = "dist"
+  publish = "."
 
 # Backward-compatibility redirects from PHP routes to Static HTML
 [[redirects]]
@@ -66,4 +64,10 @@
 [[headers]]
   for = "/assets/*"
   [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/assets/css/*"
+  [headers.values]
+    Content-Type = "text/css; charset=UTF-8"
     Cache-Control = "public, max-age=31536000, immutable"

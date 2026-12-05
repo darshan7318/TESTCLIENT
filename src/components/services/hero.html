@@ -1,171 +1,220 @@
-    <!-- =====================================================
-         HERO
-    ====================================================== -->
+<!-- =========================================================
+     SERVICES HERO — UNIFIED LUXURY PATTERN
+     Standard Agency Positioning · High-Impact Left Messaging · Interactive Disciplines Radar
+========================================================== -->
+<section class="relative isolate overflow-hidden bg-[#16142a] pt-24 pb-8 sm:pt-28 sm:pb-10 lg:pt-28 lg:pb-12" aria-labelledby="services-title">
 
-    <section class="tz-services-hero">
+  <!-- Atmospheric Background Elements (Matching Home & About Hero System) -->
+  <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+    <!-- Ambient Glow Orbs -->
+    <div class="about-glow absolute -top-24 left-1/4 h-[32rem] w-[32rem] rounded-full bg-violet-600/20"></div>
+    <div class="about-glow absolute top-1/3 -right-20 h-[28rem] w-[28rem] rounded-full bg-fuchsia-600/15"></div>
+    <div class="about-glow absolute bottom-0 left-10 h-[24rem] w-[24rem] rounded-full bg-indigo-600/15"></div>
 
-        <div class="tz-grid" aria-hidden="true"></div>
+    <!-- Animated Organic Contour Ribbon -->
+    <svg class="about-contour-svg absolute -right-24 top-16 h-[550px] w-[550px] opacity-[0.16]" viewBox="0 0 700 600" fill="none">
+      <path class="about-contour-line" d="M30 300C100 100 250 40 380 150 C510 260 600 160 680 40" />
+      <path class="about-contour-line contour-delay-1" d="M0 370C120 180 270 120 400 220 C520 320 610 240 700 110" />
+      <path class="about-contour-line contour-delay-2" d="M20 440C140 260 290 220 420 300 C540 380 620 330 700 210" />
+    </svg>
+  </div>
 
-        <div class="tz-hero-inner">
+  <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
-            <nav class="tz-breadcrumb" aria-label="Breadcrumb">
-                <div class="text-xs breadcrumbs text-slate-400">
-                    <ul>
-                        <li>
-                            <a href="index.html" class="hover:text-purple-300 transition-colors inline-flex items-center gap-1.5">
-                                <i data-lucide="home" class="w-3.5 h-3.5 text-purple-400"></i>
-                                <span>Home</span>
-                            </a>
-                        </li>
-                        <li class="text-purple-300 font-semibold">
-                            Services
-                        </li>
-                    </ul>
-                </div>
-            </nav>
+    <!-- Breadcrumb Navigation with generous top spacing below header -->
+    <nav class="mb-5 sm:mb-6 mt-1 sm:mt-2 flex items-center gap-2 text-xs font-mono text-violet-300/70" aria-label="Breadcrumb">
+      <a href="index.html" class="hover:text-white transition-colors duration-200 inline-flex items-center gap-1.5">
+        <i data-lucide="home" class="w-3.5 h-3.5 text-fuchsia-400"></i>
+        <span>Home</span>
+      </a>
+      <span class="text-violet-400/40">/</span>
+      <span class="text-violet-300 font-semibold">Services &amp; Capabilities</span>
+    </nav>
 
-            <div class="tz-hero-layout">
+    <div class="grid items-center gap-10 lg:grid-cols-12 lg:gap-12 xl:gap-16">
 
-                <div class="tz-hero-copy-wrap">
+      <!-- LEFT COLUMN: Agency Positioning & Services Architecture -->
+      <div class="lg:col-span-6 xl:col-span-6 flex flex-col justify-center">
 
-                    <div class="tz-eyebrow tz-reveal">
-                        <span class="tz-eyebrow-dot"></span>
-                        What We Do
-                    </div>
+        <!-- Eyebrow Pill Badge -->
+        <div class="inline-flex items-center gap-2.5 rounded-full border border-violet-400/25 bg-white/[0.06] px-4 py-1.5 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-violet-200 backdrop-blur-md shadow-[0_4px_16px_rgba(0,0,0,0.2)] w-fit">
+          <span class="relative flex h-2 w-2">
+            <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-fuchsia-400 opacity-75"></span>
+            <span class="relative inline-flex h-2 w-2 rounded-full bg-fuchsia-400"></span>
+          </span>
+          <span>CAPABILITY SYSTEM</span>
+          <span class="text-violet-400/40">·</span>
+          <span class="text-violet-300/70 font-medium">END-TO-END EXECUTION</span>
+        </div>
 
-                    <h1 class="tz-hero-title">
-                        <span class="hero-line">Six Specialized</span>
-                        <br>
-                        <span class="hero-line accent">Pillars.</span>
-                        <br>
-                        <span class="hero-line">One Execution</span>
-                        <br>
-                        <span class="hero-line">Mindset.</span>
-                    </h1>
+        <!-- H1 Main Heading -->
+        <h1 id="services-title" class="mt-5 text-3xl sm:text-4xl md:text-5xl lg:text-[2.85rem] xl:text-[3.25rem] font-black tracking-[-0.035em] leading-[1.06] text-white font-['Space_Grotesk']">
+          Six Specialized Disciplines.
+          <span class="about-gradient-text block mt-1 sm:mt-1.5">One Flawless Execution Mindset.</span>
+        </h1>
 
-                    <p class="tz-hero-copy tz-reveal">
-                        We provide enterprise brands with end-to-end execution
-                        across high-stakes corporate conventions, pan-India
-                        retail branding rollouts, and experiential consumer
-                        activations.
-                    </p>
+        <!-- Narrative Subtitle -->
+        <p class="mt-4 max-w-xl text-xs sm:text-sm lg:text-[15px] leading-relaxed text-violet-100/80 font-['Manrope']">
+          We provide enterprise brands with end-to-end execution across high-stakes corporate conventions, pan-India retail branding rollouts, and experiential consumer activations across 50+ cities.
+        </p>
 
-                    <div class="tz-hero-actions tz-reveal">
+        <!-- Operational Proof Highlights -->
+        <div class="mt-6 flex flex-wrap gap-2 sm:gap-2.5">
+          <span class="inline-flex items-center gap-1.5 rounded-full border border-violet-400/20 bg-white/[0.04] px-3.5 py-1.5 text-[11px] font-medium text-violet-200">
+            <i data-lucide="check-circle-2" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+            <span>Pan-India On-Ground Delivery</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5 rounded-full border border-violet-400/20 bg-white/[0.04] px-3.5 py-1.5 text-[11px] font-medium text-violet-200">
+            <i data-lucide="check-circle-2" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+            <span>Senior Director Show Oversight</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5 rounded-full border border-violet-400/20 bg-white/[0.04] px-3.5 py-1.5 text-[11px] font-medium text-violet-200">
+            <i data-lucide="check-circle-2" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+            <span>Zero Intermediaries</span>
+          </span>
+        </div>
 
-                        <a href="#corporate-events"
-                           class="tz-primary-btn magnetic">
-                            Explore Capabilities
-                            <i data-lucide="arrow-down-right"
-                               class="w-4 h-4"></i>
-                        </a>
+        <!-- Action Trigger CTA -->
+        <div class="mt-7 flex flex-wrap items-center gap-3.5">
+          <a href="#corporate-events" class="group inline-flex items-center gap-3 rounded-full bg-white px-6 py-3.5 text-xs font-bold uppercase tracking-wider text-[#16142a] transition-all duration-300 hover:bg-violet-100 hover:shadow-[0_10px_25px_-5px_rgba(255,255,255,0.3)] hover:-translate-y-0.5">
+            <span>Explore Capabilities</span>
+            <span class="flex h-6 w-6 items-center justify-center rounded-full bg-[#16142a] text-white transition-transform duration-300 group-hover:translate-y-0.5">
+              <i data-lucide="arrow-down" class="h-3.5 w-3.5"></i>
+            </span>
+          </a>
+        </div>
 
-                        <a href="contact.html"
-                           class="tz-secondary-btn magnetic">
-                            Start a Conversation
-                            <i data-lucide="arrow-up-right"
-                               class="w-4 h-4"></i>
-                        </a>
+      </div>
 
-                    </div>
+      <!-- RIGHT COLUMN: INTERACTIVE DISCIPLINES RADAR MATRIX -->
+      <div class="lg:col-span-6 xl:col-span-6 flex items-center justify-center">
 
-                </div>
+        <div class="relative flex w-full flex-col overflow-hidden rounded-3xl border border-white/15 bg-white/[0.03] p-4 sm:p-6 backdrop-blur-xl shadow-[0_20px_50px_-15px_rgba(0,0,0,0.6)]">
 
+          <!-- Radial Ambient Aura behind matrix -->
+          <div class="pointer-events-none absolute inset-0 flex items-center justify-center" aria-hidden="true">
+            <div class="h-64 w-64 rounded-full bg-gradient-to-tr from-violet-600/20 via-fuchsia-600/20 to-indigo-600/10 blur-3xl"></div>
+          </div>
 
-                <!-- Hero Art -->
-                <div class="tz-hero-art tz-reveal-right"
-                     aria-hidden="true">
+          <!-- Top Kicker Header -->
+          <div class="relative z-10 flex items-center justify-between border-b border-white/10 pb-3 text-[10px] font-mono text-violet-200/80">
+            <span class="inline-flex items-center gap-1.5 font-bold uppercase tracking-wider">
+              <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              Capability Ecosystem
+            </span>
+            <span class="text-[9px] text-fuchsia-300/80">6 Integrated Disciplines</span>
+          </div>
 
-                    <div class="tz-hero-ring"></div>
+          <!-- Disciplines Interactive Grid (Zero Numbers · Pure Organic Clarity) -->
+          <div class="relative z-10 mt-4 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
 
-                    <div class="tz-hero-orbit">
+            <!-- Discipline 1: Corporate Events -->
+            <a href="#corporate-events" class="group relative flex items-start gap-3 rounded-2xl border border-white/10 bg-white/[0.04] p-3 transition-all duration-300 hover:border-violet-400/40 hover:bg-white/[0.08] hover:-translate-y-0.5">
+              <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-violet-500/20 text-violet-300 transition-colors group-hover:bg-violet-500/30 group-hover:text-white">
+                <i data-lucide="building-2" class="h-4 w-4"></i>
+              </div>
+              <div class="min-w-0 flex-1">
+                <div class="text-xs font-bold text-white group-hover:text-violet-200 transition-colors">Corporate Events</div>
+                <div class="text-[11px] text-violet-200/60 leading-tight mt-0.5">Dealer meets &amp; executive summits</div>
+              </div>
+              <i data-lucide="arrow-up-right" class="h-3.5 w-3.5 text-violet-400/50 group-hover:text-fuchsia-300 transition-colors shrink-0"></i>
+            </a>
 
-                        <svg viewBox="0 0 600 600"
-                             fill="none"
-                             xmlns="http://www.w3.org/2000/svg">
+            <!-- Discipline 2: BTL & Experiential -->
+            <a href="#btl-experiential" class="group relative flex items-start gap-3 rounded-2xl border border-white/10 bg-white/[0.04] p-3 transition-all duration-300 hover:border-fuchsia-400/40 hover:bg-white/[0.08] hover:-translate-y-0.5">
+              <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-fuchsia-500/20 text-fuchsia-300 transition-colors group-hover:bg-fuchsia-500/30 group-hover:text-white">
+                <i data-lucide="sparkles" class="h-4 w-4"></i>
+              </div>
+              <div class="min-w-0 flex-1">
+                <div class="text-xs font-bold text-white group-hover:text-fuchsia-200 transition-colors">BTL &amp; Experiential</div>
+                <div class="text-[11px] text-violet-200/60 leading-tight mt-0.5">Mall takeovers &amp; mass sampling</div>
+              </div>
+              <i data-lucide="arrow-up-right" class="h-3.5 w-3.5 text-violet-400/50 group-hover:text-fuchsia-300 transition-colors shrink-0"></i>
+            </a>
 
-                            <path
-                                d="M91 321C108 181 236 91 358 110C477 129 538 242 496 355C455 465 329 526 211 479C104 436 72 381 91 321Z"
-                                stroke="url(#heroGradient)"
-                                stroke-width="1.5"
-                                stroke-dasharray="7 10"/>
+            <!-- Discipline 3: Retail Branding -->
+            <a href="#retail-branding" class="group relative flex items-start gap-3 rounded-2xl border border-white/10 bg-white/[0.04] p-3 transition-all duration-300 hover:border-violet-400/40 hover:bg-white/[0.08] hover:-translate-y-0.5">
+              <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-indigo-500/20 text-indigo-300 transition-colors group-hover:bg-indigo-500/30 group-hover:text-white">
+                <i data-lucide="store" class="h-4 w-4"></i>
+              </div>
+              <div class="min-w-0 flex-1">
+                <div class="text-xs font-bold text-white group-hover:text-indigo-200 transition-colors">Retail Branding</div>
+                <div class="text-[11px] text-violet-200/60 leading-tight mt-0.5">100+ store launches &amp; merchandising</div>
+              </div>
+              <i data-lucide="arrow-up-right" class="h-3.5 w-3.5 text-violet-400/50 group-hover:text-fuchsia-300 transition-colors shrink-0"></i>
+            </a>
 
-                            <path
-                                d="M155 344C153 245 237 165 332 165C427 165 477 238 454 324C430 414 333 455 242 426C185 408 157 383 155 344Z"
-                                stroke="url(#heroGradient2)"
-                                stroke-width="1"
-                                opacity=".65"/>
+            <!-- Discipline 4: Digital Amplification -->
+            <a href="#digital-marketing" class="group relative flex items-start gap-3 rounded-2xl border border-white/10 bg-white/[0.04] p-3 transition-all duration-300 hover:border-fuchsia-400/40 hover:bg-white/[0.08] hover:-translate-y-0.5">
+              <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-purple-500/20 text-purple-300 transition-colors group-hover:bg-purple-500/30 group-hover:text-white">
+                <i data-lucide="share-2" class="h-4 w-4"></i>
+              </div>
+              <div class="min-w-0 flex-1">
+                <div class="text-xs font-bold text-white group-hover:text-purple-200 transition-colors">Digital Marketing</div>
+                <div class="text-[11px] text-violet-200/60 leading-tight mt-0.5">Social-first content amplification</div>
+              </div>
+              <i data-lucide="arrow-up-right" class="h-3.5 w-3.5 text-violet-400/50 group-hover:text-fuchsia-300 transition-colors shrink-0"></i>
+            </a>
 
-                            <circle cx="100"
-                                    cy="321"
-                                    r="5"
-                                    fill="#7C3AED"/>
+            <!-- Discipline 5: Field Outreach -->
+            <a href="#mobile-tele-marketing" class="group relative flex items-start gap-3 rounded-2xl border border-white/10 bg-white/[0.04] p-3 transition-all duration-300 hover:border-violet-400/40 hover:bg-white/[0.08] hover:-translate-y-0.5">
+              <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-violet-500/20 text-violet-300 transition-colors group-hover:bg-violet-500/30 group-hover:text-white">
+                <i data-lucide="users" class="h-4 w-4"></i>
+              </div>
+              <div class="min-w-0 flex-1">
+                <div class="text-xs font-bold text-white group-hover:text-violet-200 transition-colors">Field Force Outreach</div>
+                <div class="text-[11px] text-violet-200/60 leading-tight mt-0.5">Direct on-ground lead acquisition</div>
+              </div>
+              <i data-lucide="arrow-up-right" class="h-3.5 w-3.5 text-violet-400/50 group-hover:text-fuchsia-300 transition-colors shrink-0"></i>
+            </a>
 
-                            <circle cx="496"
-                                    cy="355"
-                                    r="5"
-                                    fill="#DB2777"/>
+            <!-- Discipline 6: Outdoor Highway Media -->
+            <a href="#broadcast-print-outdoor" class="group relative flex items-start gap-3 rounded-2xl border border-white/10 bg-white/[0.04] p-3 transition-all duration-300 hover:border-fuchsia-400/40 hover:bg-white/[0.08] hover:-translate-y-0.5">
+              <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-pink-500/20 text-pink-300 transition-colors group-hover:bg-pink-500/30 group-hover:text-white">
+                <i data-lucide="signpost" class="h-4 w-4"></i>
+              </div>
+              <div class="min-w-0 flex-1">
+                <div class="text-xs font-bold text-white group-hover:text-pink-200 transition-colors">Highway Outdoor</div>
+                <div class="text-[11px] text-violet-200/60 leading-tight mt-0.5">High-visibility corridor branding</div>
+              </div>
+              <i data-lucide="arrow-up-right" class="h-3.5 w-3.5 text-violet-400/50 group-hover:text-fuchsia-300 transition-colors shrink-0"></i>
+            </a>
 
-                            <circle cx="358"
-                                    cy="110"
-                                    r="4"
-                                    fill="#A855F7"/>
+          </div>
 
-                            <defs>
-                                <linearGradient id="heroGradient"
-                                                x1="80"
-                                                y1="100"
-                                                x2="520"
-                                                y2="500">
-                                    <stop stop-color="#7C3AED"/>
-                                    <stop offset=".5"
-                                          stop-color="#C026D3"/>
-                                    <stop offset="1"
-                                          stop-color="#DB2777"/>
-                                </linearGradient>
-
-                                <linearGradient id="heroGradient2"
-                                                x1="100"
-                                                y1="100"
-                                                x2="500"
-                                                y2="500">
-                                    <stop stop-color="#A78BFA"/>
-                                    <stop offset="1"
-                                          stop-color="#F0ABFC"/>
-                                </linearGradient>
-                            </defs>
-
-                        </svg>
-
-                    </div>
-
-                    <div class="tz-hero-core">
-                        <div class="tz-core-label">
-                            Experience<br>
-                            Architecture
-                        </div>
-                    </div>
-
-                    <div class="tz-floating-label tz-label-1">
-                        Corporate
-                        <span>Events & Conventions</span>
-                    </div>
-
-                    <div class="tz-floating-label tz-label-2">
-                        Experiential
-                        <span>BTL & Activations</span>
-                    </div>
-
-                    <div class="tz-floating-label tz-label-3">
-                        Pan-India
-                        <span>Execution Capability</span>
-                    </div>
-
-                </div>
-
-            </div>
+          <!-- Bottom Operational Assurance -->
+          <div class="relative z-10 mt-4 flex items-center justify-between border-t border-white/10 pt-3 text-[10px] text-violet-300/70">
+            <span class="flex items-center gap-1.5">
+              <i data-lucide="sparkles" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+              <span>One unified production partner across India</span>
+            </span>
+            <a href="#corporate-events" class="inline-flex items-center gap-1 font-bold text-fuchsia-300 hover:text-white transition">
+              <span>View Pillars</span>
+              <i data-lucide="arrow-down" class="h-3 w-3"></i>
+            </a>
+          </div>
 
         </div>
 
-    </section>
+      </div>
 
+    </div>
 
+  </div>
+
+  <!-- Curvy Divider: Dark Hero (#16142a) to Light Surface (#ffffff) -->
+  <div class="tz-curvy-divider" style="background:#16142a;" aria-hidden="true">
+    <svg viewBox="0 0 1440 90" fill="none" preserveAspectRatio="none" class="w-full block">
+      <defs>
+        <linearGradient id="waveServicesNavTransition" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.28"/>
+          <stop offset="50%" stop-color="#ec4899" stop-opacity="0.20"/>
+          <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.25"/>
+        </linearGradient>
+      </defs>
+      <path d="M0,18 C320,78 780,8 1140,68 C1280,88 1380,48 1440,28 L1440,90 L0,90 Z" fill="url(#waveServicesNavTransition)"></path>
+      <path d="M0,40 C360,88 820,20 1180,72 C1300,88 1380,58 1440,42 L1440,90 L0,90 Z" fill="#ffffff"></path>
+    </svg>
+  </div>
+
+</section>

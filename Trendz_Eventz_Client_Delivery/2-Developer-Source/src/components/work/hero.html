@@ -1,12 +1,25 @@
     <!-- =====================================================
-         HERO
+         HERO — SCULPTED ORGANIC SYSTEM
     ====================================================== -->
 
-    <section class="tz-work-hero">
-        <div class="tz-work-hero-inner">
+    <section class="tz-work-hero relative isolate overflow-hidden">
+
+        <!-- Ambient Atmospheric Glow & Organic Contour Ribbon -->
+        <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+            <div class="organic-glow-float absolute -top-20 left-1/4 h-[30rem] w-[30rem] rounded-full bg-violet-600/15 blur-3xl"></div>
+            <div class="organic-glow-float absolute bottom-0 right-10 h-[24rem] w-[24rem] rounded-full bg-fuchsia-600/12 blur-3xl"></div>
+
+            <svg class="absolute -right-24 top-16 h-[550px] w-[550px] opacity-[0.16] pointer-events-none" viewBox="0 0 700 600" fill="none">
+                <path class="tz-contour-line" d="M30 300C100 100 250 40 380 150 C510 260 600 160 680 40" />
+                <path class="tz-contour-line contour-delay-1" d="M0 370C120 180 270 120 400 220 C520 320 610 240 700 110" />
+                <path class="tz-contour-line contour-delay-2" d="M20 440C140 260 290 220 420 300 C540 380 620 330 700 210" />
+            </svg>
+        </div>
+
+        <div class="tz-work-hero-inner relative z-10">
 
             <nav
-                class="tz-work-breadcrumb tz-work-reveal"
+                class="tz-work-breadcrumb tz-work-reveal mt-1 sm:mt-2"
                 aria-label="Breadcrumb"
             >
                 <a href="index.html" class="inline-flex items-center gap-1.5">
@@ -14,20 +27,24 @@
                     <span>Home</span>
                 </a>
                 <span>/</span>
-                <strong>Work & Case Studies</strong>
+                <strong>Work &amp; Case Studies</strong>
             </nav>
 
             <div class="tz-work-hero-layout">
 
                 <div class="tz-work-reveal">
 
-                    <span class="tz-work-eyebrow">
-                        Proven Track Record
-                    </span>
+                    <div class="tz-work-eyebrow inline-flex items-center gap-2 rounded-full border border-violet-400/25 bg-white/[0.06] px-3.5 py-1 text-[11px] font-mono font-bold uppercase tracking-[0.2em] text-violet-200 backdrop-blur-md shadow-sm">
+                        <span class="relative flex h-2 w-2">
+                            <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-violet-400 opacity-75"></span>
+                            <span class="relative inline-flex h-2 w-2 rounded-full bg-violet-400"></span>
+                        </span>
+                        <span>Proven Track Record</span>
+                    </div>
 
                     <h1 class="tz-work-title">
                         Work that moved
-                        <span class="accent">people, brands & markets.</span>
+                        <span class="accent">people, brands &amp; markets.</span>
                     </h1>
 
                 </div>
@@ -35,7 +52,7 @@
                 <p class="tz-work-intro tz-work-reveal">
                     Every project detailed here was delivered by Trendz Eventz
                     on ground. From 500-dealer conventions to synchronized
-                    100-store retail launches, explore our verified scale.
+                    100-store retail launches, explore our delivered scale.
                 </p>
 
             </div>

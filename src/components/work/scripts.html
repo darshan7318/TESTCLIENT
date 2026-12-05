@@ -1,390 +1,159 @@
-
 <!-- =========================================================
-     GSAP
+     GSAP + SCROLLTRIGGER
 ========================================================= -->
 
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
-
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
 
 <script>
 document.addEventListener('DOMContentLoaded', function () {
 
-    /*
-     * -------------------------------------------------------
-     * LUCIDE
-     * -------------------------------------------------------
-     */
-
+    /* ---------------------------------------------
+       Lucide
+    --------------------------------------------- */
     if (window.lucide) {
         lucide.createIcons();
     }
 
-
-    /*
-     * -------------------------------------------------------
-     * FILTER SYSTEM
-     * -------------------------------------------------------
-     */
-
-    const filterButtons = document.querySelectorAll('.tz-filter');
-    const projects = document.querySelectorAll('.tz-project');
-    const featured = document.querySelector('.tz-featured');
-    const emptyState = document.getElementById('portfolio-empty');
-
-    function applyFilter(filter) {
-
-        let visibleCount = 0;
-
-        projects.forEach(function (project) {
-
-            const category =
-                project.getAttribute('data-category');
-
-            const shouldShow =
-                filter === 'all' ||
-                category === filter;
-
-            if (shouldShow) {
-
-                project.classList.remove('is-hidden');
-
-                visibleCount++;
-
-                if (window.gsap) {
-
-                    gsap.fromTo(
-                        project,
-                        {
-                            opacity: 0,
-                            y: 24
-                        },
-                        {
-                            opacity: 1,
-                            y: 0,
-                            duration: .55,
-                            ease: 'power3.out',
-                            overwrite: true
-                        }
-                    );
-
-                }
-
-            } else {
-
-                project.classList.add('is-hidden');
-
-            }
-
-        });
-
-        /*
-         * Featured Samsung project remains visible
-         * because it is the primary portfolio anchor.
-         */
-
-        if (featured) {
-            featured.style.display = 'block';
-        }
-
-        if (emptyState) {
-            emptyState.classList.toggle(
-                'is-visible',
-                visibleCount === 0
-            );
-        }
-    }
-
-
-    filterButtons.forEach(function (button) {
-
-        button.addEventListener('click', function () {
-
-            const filter =
-                this.getAttribute('data-filter');
-
-            filterButtons.forEach(function (btn) {
-
-                btn.classList.remove('is-active');
-
-                btn.setAttribute(
-                    'aria-pressed',
-                    'false'
-                );
-
-            });
-
-            this.classList.add('is-active');
-
-            this.setAttribute(
-                'aria-pressed',
-                'true'
-            );
-
-            applyFilter(filter);
-
-        });
-
-    });
-
-
-    /*
-     * -------------------------------------------------------
-     * SCROLL REVEALS
-     * -------------------------------------------------------
-     */
-
-    const revealElements =
-        document.querySelectorAll('.tz-work-reveal');
-
+    /* ---------------------------------------------
+       Reduced motion
+    --------------------------------------------- */
     const reduceMotion =
-        window.matchMedia(
-            '(prefers-reduced-motion: reduce)'
-        ).matches;
+        window.matchMedia &&
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-
-    if (
-        !reduceMotion &&
-        window.gsap &&
-        window.ScrollTrigger
-    ) {
-
+    /* ---------------------------------------------
+       GSAP reveals
+    --------------------------------------------- */
+    if (!reduceMotion && window.gsap && window.ScrollTrigger) {
         gsap.registerPlugin(ScrollTrigger);
 
-        revealElements.forEach(function (element) {
-
-            gsap.fromTo(
-                element,
-                {
-                    opacity: 0,
-                    y: 32
-                },
-                {
-                    opacity: 1,
-                    y: 0,
-                    duration: .8,
-                    ease: 'power3.out',
-                    scrollTrigger: {
-                        trigger: element,
-                        start: 'top 88%',
-                        once: true
-                    }
+        gsap.utils.toArray('.tz-work-reveal').forEach(function (element) {
+            gsap.fromTo(element, {
+                opacity: 0,
+                y: 32
+            }, {
+                opacity: 1,
+                y: 0,
+                duration: 0.8,
+                ease: 'power3.out',
+                scrollTrigger: {
+                    trigger: element,
+                    start: 'top 88%',
+                    once: true
                 }
-            );
-
-        });
-
-
-        /*
-         * Subtle featured media parallax.
-         */
-
-        const featuredImage =
-            document.querySelector(
-                '.tz-featured-media img'
-            );
-
-        if (featuredImage) {
-
-            gsap.to(
-                featuredImage,
-                {
-                    yPercent: 5,
-                    ease: 'none',
-                    scrollTrigger: {
-                        trigger: '.tz-featured',
-                        start: 'top bottom',
-                        end: 'bottom top',
-                        scrub: 1
-                    }
-                }
-            );
-
-        }
-
-    } else {
-
-        revealElements.forEach(function (element) {
-
-            element.classList.add('is-visible');
-
-        });
-
-    }
-
-
-    /*
-     * -------------------------------------------------------
-     * POINTER-BASED IMAGE MOVEMENT
-     * -------------------------------------------------------
-     *
-     * Only active for fine pointer devices.
-     */
-
-    const finePointer =
-        window.matchMedia(
-            '(hover: hover) and (pointer: fine)'
-        ).matches;
-
-    if (
-        finePointer &&
-        !reduceMotion
-    ) {
-
-        document
-            .querySelectorAll('.tz-project-link')
-            .forEach(function (card) {
-
-                const image =
-                    card.querySelector('img');
-
-                if (!image) {
-                    return;
-                }
-
-                card.addEventListener(
-                    'mousemove',
-                    function (event) {
-
-                        const rect =
-                            card.getBoundingClientRect();
-
-                        const x =
-                            (event.clientX - rect.left)
-                            / rect.width
-                            - .5;
-
-                        const y =
-                            (event.clientY - rect.top)
-                            / rect.height
-                            - .5;
-
-                        image.style.transform =
-                            `scale(1.045)
-                             translate(${x * 5}px, ${y * 5}px)`;
-
-                    }
-                );
-
-                card.addEventListener(
-                    'mouseleave',
-                    function () {
-
-                        image.style.transform =
-                            '';
-
-                    }
-                );
-
             });
-
+        });
     }
 
+    /* =========================================================
+       EDITORIAL BENTO GALLERY FILTERING ENGINE
+       Instant Dynamic Category Filtering + Counter
+    ========================================================= */
+    const filterButtons = Array.from(document.querySelectorAll('.tz-filter-link'));
+    const galleryTiles = Array.from(document.querySelectorAll('.gallery-tile'));
+    const counterEl = document.getElementById('gallery-counter');
+    const emptyState = document.getElementById('gallery-empty');
+    const gallerySection = document.getElementById('portfolio-showcase');
 
-    /*
-     * -------------------------------------------------------
-     * FEATURED CARD POINTER LIGHT
-     * -------------------------------------------------------
-     */
+    const categoryNames = {
+        'all': 'All Work',
+        'Corporate': 'Corporate Events',
+        'Retail': 'Retail Branding',
+        'Experiential': 'Experiential & BTL',
+        'Launches': 'National Launches',
+        'Activations': 'Field Outreach'
+    };
 
-    if (
-        finePointer &&
-        !reduceMotion
-    ) {
+    function applyGalleryFilter(category) {
+        let visibleCount = 0;
 
-        const featuredCard =
-            document.querySelector(
-                '.tz-featured-link'
-            );
+        // Update filter button UI states
+        filterButtons.forEach(btn => {
+            const isActive = btn.getAttribute('data-filter') === category;
+            btn.classList.toggle('active', isActive);
+            btn.classList.toggle('text-white', isActive);
+            btn.classList.toggle('text-slate-700', !isActive);
+            const pill = btn.querySelector('.tz-tab-pill');
+            if (pill) pill.classList.toggle('opacity-0', !isActive);
+        });
 
-        if (featuredCard) {
+        // Filter tiles
+        galleryTiles.forEach((tile, index) => {
+            const tileCategory = tile.getAttribute('data-category');
+            const shouldShow = category === 'all' || tileCategory === category;
 
-            featuredCard.addEventListener(
-                'mousemove',
-                function (event) {
+            if (shouldShow) {
+                visibleCount++;
+                tile.classList.remove('is-filtered-out');
 
-                    const rect =
-                        featuredCard.getBoundingClientRect();
-
-                    const x =
-                        event.clientX - rect.left;
-
-                    const y =
-                        event.clientY - rect.top;
-
-                    featuredCard.style.background =
-                        `
-                        radial-gradient(
-                            450px circle at ${x}px ${y}px,
-                            rgba(192,132,252,.13),
-                            transparent 60%
-                        ),
-                        linear-gradient(
-                            145deg,
-                            #281340 0%,
-                            #3a1760 100%
-                        )
-                        `;
-
+                if (window.gsap && !reduceMotion) {
+                    gsap.fromTo(tile, {
+                        opacity: 0,
+                        y: 20
+                    }, {
+                        opacity: 1,
+                        y: 0,
+                        duration: 0.45,
+                        delay: index * 0.04,
+                        ease: 'power3.out',
+                        overwrite: true
+                    });
                 }
-            );
+            } else {
+                tile.classList.add('is-filtered-out');
+            }
+        });
 
-            featuredCard.addEventListener(
-                'mouseleave',
-                function () {
-
-                    featuredCard.style.background = '';
-
-                }
-            );
-
+        // Update counter label
+        if (counterEl) {
+            const catLabel = categoryNames[category] || category;
+            counterEl.textContent = `Showing ${visibleCount} Selected Works (${catLabel})`;
         }
 
+        // Toggle empty state
+        if (emptyState) {
+            emptyState.classList.toggle('hidden', visibleCount > 0);
+        }
     }
 
-
-    /*
-     * -------------------------------------------------------
-     * SMOOTH FILTER SCROLL POSITION
-     * -------------------------------------------------------
-     */
-
-    const filterContainer =
-        document.getElementById(
-            'portfolio-filters'
-        );
-
-    if (filterContainer) {
-
-        filterContainer
-            .addEventListener(
-                'wheel',
-                function (event) {
-
-                    if (
-                        window.innerWidth < 850 &&
-                        Math.abs(event.deltaY)
-                    ) {
-
-                        event.preventDefault();
-
-                        filterContainer.scrollLeft +=
-                            event.deltaY;
-
+    // Attach click listeners to filter pills
+    filterButtons.forEach(btn => {
+        btn.addEventListener('click', function (e) {
+            e.preventDefault();
+            const filter = btn.getAttribute('data-filter');
+            if (filter) {
+                if (gallerySection) {
+                    const rect = gallerySection.getBoundingClientRect();
+                    if (rect.top > 120 || rect.bottom < 100) {
+                        const y = rect.top + window.pageYOffset - 80;
+                        window.scrollTo({ top: y, behavior: reduceMotion ? 'auto' : 'smooth' });
                     }
-
-                },
-                {
-                    passive: false
                 }
-            );
+                applyGalleryFilter(filter);
+            }
+        });
+    });
 
-    }
+    /* ---------------------------------------------
+       Smooth anchor navigation
+    --------------------------------------------- */
+    document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+        link.addEventListener('click', function (event) {
+            const targetId = link.getAttribute('href');
+            if (!targetId || targetId === '#' || !targetId.startsWith('#')) return;
+            const target = document.querySelector(targetId);
+            if (!target) return;
+
+            event.preventDefault();
+            const yOffset = -80;
+            const y = target.getBoundingClientRect().top + window.pageYOffset + yOffset;
+            window.scrollTo({
+                top: y,
+                behavior: reduceMotion ? 'auto' : 'smooth'
+            });
+        });
+    });
 
 });
 </script>
-
-<!-- =========================================================
-     TRENDZ — ARTISTIC PRE-FOOTER + FOOTER
-========================================================= -->
-

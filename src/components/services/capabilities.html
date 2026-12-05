@@ -1,147 +1,716 @@
     <!-- =====================================================
-         SIX CAPABILITIES
+         IN-PLACE SHUFFLING CARD DECK (LIGHT SURFACE WITH DARK CARDS)
+         Left Column: Vertical Timeline Track
+         Right Column: In-Place Shuffling Card Deck with Dark Luxury Background
+         Zero Numbers · In-Place Card Swap · Interactive Shuffle Controls
     ====================================================== -->
 
-    <section class="tz-capabilities">
+    <section class="tz-timeline-section relative py-12 sm:py-16 lg:py-20 bg-white text-slate-900" id="capabilities-timeline" aria-label="Capabilities timeline">
 
+        <!-- Subtle Ambient Halos on Light Surface -->
+        <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+            <div class="about-glow absolute top-1/4 -left-20 h-[32rem] w-[32rem] rounded-full bg-violet-600/[0.04]"></div>
+            <div class="about-glow absolute bottom-1/4 -right-20 h-[32rem] w-[32rem] rounded-full bg-fuchsia-600/[0.04]"></div>
+        </div>
 
-        <!-- =================================================
-             01 CORPORATE EVENTS
-        ================================================== -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
-        <article class="tz-service"
-                 id="corporate-events">
+            <!-- TWO COLUMN GRID: TIMELINE + SHUFFLING CARD DECK -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative">
 
-            <div class="tz-service-grid">
+                <!-- =====================================================
+                     LEFT COLUMN: VERTICAL TIMELINE TRACK
+                ====================================================== -->
+                <div class="lg:col-span-4 flex flex-col justify-between py-2">
 
-                <div class="tz-service-copy tz-reveal-left">
-
-                    <div class="tz-service-index">
-                        01
+                    <!-- Section Kicker & Deck Navigation Title -->
+                    <div class="mb-4">
+                        <div class="inline-flex items-center gap-2 rounded-full border border-violet-500/20 bg-violet-50 px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-violet-700">
+                            <span class="h-1.5 w-1.5 rounded-full bg-violet-600"></span>
+                            <span>INTERACTIVE DISCIPLINE DECK</span>
+                        </div>
+                        <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-[#17131f] tracking-tight font-['Space_Grotesk'] leading-[1.12]">
+                            Explore Capabilities <br>
+                            <span class="text-violet-700">In Real-Time.</span>
+                        </h2>
                     </div>
 
-                    <div class="tz-service-meta">
+                    <!-- Timeline Track with Animated Progress Line -->
+                    <div class="relative w-full flex flex-col justify-between py-3 my-2" id="timeline-track">
 
-                        <span class="tz-service-number">
-                            PILLAR 01
+                        <!-- Progress Line (Background) -->
+                        <div class="progress-line absolute left-6 top-6 bottom-6 w-[2px] bg-slate-200 rounded-full pointer-events-none">
+                            <!-- Progress Indicator (Animated Fill Line) -->
+                            <div class="progress-indicator absolute top-0 left-0 w-full h-0 bg-gradient-to-b from-fuchsia-500 via-violet-600 to-indigo-600 rounded-full shadow-[0_0_12px_rgba(109,40,217,0.4)] transition-all duration-400" id="progress-indicator"></div>
+                        </div>
+
+                        <!-- Step 0: Corporate Events -->
+                        <div class="timeline-step active relative flex items-center gap-4 cursor-pointer group select-none py-2"
+                             data-step-target="0">
+                            <div class="timeline-node relative z-10 flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-violet-600 bg-white shadow-[0_0_16px_rgba(109,40,217,0.3)] transition-all duration-300 group-hover:scale-110">
+                                <i data-lucide="building-2" class="h-4 w-4 text-violet-600"></i>
+                            </div>
+                            <div class="timeline-label text-sm sm:text-base font-extrabold text-[#17131f] transition-all duration-300 group-hover:text-violet-700">
+                                Corporate Events
+                            </div>
+                        </div>
+
+                        <!-- Step 1: BTL & Experiential -->
+                        <div class="timeline-step relative flex items-center gap-4 cursor-pointer group select-none py-2"
+                             data-step-target="1">
+                            <div class="timeline-node relative z-10 flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-slate-200 bg-white transition-all duration-300 group-hover:scale-110 group-hover:border-violet-500">
+                                <i data-lucide="sparkles" class="h-4 w-4 text-slate-400 group-hover:text-violet-600"></i>
+                            </div>
+                            <div class="timeline-label text-sm sm:text-base font-bold text-slate-500 transition-all duration-300 group-hover:text-violet-700">
+                                BTL &amp; Experiential
+                            </div>
+                        </div>
+
+                        <!-- Step 2: Retail Branding -->
+                        <div class="timeline-step relative flex items-center gap-4 cursor-pointer group select-none py-2"
+                             data-step-target="2">
+                            <div class="timeline-node relative z-10 flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-slate-200 bg-white transition-all duration-300 group-hover:scale-110 group-hover:border-violet-500">
+                                <i data-lucide="store" class="h-4 w-4 text-slate-400 group-hover:text-violet-600"></i>
+                            </div>
+                            <div class="timeline-label text-sm sm:text-base font-bold text-slate-500 transition-all duration-300 group-hover:text-violet-700">
+                                Retail Branding
+                            </div>
+                        </div>
+
+                        <!-- Step 3: Digital Marketing -->
+                        <div class="timeline-step relative flex items-center gap-4 cursor-pointer group select-none py-2"
+                             data-step-target="3">
+                            <div class="timeline-node relative z-10 flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-slate-200 bg-white transition-all duration-300 group-hover:scale-110 group-hover:border-violet-500">
+                                <i data-lucide="share-2" class="h-4 w-4 text-slate-400 group-hover:text-violet-600"></i>
+                            </div>
+                            <div class="timeline-label text-sm sm:text-base font-bold text-slate-500 transition-all duration-300 group-hover:text-violet-700">
+                                Digital Marketing
+                            </div>
+                        </div>
+
+                        <!-- Step 4: Field Outreach -->
+                        <div class="timeline-step relative flex items-center gap-4 cursor-pointer group select-none py-2"
+                             data-step-target="4">
+                            <div class="timeline-node relative z-10 flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-slate-200 bg-white transition-all duration-300 group-hover:scale-110 group-hover:border-violet-500">
+                                <i data-lucide="users" class="h-4 w-4 text-slate-400 group-hover:text-violet-600"></i>
+                            </div>
+                            <div class="timeline-label text-sm sm:text-base font-bold text-slate-500 transition-all duration-300 group-hover:text-violet-700">
+                                Field Outreach
+                            </div>
+                        </div>
+
+                        <!-- Step 5: Highway Outdoor -->
+                        <div class="timeline-step relative flex items-center gap-4 cursor-pointer group select-none py-2"
+                             data-step-target="5">
+                            <div class="timeline-node relative z-10 flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-slate-200 bg-white transition-all duration-300 group-hover:scale-110 group-hover:border-violet-500">
+                                <i data-lucide="signpost" class="h-4 w-4 text-slate-400 group-hover:text-violet-600"></i>
+                            </div>
+                            <div class="timeline-label text-sm sm:text-base font-bold text-slate-500 transition-all duration-300 group-hover:text-violet-700">
+                                Highway Outdoor
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Shuffle Navigation Controls (Prev / Next & Dot Indicators) -->
+                    <div class="mt-4 pt-3 flex items-center gap-3">
+                        <button type="button"
+                                id="shuffle-prev-btn"
+                                class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-700 shadow-sm transition-all hover:bg-slate-100 hover:border-slate-300 disabled:opacity-40 disabled:cursor-not-allowed"
+                                aria-label="Previous capability card">
+                            <i data-lucide="arrow-left" class="h-4 w-4"></i>
+                        </button>
+
+                        <button type="button"
+                                id="shuffle-next-btn"
+                                class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#16142a] text-white shadow-md transition-all hover:bg-violet-950 disabled:opacity-40 disabled:cursor-not-allowed"
+                                aria-label="Next capability card">
+                            <i data-lucide="arrow-right" class="h-4 w-4"></i>
+                        </button>
+
+                        <span class="text-xs font-mono font-medium text-slate-500 ml-2">
+                            Click nodes or arrows to shuffle
                         </span>
-
-                        <span class="tz-service-category">
-                            Corporate Events
-                        </span>
-
-                    </div>
-
-                    <h2 class="tz-service-title">
-                        Corporate Events
-                        <br>
-                        & Conventions
-                    </h2>
-
-                    <p class="tz-service-lead">
-                        High-stakes corporate gatherings, dealer conferences,
-                        and executive milestones executed with uncompromising
-                        precision.
-                    </p>
-
-                    <p class="tz-service-description">
-                        From 500-dealer national conventions in Goa to
-                        600-strong employee sales meets, we build corporate
-                        environments that celebrate achievement, align
-                        stakeholders, and reinforce enterprise leadership.
-                    </p>
-
-                    <div class="tz-capability-list">
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            Dealer meets
-                        </div>
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            Annual general meets
-                        </div>
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            Employee engagement summits
-                        </div>
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            National conferences
-                        </div>
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            Product & brand launches
-                        </div>
-
-                    </div>
-
-                    <div class="tz-service-actions">
-
-                        <a href="case-study.html?slug=philips-dealers-meet"
-                           class="tz-primary-btn magnetic">
-                            View Case Study Proof
-                            <i data-lucide="arrow-up-right"
-                               class="w-4 h-4"></i>
-                        </a>
-
-                        <a href="contact.html?service=Corporate%20Events"
-                           class="tz-secondary-btn magnetic">
-                            Inquire for this Pillar
-                        </a>
-
                     </div>
 
                 </div>
 
 
-                <div class="tz-service-media tz-reveal-right">
+                <!-- =====================================================
+                     RIGHT COLUMN: IN-PLACE SHUFFLING CARD DECK (DARK LUXURY BG)
+                     All 6 cards occupy the EXACT same place and shuffle
+                ====================================================== -->
+                <div class="lg:col-span-8 relative">
 
-                    <div class="tz-media-shell">
+                    <!-- In-Place Card Deck Wrapper -->
+                    <div class="relative w-full min-h-[580px] sm:min-h-[520px] lg:min-h-[480px]" id="shuffling-deck-container">
 
-                        <div class="tz-media-blob"></div>
+                        <!-- Subtle 3D Depth Underlay Rim 1 -->
+                        <div class="absolute inset-x-3 -bottom-2.5 h-full rounded-[2.5rem_1.25rem_2.5rem_1.25rem] bg-[#16142a]/40 border border-violet-900/10 pointer-events-none scale-[0.985] shadow-lg"></div>
 
-                        <div class="tz-media-frame">
+                        <!-- Subtle 3D Depth Underlay Rim 2 -->
+                        <div class="absolute inset-x-6 -bottom-5 h-full rounded-[2.5rem_1.25rem_2.5rem_1.25rem] bg-[#16142a]/20 border border-violet-900/10 pointer-events-none scale-[0.97] shadow-md"></div>
 
-                            <img
-                                src="assets/img/work/philips-dealers-meet-1.jpg"
-                                alt="Corporate Events and Philips Dealers Meet"
-                                loading="lazy">
 
-                            <div class="tz-media-caption">
+                        <!-- -------------------------------------------------
+                             SHUFFLE CARD 0: CORPORATE EVENTS & CONVENTIONS
+                        -------------------------------------------------- -->
+                        <article class="shuffling-card active absolute inset-0 overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-8 lg:p-10 shadow-[0_25px_60px_-15px_rgba(22,20,42,0.4)] flex flex-col justify-center"
+                                 id="corporate-events"
+                                 data-card-index="0">
 
-                                <div class="tz-media-caption-main">
+                            <!-- Ambient glow aura inside card -->
+                            <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+                                <div class="about-glow absolute -top-20 -left-20 h-64 w-64 rounded-full bg-violet-600/20"></div>
+                            </div>
 
-                                    <span class="tz-media-caption-label">
-                                        Corporate Stature
-                                    </span>
+                            <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 items-stretch h-full">
 
-                                    <h3>
-                                        Dealer Meet Production
+                                <div class="flex flex-col justify-between py-1">
+
+                                    <div class="inline-flex items-center gap-2 rounded-full border border-violet-400/30 bg-white/[0.06] px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-violet-200 backdrop-blur-md w-fit">
+                                        <span class="h-1.5 w-1.5 rounded-full bg-violet-400"></span>
+                                        <span>ENTERPRISE SCALE</span>
+                                        <span class="text-violet-400/40">·</span>
+                                        <span class="text-violet-300 font-semibold">Corporate Events</span>
+                                    </div>
+
+                                    <h3 class="mt-3 text-xl sm:text-2xl lg:text-3xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.14]">
+                                        Corporate Events <br class="hidden sm:inline">
+                                        <span class="about-gradient-text">&amp; National Conventions</span>
                                     </h3>
 
-                                    <p>
-                                        High-stakes corporate experience
+                                    <p class="mt-2.5 text-xs sm:text-[13px] font-semibold text-violet-100/90 leading-relaxed font-['Manrope']">
+                                        High-stakes corporate gatherings, dealer conferences, and executive milestones executed with uncompromising precision.
                                     </p>
+
+                                    <p class="mt-2 text-xs sm:text-[13px] text-violet-200/70 leading-relaxed font-['Manrope']">
+                                        From 500-dealer national conventions in Goa to 600-strong employee sales meets, we build corporate environments that celebrate achievement, align stakeholders, and reinforce enterprise leadership.
+                                    </p>
+
+                                    <!-- Tactile Deliverable Tags -->
+                                    <div class="mt-3.5 flex flex-wrap gap-1.5 sm:gap-2">
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-violet-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            Dealer meets
+                                        </span>
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-violet-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            Annual general meets
+                                        </span>
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-violet-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            Employee engagement summits
+                                        </span>
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-violet-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            National conferences
+                                        </span>
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-violet-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            Product &amp; brand launches
+                                        </span>
+                                    </div>
+
+                                    <!-- Operational Telemetry Ribbon -->
+                                    <div class="mt-3.5 pt-3 border-t border-white/10 flex flex-wrap items-center gap-4 text-[11px] text-violet-300/70 font-mono">
+                                        <span class="flex items-center gap-1.5">
+                                            <i data-lucide="map-pin" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            <span>Goa, Mumbai, Delhi &amp; 50+ Cities</span>
+                                        </span>
+                                        <span class="text-white/20">/</span>
+                                        <span class="flex items-center gap-1.5">
+                                            <i data-lucide="users" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            <span>500+ National Delegates</span>
+                                        </span>
+                                    </div>
 
                                 </div>
 
-                                <div class="tz-media-arrow">
-                                    <i data-lucide="arrow-up-right"
-                                       class="w-5 h-5"></i>
+                                <div class="relative flex flex-col h-full min-h-[260px] md:min-h-[320px]">
+                                    <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 h-full w-full aspect-[4/3] md:aspect-auto group shadow-2xl bg-black/40">
+                                        <img src="assets/img/work/philips-dealers-meet-1.jpg"
+                                             alt="Philips National Dealers Convention, Goa"
+                                             loading="lazy"
+                                             class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105">
+                                        <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                                        <div class="absolute top-3.5 right-3.5 rounded-full border border-white/20 bg-black/40 px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                            Corporate Stature
+                                        </div>
+                                        <div class="absolute bottom-3.5 left-3.5 right-3.5 text-white">
+                                            <div class="text-[10px] font-mono uppercase tracking-wider text-violet-300">Conventions</div>
+                                            <div class="text-xs sm:text-sm font-bold text-white mt-0.5">Philips National Dealers Meet · Goa</div>
+                                        </div>
+                                    </div>
                                 </div>
 
                             </div>
 
-                        </div>
+                        </article>
 
-                        <div class="tz-media-tag">
-                            01 / Corporate
-                        </div>
+
+                        <!-- -------------------------------------------------
+                             SHUFFLE CARD 1: BTL & EXPERIENTIAL MARKETING
+                        -------------------------------------------------- -->
+                        <article class="shuffling-card enter-bottom absolute inset-0 overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-8 lg:p-10 shadow-[0_25px_60px_-15px_rgba(22,20,42,0.4)] flex flex-col justify-center"
+                                 id="btl-experiential"
+                                 data-card-index="1">
+
+                            <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+                                <div class="about-glow absolute -top-20 -left-20 h-64 w-64 rounded-full bg-fuchsia-600/20"></div>
+                            </div>
+
+                            <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 items-stretch h-full">
+
+                                <div class="flex flex-col justify-between py-1">
+
+                                    <div class="inline-flex items-center gap-2 rounded-full border border-fuchsia-400/30 bg-white/[0.06] px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-fuchsia-200 backdrop-blur-md w-fit">
+                                        <span class="h-1.5 w-1.5 rounded-full bg-fuchsia-400"></span>
+                                        <span>CONSUMER ENGAGEMENT</span>
+                                        <span class="text-fuchsia-400/40">·</span>
+                                        <span class="text-fuchsia-300 font-semibold">BTL &amp; Experiential</span>
+                                    </div>
+
+                                    <h3 class="mt-3 text-xl sm:text-2xl lg:text-3xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.14]">
+                                        BTL Activations <br class="hidden sm:inline">
+                                        <span class="about-gradient-text">&amp; Mall Takeovers</span>
+                                    </h3>
+
+                                    <p class="mt-2.5 text-xs sm:text-[13px] font-semibold text-violet-100/90 leading-relaxed font-['Manrope']">
+                                        High-touch consumer activations, immersive mall setups, and sampling programs that bridge brands with everyday people.
+                                    </p>
+
+                                    <p class="mt-2 text-xs sm:text-[13px] text-violet-200/70 leading-relaxed font-['Manrope']">
+                                        We create multi-city on-ground touchpoints that convert casual footfall into loyal brand advocates through interactive games, product sampling, and live experiential engagement.
+                                    </p>
+
+                                    <!-- Tactile Deliverable Tags -->
+                                    <div class="mt-3.5 flex flex-wrap gap-1.5 sm:gap-2">
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-fuchsia-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            Roadshows nationwide
+                                        </span>
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-fuchsia-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            On-ground brand activations
+                                        </span>
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-fuchsia-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            Mall experiences &amp; games
+                                        </span>
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-fuchsia-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            High-volume sampling programmes
+                                        </span>
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-fuchsia-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            Promotional campaigns
+                                        </span>
+                                    </div>
+
+                                    <!-- Operational Telemetry Ribbon -->
+                                    <div class="mt-3.5 pt-3 border-t border-white/10 flex flex-wrap items-center gap-4 text-[11px] text-violet-300/70 font-mono">
+                                        <span class="flex items-center gap-1.5">
+                                            <i data-lucide="sparkles" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            <span>High-Footfall Mall Atriums</span>
+                                        </span>
+                                        <span class="text-white/20">/</span>
+                                        <span class="flex items-center gap-1.5">
+                                            <i data-lucide="target" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            <span>High-Volume Sampling Engagement</span>
+                                        </span>
+                                    </div>
+
+                                </div>
+
+                                <div class="relative flex flex-col h-full min-h-[260px] md:min-h-[320px]">
+                                    <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 h-full w-full aspect-[4/3] md:aspect-auto group shadow-2xl bg-black/40">
+                                        <img src="assets/img/work/lipton-mall-engagement-1.jpg"
+                                             alt="Lipton Mall Brand Activation"
+                                             loading="lazy"
+                                             class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105">
+                                        <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                                        <div class="absolute top-3.5 right-3.5 rounded-full border border-white/20 bg-black/40 px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                            Experiential
+                                        </div>
+                                        <div class="absolute bottom-3.5 left-3.5 right-3.5 text-white">
+                                            <div class="text-[10px] font-mono uppercase tracking-wider text-fuchsia-300">Mall Tour</div>
+                                            <div class="text-xs sm:text-sm font-bold text-white mt-0.5">Lipton Mall Engagement &amp; Sampling</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- -------------------------------------------------
+                             SHUFFLE CARD 2: RETAIL BRANDING & STORE ROLLOUTS
+                        -------------------------------------------------- -->
+                        <article class="shuffling-card enter-bottom absolute inset-0 overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-8 lg:p-10 shadow-[0_25px_60px_-15px_rgba(22,20,42,0.4)] flex flex-col justify-center"
+                                 id="retail-branding"
+                                 data-card-index="2">
+
+                            <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+                                <div class="about-glow absolute -top-20 -left-20 h-64 w-64 rounded-full bg-indigo-600/20"></div>
+                            </div>
+
+                            <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 items-stretch h-full">
+
+                                <div class="flex flex-col justify-between py-1">
+
+                                    <div class="inline-flex items-center gap-2 rounded-full border border-indigo-400/30 bg-white/[0.06] px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-indigo-200 backdrop-blur-md w-fit">
+                                        <span class="h-1.5 w-1.5 rounded-full bg-indigo-400"></span>
+                                        <span>RETAIL ARCHITECTURE</span>
+                                        <span class="text-indigo-400/40">·</span>
+                                        <span class="text-indigo-300 font-semibold">Retail Branding</span>
+                                    </div>
+
+                                    <h3 class="mt-3 text-xl sm:text-2xl lg:text-3xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.14]">
+                                        Retail Branding <br class="hidden sm:inline">
+                                        <span class="about-gradient-text">&amp; Store Rollouts</span>
+                                    </h3>
+
+                                    <p class="mt-2.5 text-xs sm:text-[13px] font-semibold text-violet-100/90 leading-relaxed font-['Manrope']">
+                                        Pan-India visual merchandising, store thematic launches, and high-standard retail audits across hundreds of doors.
+                                    </p>
+
+                                    <p class="mt-2 text-xs sm:text-[13px] text-violet-200/70 leading-relaxed font-['Manrope']">
+                                        Delivering consistent brand theater at retail across 100+ stores simultaneously. We oversee fabrication, visual audits, display units, and store launches with flawless consistency.
+                                    </p>
+
+                                    <!-- Tactile Deliverable Tags -->
+                                    <div class="mt-3.5 flex flex-wrap gap-1.5 sm:gap-2">
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-indigo-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            Retail audits &amp; checks
+                                        </span>
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-indigo-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            Visual merchandising units
+                                        </span>
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-indigo-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            Store thematic branding
+                                        </span>
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-indigo-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            Pan-India store rollouts
+                                        </span>
+                                    </div>
+
+                                    <!-- Operational Telemetry Ribbon -->
+                                    <div class="mt-3.5 pt-3 border-t border-white/10 flex flex-wrap items-center gap-4 text-[11px] text-violet-300/70 font-mono">
+                                        <span class="flex items-center gap-1.5">
+                                            <i data-lucide="store" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            <span>100+ Store Rollouts Synchronized</span>
+                                        </span>
+                                        <span class="text-white/20">/</span>
+                                        <span class="flex items-center gap-1.5">
+                                            <i data-lucide="shield-check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            <span>Fabrication &amp; Merchandising Audits</span>
+                                        </span>
+                                    </div>
+
+                                </div>
+
+                                <div class="relative flex flex-col h-full min-h-[260px] md:min-h-[320px]">
+                                    <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 h-full w-full aspect-[4/3] md:aspect-auto group shadow-2xl bg-black/40">
+                                        <img src="assets/img/work/samsung-store-launch-1.jpg"
+                                             alt="Samsung Store Launch"
+                                             loading="lazy"
+                                             class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105">
+                                        <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                                        <div class="absolute top-3.5 right-3.5 rounded-full border border-white/20 bg-black/40 px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                            Retail Staging
+                                        </div>
+                                        <div class="absolute bottom-3.5 left-3.5 right-3.5 text-white">
+                                            <div class="text-[10px] font-mono uppercase tracking-wider text-indigo-300">Synchronicity</div>
+                                            <div class="text-xs sm:text-sm font-bold text-white mt-0.5">Samsung Thematic Store Launch · Pan-India</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- -------------------------------------------------
+                             SHUFFLE CARD 3: DIGITAL & SOCIAL-FIRST AMPLIFICATION
+                        -------------------------------------------------- -->
+                        <article class="shuffling-card enter-bottom absolute inset-0 overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-8 lg:p-10 shadow-[0_25px_60px_-15px_rgba(22,20,42,0.4)] flex flex-col justify-center"
+                                 id="digital-marketing"
+                                 data-card-index="3">
+
+                            <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+                                <div class="about-glow absolute -top-20 -left-20 h-64 w-64 rounded-full bg-purple-600/20"></div>
+                            </div>
+
+                            <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 items-stretch h-full">
+
+                                <div class="flex flex-col justify-between py-1">
+
+                                    <div class="inline-flex items-center gap-2 rounded-full border border-purple-400/30 bg-white/[0.06] px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-purple-200 backdrop-blur-md w-fit">
+                                        <span class="h-1.5 w-1.5 rounded-full bg-purple-400"></span>
+                                        <span>DIGITAL AMPLIFICATION</span>
+                                        <span class="text-purple-400/40">·</span>
+                                        <span class="text-purple-300 font-semibold">Digital Marketing</span>
+                                    </div>
+
+                                    <h3 class="mt-3 text-xl sm:text-2xl lg:text-3xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.14]">
+                                        Digital &amp; Social-First <br class="hidden sm:inline">
+                                        <span class="about-gradient-text">Campaign Amplification</span>
+                                    </h3>
+
+                                    <p class="mt-2.5 text-xs sm:text-[13px] font-semibold text-violet-100/90 leading-relaxed font-['Manrope']">
+                                        Campaign concepts, social-first activation, and digital amplification that expand on-ground events into viral reach.
+                                    </p>
+
+                                    <p class="mt-2 text-xs sm:text-[13px] text-violet-200/70 leading-relaxed font-['Manrope']">
+                                        Bridging physical spectacle and digital conversation. We develop integrated communication frameworks and digital content amplification that capture on-ground excitement and extend it across online channels.
+                                    </p>
+
+                                    <!-- Tactile Deliverable Tags -->
+                                    <div class="mt-3.5 flex flex-wrap gap-1.5 sm:gap-2">
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-purple-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            Campaign concepts
+                                        </span>
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-purple-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            Content amplification
+                                        </span>
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-purple-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            Social-first activation
+                                        </span>
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-purple-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            Integrated communication
+                                        </span>
+                                    </div>
+
+                                    <!-- Operational Telemetry Ribbon -->
+                                    <div class="mt-3.5 pt-3 border-t border-white/10 flex flex-wrap items-center gap-4 text-[11px] text-violet-300/70 font-mono">
+                                        <span class="flex items-center gap-1.5">
+                                            <i data-lucide="share-2" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            <span>Multi-Channel Social Expansion</span>
+                                        </span>
+                                        <span class="text-white/20">/</span>
+                                        <span class="flex items-center gap-1.5">
+                                            <i data-lucide="video" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            <span>Viral Guerrilla PR Stunts</span>
+                                        </span>
+                                    </div>
+
+                                </div>
+
+                                <div class="relative flex flex-col h-full min-h-[260px] md:min-h-[320px]">
+                                    <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 h-full w-full aspect-[4/3] md:aspect-auto group shadow-2xl bg-black/40">
+                                        <img src="assets/img/work/lipton-flash-mob-1.jpg"
+                                             alt="Lipton Flash Mob"
+                                             loading="lazy"
+                                             class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105">
+                                        <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                                        <div class="absolute top-3.5 right-3.5 rounded-full border border-white/20 bg-black/40 px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                            Viral Reach
+                                        </div>
+                                        <div class="absolute bottom-3.5 left-3.5 right-3.5 text-white">
+                                            <div class="text-[10px] font-mono uppercase tracking-wider text-purple-300">Social Stunt</div>
+                                            <div class="text-xs sm:text-sm font-bold text-white mt-0.5">Lipton Flash Mob · Real-World Viral Surge</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- -------------------------------------------------
+                             SHUFFLE CARD 4: FIELD FORCE & DIRECT OUTREACH
+                        -------------------------------------------------- -->
+                        <article class="shuffling-card enter-bottom absolute inset-0 overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-8 lg:p-10 shadow-[0_25px_60px_-15px_rgba(22,20,42,0.4)] flex flex-col justify-center"
+                                 id="mobile-tele-marketing"
+                                 data-card-index="4">
+
+                            <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+                                <div class="about-glow absolute -top-20 -left-20 h-64 w-64 rounded-full bg-violet-600/20"></div>
+                            </div>
+
+                            <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 items-stretch h-full">
+
+                                <div class="flex flex-col justify-between py-1">
+
+                                    <div class="inline-flex items-center gap-2 rounded-full border border-violet-400/30 bg-white/[0.06] px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-violet-200 backdrop-blur-md w-fit">
+                                        <span class="h-1.5 w-1.5 rounded-full bg-violet-400"></span>
+                                        <span>DIRECT ENGAGEMENT</span>
+                                        <span class="text-violet-400/40">·</span>
+                                        <span class="text-violet-300 font-semibold">Field Outreach</span>
+                                    </div>
+
+                                    <h3 class="mt-3 text-xl sm:text-2xl lg:text-3xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.14]">
+                                        Field Force <br class="hidden sm:inline">
+                                        <span class="about-gradient-text">&amp; Direct Candidate Mobilization</span>
+                                    </h3>
+
+                                    <p class="mt-2.5 text-xs sm:text-[13px] font-semibold text-violet-100/90 leading-relaxed font-['Manrope']">
+                                        Trained on-ground field forces and direct outreach programs that convert prospect curiosity into qualified participation.
+                                    </p>
+
+                                    <p class="mt-2 text-xs sm:text-[13px] text-violet-200/70 leading-relaxed font-['Manrope']">
+                                        Mobilizing dedicated field teams and tele-marketing units to drive high-conversion candidate recruitment, customer registrations, and pre-event invitation follow-ups across metro cities.
+                                    </p>
+
+                                    <!-- Tactile Deliverable Tags -->
+                                    <div class="mt-3.5 flex flex-wrap gap-1.5 sm:gap-2">
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-violet-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            Dedicated on-ground field forces
+                                        </span>
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-violet-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            Tele-marketing outreach
+                                        </span>
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-violet-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            Direct lead outreach
+                                        </span>
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-violet-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            Activation registration support
+                                        </span>
+                                    </div>
+
+                                    <!-- Operational Telemetry Ribbon -->
+                                    <div class="mt-3.5 pt-3 border-t border-white/10 flex flex-wrap items-center gap-4 text-[11px] text-violet-300/70 font-mono">
+                                        <span class="flex items-center gap-1.5">
+                                            <i data-lucide="users" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            <span>Candidate Mobilization &amp; Registration</span>
+                                        </span>
+                                        <span class="text-white/20">/</span>
+                                        <span class="flex items-center gap-1.5">
+                                            <i data-lucide="phone-call" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            <span>Metro Tele-Marketing Units</span>
+                                        </span>
+                                    </div>
+
+                                </div>
+
+                                <div class="relative flex flex-col h-full min-h-[260px] md:min-h-[320px]">
+                                    <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 h-full w-full aspect-[4/3] md:aspect-auto group shadow-2xl bg-black/40">
+                                        <img src="assets/img/work/maruti-driving-school-1.jpg"
+                                             alt="Maruti Driving School"
+                                             loading="lazy"
+                                             class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105">
+                                        <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                                        <div class="absolute top-3.5 right-3.5 rounded-full border border-white/20 bg-black/40 px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                            Direct Outreach
+                                        </div>
+                                        <div class="absolute bottom-3.5 left-3.5 right-3.5 text-white">
+                                            <div class="text-[10px] font-mono uppercase tracking-wider text-violet-300">Ground Force</div>
+                                            <div class="text-xs sm:text-sm font-bold text-white mt-0.5">Maruti Driving School · Direct Mobilization</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- -------------------------------------------------
+                             SHUFFLE CARD 5: BROADCAST, PRINT & HIGHWAY OUTDOOR
+                        -------------------------------------------------- -->
+                        <article class="shuffling-card enter-bottom absolute inset-0 overflow-hidden rounded-[2.5rem_1.25rem_2.5rem_1.25rem] border border-white/10 bg-[#16142a] text-white p-6 sm:p-8 lg:p-10 shadow-[0_25px_60px_-15px_rgba(22,20,42,0.4)] flex flex-col justify-center"
+                                 id="broadcast-print-outdoor"
+                                 data-card-index="5">
+
+                            <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+                                <div class="about-glow absolute -top-20 -left-20 h-64 w-64 rounded-full bg-pink-600/20"></div>
+                            </div>
+
+                            <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 items-stretch h-full">
+
+                                <div class="flex flex-col justify-between py-1">
+
+                                    <div class="inline-flex items-center gap-2 rounded-full border border-pink-400/30 bg-white/[0.06] px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-pink-200 backdrop-blur-md w-fit">
+                                        <span class="h-1.5 w-1.5 rounded-full bg-pink-400"></span>
+                                        <span>HIGHWAY MEDIA</span>
+                                        <span class="text-pink-400/40">·</span>
+                                        <span class="text-pink-300 font-semibold">Outdoor Branding</span>
+                                    </div>
+
+                                    <h3 class="mt-3 text-xl sm:text-2xl lg:text-3xl font-extrabold text-white tracking-tight font-['Space_Grotesk'] leading-[1.14]">
+                                        Broadcast, Print <br class="hidden sm:inline">
+                                        <span class="about-gradient-text">&amp; Highway Outdoor</span>
+                                    </h3>
+
+                                    <p class="mt-2.5 text-xs sm:text-[13px] font-semibold text-violet-100/90 leading-relaxed font-['Manrope']">
+                                        Strategic highway takeovers, toll-naka distribution, print collateral, and guerrilla PR stunts in high-visibility corridors.
+                                    </p>
+
+                                    <p class="mt-2 text-xs sm:text-[13px] text-violet-200/70 leading-relaxed font-['Manrope']">
+                                        High-impact outdoor branding campaigns, highway tag distributions run in collaboration with public authorities, print collateral production, and disruptive ambient public stunts.
+                                    </p>
+
+                                    <!-- Tactile Deliverable Tags -->
+                                    <div class="mt-3.5 flex flex-wrap gap-1.5 sm:gap-2">
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-pink-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            Highway toll-naka distributions
+                                        </span>
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-pink-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            Outdoor branding
+                                        </span>
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-pink-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            Broadcast marketing support
+                                        </span>
+                                        <span class="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.05] px-2.5 py-1 text-xs font-medium text-pink-200 backdrop-blur-sm">
+                                            <i data-lucide="check" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            PR &amp; guerrilla stunts
+                                        </span>
+                                    </div>
+
+                                    <!-- Operational Telemetry Ribbon -->
+                                    <div class="mt-3.5 pt-3 border-t border-white/10 flex flex-wrap items-center gap-4 text-[11px] text-violet-300/70 font-mono">
+                                        <span class="flex items-center gap-1.5">
+                                            <i data-lucide="signpost" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            <span>Expressway Toll-Naka Takeovers</span>
+                                        </span>
+                                        <span class="text-white/20">/</span>
+                                        <span class="flex items-center gap-1.5">
+                                            <i data-lucide="shield" class="h-3.5 w-3.5 text-fuchsia-400"></i>
+                                            <span>Public Authority Collaborations</span>
+                                        </span>
+                                    </div>
+
+                                </div>
+
+                                <div class="relative flex flex-col h-full min-h-[260px] md:min-h-[320px]">
+                                    <div class="relative overflow-hidden rounded-[2rem_1rem_2rem_1rem] border border-white/15 h-full w-full aspect-[4/3] md:aspect-auto group shadow-2xl bg-black/40">
+                                        <img src="assets/img/work/yokohama-road-safety-1.jpg"
+                                             alt="Yokohama Highway Safety"
+                                             loading="lazy"
+                                             class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105">
+                                        <div class="absolute inset-0 bg-gradient-to-t from-[#16142a]/90 via-transparent to-transparent"></div>
+                                        <div class="absolute top-3.5 right-3.5 rounded-full border border-white/20 bg-black/40 px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-white backdrop-blur-md">
+                                            Highway Media
+                                        </div>
+                                        <div class="absolute bottom-3.5 left-3.5 right-3.5 text-white">
+                                            <div class="text-[10px] font-mono uppercase tracking-wider text-pink-300">Corridor Stunt</div>
+                                            <div class="text-xs sm:text-sm font-bold text-white mt-0.5">Yokohama Road Safety Campaign · Expressway</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </article>
 
                     </div>
 
@@ -149,721 +718,6 @@
 
             </div>
 
-        </article>
-
-
-        <!-- =================================================
-             02 BTL
-        ================================================== -->
-
-        <article class="tz-service reverse"
-                 id="btl-experiential">
-
-            <div class="tz-service-grid">
-
-                <div class="tz-service-copy tz-reveal-right">
-
-                    <div class="tz-service-index">
-                        02
-                    </div>
-
-                    <div class="tz-service-meta">
-
-                        <span class="tz-service-number">
-                            PILLAR 02
-                        </span>
-
-                        <span class="tz-service-category">
-                            BTL & Experiential
-                        </span>
-
-                    </div>
-
-                    <h2 class="tz-service-title">
-                        BTL Activations
-                        <br>
-                        & Mall Takeovers
-                    </h2>
-
-                    <p class="tz-service-lead">
-                        High-touch consumer activations, immersive mall
-                        setups, and sampling programs that bridge brands
-                        with everyday people.
-                    </p>
-
-                    <p class="tz-service-description">
-                        We create multi-city on-ground touchpoints that
-                        convert casual footfall into loyal brand advocates
-                        through interactive games, product sampling, and
-                        live experiential engagement.
-                    </p>
-
-                    <div class="tz-capability-list">
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            Roadshows nationwide
-                        </div>
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            On-ground brand activations
-                        </div>
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            Mall experiences & games
-                        </div>
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            High-volume sampling programmes
-                        </div>
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            Promotional campaigns
-                        </div>
-
-                    </div>
-
-                    <div class="tz-service-actions">
-
-                        <a href="case-study.html?slug=lipton-mall-engagement"
-                           class="tz-primary-btn magnetic">
-                            View Case Study Proof
-                            <i data-lucide="arrow-up-right"
-                               class="w-4 h-4"></i>
-                        </a>
-
-                        <a href="contact.html?service=BTL%20Experiential"
-                           class="tz-secondary-btn magnetic">
-                            Inquire for this Pillar
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <div class="tz-service-media tz-reveal-left">
-
-                    <div class="tz-media-shell">
-
-                        <div class="tz-media-blob"></div>
-
-                        <div class="tz-media-frame">
-
-                            <img
-                                src="assets/img/work/lipton-mall-engagement-1.jpg"
-                                alt="Lipton Mall Engagement BTL Activation"
-                                loading="lazy">
-
-                            <div class="tz-media-caption">
-
-                                <div class="tz-media-caption-main">
-
-                                    <span class="tz-media-caption-label">
-                                        Experiential
-                                    </span>
-
-                                    <h3>
-                                        Mall Brand Engagement
-                                    </h3>
-
-                                    <p>
-                                        Consumer activation in real-world spaces
-                                    </p>
-
-                                </div>
-
-                                <div class="tz-media-arrow">
-                                    <i data-lucide="arrow-up-right"
-                                       class="w-5 h-5"></i>
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                        <div class="tz-media-tag">
-                            02 / Experiential
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </article>
-
-
-        <!-- =================================================
-             03 RETAIL
-        ================================================== -->
-
-        <article class="tz-service"
-                 id="retail-branding">
-
-            <div class="tz-service-grid">
-
-                <div class="tz-service-copy tz-reveal-left">
-
-                    <div class="tz-service-index">
-                        03
-                    </div>
-
-                    <div class="tz-service-meta">
-
-                        <span class="tz-service-number">
-                            PILLAR 03
-                        </span>
-
-                        <span class="tz-service-category">
-                            Retail Branding
-                        </span>
-
-                    </div>
-
-                    <h2 class="tz-service-title">
-                        Retail Branding
-                        <br>
-                        & Store Rollouts
-                    </h2>
-
-                    <p class="tz-service-lead">
-                        Pan-India visual merchandising, store thematic launches,
-                        and high-standard retail audits across hundreds of doors.
-                    </p>
-
-                    <p class="tz-service-description">
-                        Delivering consistent brand theater at retail across
-                        100+ stores simultaneously. We oversee fabrication,
-                        visual audits, display units, and store launches
-                        with flawless consistency.
-                    </p>
-
-                    <div class="tz-capability-list">
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            Retail audits & checks
-                        </div>
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            Visual merchandising units
-                        </div>
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            Store thematic branding
-                        </div>
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            Pan-India store rollouts
-                        </div>
-
-                    </div>
-
-                    <div class="tz-service-actions">
-
-                        <a href="case-study.html?slug=samsung-store-launch"
-                           class="tz-primary-btn magnetic">
-                            View Case Study Proof
-                            <i data-lucide="arrow-up-right"
-                               class="w-4 h-4"></i>
-                        </a>
-
-                        <a href="contact.html?service=Retail%20Branding"
-                           class="tz-secondary-btn magnetic">
-                            Inquire for this Pillar
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <div class="tz-service-media tz-reveal-right">
-
-                    <div class="tz-media-shell">
-
-                        <div class="tz-media-blob"></div>
-
-                        <div class="tz-media-frame">
-
-                            <img
-                                src="assets/img/work/samsung-store-launch-1.jpg"
-                                alt="Samsung Store Launch Retail Branding"
-                                loading="lazy">
-
-                            <div class="tz-media-caption">
-
-                                <div class="tz-media-caption-main">
-
-                                    <span class="tz-media-caption-label">
-                                        Retail
-                                    </span>
-
-                                    <h3>
-                                        Thematic Store Launch
-                                    </h3>
-
-                                    <p>
-                                        Consistent retail brand experience
-                                    </p>
-
-                                </div>
-
-                                <div class="tz-media-arrow">
-                                    <i data-lucide="arrow-up-right"
-                                       class="w-5 h-5"></i>
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                        <div class="tz-media-tag">
-                            03 / Retail
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </article>
-
-
-        <!-- =================================================
-             04 DIGITAL
-        ================================================== -->
-
-        <article class="tz-service reverse"
-                 id="digital-marketing">
-
-            <div class="tz-service-grid">
-
-                <div class="tz-service-copy tz-reveal-right">
-
-                    <div class="tz-service-index">
-                        04
-                    </div>
-
-                    <div class="tz-service-meta">
-
-                        <span class="tz-service-number">
-                            PILLAR 04
-                        </span>
-
-                        <span class="tz-service-category">
-                            Digital Marketing
-                        </span>
-
-                    </div>
-
-                    <h2 class="tz-service-title">
-                        Digital & Social-First
-                        <br>
-                        Amplification
-                    </h2>
-
-                    <p class="tz-service-lead">
-                        Campaign concepts, social-first activation, and digital
-                        amplification that expand on-ground events into viral reach.
-                    </p>
-
-                    <p class="tz-service-description">
-                        Bridging physical spectacle and digital conversation.
-                        We develop integrated communication frameworks and
-                        digital content amplification that capture on-ground
-                        excitement and extend it across online channels.
-                    </p>
-
-                    <div class="tz-capability-list">
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            Campaign concepts
-                        </div>
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            Content amplification
-                        </div>
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            Social-first activation
-                        </div>
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            Integrated communication
-                        </div>
-
-                    </div>
-
-                    <div class="tz-service-actions">
-
-                        <a href="case-study.html?slug=lipton-flash-mob"
-                           class="tz-primary-btn magnetic">
-                            View Case Study Proof
-                            <i data-lucide="arrow-up-right"
-                               class="w-4 h-4"></i>
-                        </a>
-
-                        <a href="contact.html?service=Digital%20Marketing"
-                           class="tz-secondary-btn magnetic">
-                            Inquire for this Pillar
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <div class="tz-service-media tz-reveal-left">
-
-                    <div class="tz-media-shell">
-
-                        <div class="tz-media-blob"></div>
-
-                        <div class="tz-media-frame">
-
-                            <img
-                                src="assets/img/work/lipton-flash-mob-1.jpg"
-                                alt="Lipton Flash Mob Digital Marketing Activation"
-                                loading="lazy">
-
-                            <div class="tz-media-caption">
-
-                                <div class="tz-media-caption-main">
-
-                                    <span class="tz-media-caption-label">
-                                        Digital Amplification
-                                    </span>
-
-                                    <h3>
-                                        Flash Mob Activation
-                                    </h3>
-
-                                    <p>
-                                        Physical spectacle extended into conversation
-                                    </p>
-
-                                </div>
-
-                                <div class="tz-media-arrow">
-                                    <i data-lucide="arrow-up-right"
-                                       class="w-5 h-5"></i>
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                        <div class="tz-media-tag">
-                            04 / Digital
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </article>
-
-
-        <!-- =================================================
-             05 FIELD FORCE
-        ================================================== -->
-
-        <article class="tz-service"
-                 id="mobile-tele-marketing">
-
-            <div class="tz-service-grid">
-
-                <div class="tz-service-copy tz-reveal-left">
-
-                    <div class="tz-service-index">
-                        05
-                    </div>
-
-                    <div class="tz-service-meta">
-
-                        <span class="tz-service-number">
-                            PILLAR 05
-                        </span>
-
-                        <span class="tz-service-category">
-                            Outreach
-                        </span>
-
-                    </div>
-
-                    <h2 class="tz-service-title">
-                        Field Force &
-                        <br>
-                        Direct Outreach
-                    </h2>
-
-                    <p class="tz-service-lead">
-                        Trained on-ground field forces and direct outreach
-                        programs that convert prospect curiosity into
-                        qualified participation.
-                    </p>
-
-                    <p class="tz-service-description">
-                        Mobilizing dedicated field teams and tele-marketing
-                        units to drive high-conversion candidate recruitment,
-                        customer registrations, and pre-event invitation
-                        follow-ups across metro cities.
-                    </p>
-
-                    <div class="tz-capability-list">
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            Dedicated on-ground field forces
-                        </div>
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            Tele-marketing outreach
-                        </div>
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            Direct lead outreach
-                        </div>
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            Activation registration support
-                        </div>
-
-                    </div>
-
-                    <div class="tz-service-actions">
-
-                        <a href="case-study.html?slug=maruti-driving-school"
-                           class="tz-primary-btn magnetic">
-                            View Case Study Proof
-                            <i data-lucide="arrow-up-right"
-                               class="w-4 h-4"></i>
-                        </a>
-
-                        <a href="contact.html?service=Field%20Force"
-                           class="tz-secondary-btn magnetic">
-                            Inquire for this Pillar
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <div class="tz-service-media tz-reveal-right">
-
-                    <div class="tz-media-shell">
-
-                        <div class="tz-media-blob"></div>
-
-                        <div class="tz-media-frame">
-
-                            <img
-                                src="assets/img/work/maruti-driving-school-1.jpg"
-                                alt="Maruti Driving School Field Force Activation"
-                                loading="lazy">
-
-                            <div class="tz-media-caption">
-
-                                <div class="tz-media-caption-main">
-
-                                    <span class="tz-media-caption-label">
-                                        Field Execution
-                                    </span>
-
-                                    <h3>
-                                        Direct Outreach Programme
-                                    </h3>
-
-                                    <p>
-                                        Structured teams operating on ground
-                                    </p>
-
-                                </div>
-
-                                <div class="tz-media-arrow">
-                                    <i data-lucide="arrow-up-right"
-                                       class="w-5 h-5"></i>
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                        <div class="tz-media-tag">
-                            05 / Outreach
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </article>
-
-
-        <!-- =================================================
-             06 OUTDOOR
-        ================================================== -->
-
-        <article class="tz-service reverse"
-                 id="broadcast-print-outdoor">
-
-            <div class="tz-service-grid">
-
-                <div class="tz-service-copy tz-reveal-right">
-
-                    <div class="tz-service-index">
-                        06
-                    </div>
-
-                    <div class="tz-service-meta">
-
-                        <span class="tz-service-number">
-                            PILLAR 06
-                        </span>
-
-                        <span class="tz-service-category">
-                            Outdoor
-                        </span>
-
-                    </div>
-
-                    <h2 class="tz-service-title">
-                        Broadcast, Print
-                        <br>
-                        & Highway Outdoor
-                    </h2>
-
-                    <p class="tz-service-lead">
-                        Strategic highway takeovers, toll-naka distribution,
-                        print collateral, and guerrilla PR stunts in
-                        high-visibility corridors.
-                    </p>
-
-                    <p class="tz-service-description">
-                        High-impact outdoor branding campaigns, highway tag
-                        distributions run in collaboration with public
-                        authorities, print collateral production, and
-                        disruptive ambient public stunts.
-                    </p>
-
-                    <div class="tz-capability-list">
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            Highway toll-naka distributions
-                        </div>
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            Outdoor branding
-                        </div>
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            Broadcast marketing support
-                        </div>
-
-                        <div class="tz-capability-item">
-                            <i data-lucide="check-circle-2"></i>
-                            PR & guerrilla stunts
-                        </div>
-
-                    </div>
-
-                    <div class="tz-service-actions">
-
-                        <a href="case-study.html?slug=yokohama-road-safety"
-                           class="tz-primary-btn magnetic">
-                            View Case Study Proof
-                            <i data-lucide="arrow-up-right"
-                               class="w-4 h-4"></i>
-                        </a>
-
-                        <a href="contact.html?service=Outdoor%20Branding"
-                           class="tz-secondary-btn magnetic">
-                            Inquire for this Pillar
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <div class="tz-service-media tz-reveal-left">
-
-                    <div class="tz-media-shell">
-
-                        <div class="tz-media-blob"></div>
-
-                        <div class="tz-media-frame">
-
-                            <img
-                                src="assets/img/work/yokohama-road-safety-1.jpg"
-                                alt="Yokohama Highway Road Safety Outdoor Campaign"
-                                loading="lazy">
-
-                            <div class="tz-media-caption">
-
-                                <div class="tz-media-caption-main">
-
-                                    <span class="tz-media-caption-label">
-                                        Outdoor
-                                    </span>
-
-                                    <h3>
-                                        Highway Brand Visibility
-                                    </h3>
-
-                                    <p>
-                                        High-visibility public corridor activation
-                                    </p>
-
-                                </div>
-
-                                <div class="tz-media-arrow">
-                                    <i data-lucide="arrow-up-right"
-                                       class="w-5 h-5"></i>
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                        <div class="tz-media-tag">
-                            06 / Outdoor
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </article>
+        </div>
 
     </section>
-
-

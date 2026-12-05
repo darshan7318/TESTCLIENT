@@ -2,13 +2,25 @@
          HERO
     ====================================================== -->
 
-    <section class="tz-services-hero">
+    <section class="tz-services-hero relative isolate overflow-hidden">
 
         <div class="tz-grid" aria-hidden="true"></div>
 
-        <div class="tz-hero-inner">
+        <!-- Ambient Atmospheric Glow & Organic Contour Ribbon -->
+        <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+            <div class="organic-glow-float absolute -top-20 left-1/4 h-[30rem] w-[30rem] rounded-full bg-violet-600/15 blur-3xl"></div>
+            <div class="organic-glow-float absolute bottom-0 right-10 h-[24rem] w-[24rem] rounded-full bg-fuchsia-600/12 blur-3xl"></div>
 
-            <nav class="tz-breadcrumb" aria-label="Breadcrumb">
+            <svg class="absolute -right-24 top-16 h-[550px] w-[550px] opacity-[0.16] pointer-events-none" viewBox="0 0 700 600" fill="none">
+                <path class="tz-contour-line" d="M30 300C100 100 250 40 380 150 C510 260 600 160 680 40" />
+                <path class="tz-contour-line contour-delay-1" d="M0 370C120 180 270 120 400 220 C520 320 610 240 700 110" />
+                <path class="tz-contour-line contour-delay-2" d="M20 440C140 260 290 220 420 300 C540 380 620 330 700 210" />
+            </svg>
+        </div>
+
+        <div class="tz-hero-inner relative z-10">
+
+            <nav class="tz-breadcrumb mt-1 sm:mt-2" aria-label="Breadcrumb">
                 <div class="text-xs breadcrumbs text-slate-400">
                     <ul>
                         <li>
@@ -28,9 +40,12 @@
 
                 <div class="tz-hero-copy-wrap">
 
-                    <div class="tz-eyebrow tz-reveal">
-                        <span class="tz-eyebrow-dot"></span>
-                        What We Do
+                    <div class="tz-eyebrow tz-reveal inline-flex items-center gap-2 rounded-full border border-violet-400/25 bg-white/[0.06] px-3.5 py-1 text-[11px] font-mono font-bold uppercase tracking-[0.2em] text-violet-200 backdrop-blur-md shadow-sm">
+                        <span class="relative flex h-2 w-2">
+                            <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-violet-400 opacity-75"></span>
+                            <span class="relative inline-flex h-2 w-2 rounded-full bg-violet-400"></span>
+                        </span>
+                        <span>What We Do</span>
                     </div>
 
                     <h1 class="tz-hero-title">

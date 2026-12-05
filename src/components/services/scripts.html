@@ -151,39 +151,221 @@ document.addEventListener('DOMContentLoaded', function () {
         });
 
 
-        /* Capability navigation highlighting */
-        const services = gsap.utils.toArray('.tz-service');
-        const navLinks = gsap.utils.toArray('.tz-index-link');
+        /* =========================================================
+           IN-PLACE SHUFFLING CARD DECK ENGINE (TIMELINE & INTERACTION)
+        ========================================================= */
+        const cards = Array.from(document.querySelectorAll('.shuffling-card'));
+        const steps = Array.from(document.querySelectorAll('.timeline-step'));
+        const indicator = document.getElementById('progress-indicator');
+        const navLinks = Array.from(document.querySelectorAll('.tz-index-link'));
+        const prevBtn = document.getElementById('shuffle-prev-btn');
+        const nextBtn = document.getElementById('shuffle-next-btn');
+        const deckContainer = document.getElementById('shuffling-deck-container');
+        const section = document.getElementById('capabilities-timeline');
+        const totalItems = cards.length; // 6
 
-        services.forEach(function (service, index) {
+        let currentCardIndex = 0;
+        let isAnimating = false;
 
-            ScrollTrigger.create({
-                trigger: service,
-                start: 'top 48%',
-                end: 'bottom 48%',
+        function adjustDeckHeight(index) {
+            if (!deckContainer || !cards[index]) return;
+            const cardEl = cards[index];
+            const h = cardEl.offsetHeight || cardEl.scrollHeight;
+            if (h > 0) {
+                deckContainer.style.minHeight = Math.max(480, h) + 'px';
+            }
+        }
 
-                onEnter: function () {
-                    navLinks.forEach(link =>
-                        link.classList.remove('active')
-                    );
+        function shuffleToCard(targetIndex, direction = 'auto') {
+            if (targetIndex < 0 || targetIndex >= totalItems) return;
+            if (targetIndex === currentCardIndex && cards[currentCardIndex].classList.contains('active')) return;
+            if (isAnimating) return;
+            isAnimating = true;
 
-                    if (navLinks[index]) {
-                        navLinks[index].classList.add('active');
+            const prevIndex = currentCardIndex;
+            currentCardIndex = targetIndex;
+
+            const isForward = direction === 'auto' ? (targetIndex > prevIndex) : (direction === 'forward');
+
+            const outgoingCard = cards[prevIndex];
+            const incomingCard = cards[targetIndex];
+
+            // Reset classes on incoming card before animation
+            incomingCard.classList.remove('exit-top', 'exit-bottom', 'enter-top', 'enter-bottom', 'active');
+            incomingCard.classList.add(isForward ? 'enter-bottom' : 'enter-top');
+
+            // Force reflow
+            void incomingCard.offsetWidth;
+
+            // Transition outgoing card
+            if (outgoingCard) {
+                outgoingCard.classList.remove('active');
+                outgoingCard.classList.add(isForward ? 'exit-top' : 'exit-bottom');
+            }
+
+            // Animate incoming card to active
+            incomingCard.classList.remove('enter-bottom', 'enter-top');
+            incomingCard.classList.add('active');
+
+            // Adjust container height dynamically to fit current card
+            adjustDeckHeight(targetIndex);
+
+            // Update left timeline steps
+            steps.forEach((step, i) => {
+                const isActive = i === targetIndex;
+                step.classList.toggle('active', isActive);
+                const node = step.querySelector('.timeline-node');
+                const icon = step.querySelector('[data-lucide]');
+                const label = step.querySelector('.timeline-label');
+                if (isActive) {
+                    if (node) {
+                        node.classList.add('border-violet-600', 'shadow-[0_0_18px_rgba(109,40,217,0.3)]');
+                        node.classList.remove('border-slate-200');
                     }
-                },
-
-                onEnterBack: function () {
-                    navLinks.forEach(link =>
-                        link.classList.remove('active')
-                    );
-
-                    if (navLinks[index]) {
-                        navLinks[index].classList.add('active');
+                    if (icon) {
+                        icon.classList.add('text-violet-600');
+                        icon.classList.remove('text-slate-400');
+                    }
+                    if (label) {
+                        label.classList.add('text-[#17131f]', 'font-extrabold');
+                        label.classList.remove('text-slate-500');
+                    }
+                } else {
+                    if (node) {
+                        node.classList.remove('border-violet-600', 'shadow-[0_0_18px_rgba(109,40,217,0.3)]');
+                        node.classList.add('border-slate-200');
+                    }
+                    if (icon) {
+                        icon.classList.remove('text-violet-600');
+                        icon.classList.add('text-slate-400');
+                    }
+                    if (label) {
+                        label.classList.remove('text-[#17131f]', 'font-extrabold');
+                        label.classList.add('text-slate-500');
                     }
                 }
             });
 
+            // Update progress indicator fill height
+            if (indicator) {
+                const percent = totalItems > 1 ? (targetIndex / (totalItems - 1)) * 100 : 0;
+                indicator.style.height = `${percent}%`;
+            }
+
+            // Update top sticky nav pills
+            navLinks.forEach((link, i) => {
+                const pill = link.querySelector('.tz-tab-pill');
+                const isActive = i === targetIndex;
+                link.classList.toggle('active', isActive);
+                if (pill) pill.classList.toggle('opacity-0', !isActive);
+            });
+
+            // Update prev/next button states
+            if (prevBtn) {
+                prevBtn.disabled = targetIndex === 0;
+            }
+            if (nextBtn) {
+                nextBtn.disabled = targetIndex === totalItems - 1;
+            }
+
+            setTimeout(() => {
+                if (outgoingCard) {
+                    outgoingCard.classList.remove('exit-top', 'exit-bottom');
+                }
+                isAnimating = false;
+            }, 460);
+        }
+
+        // Initialize state on load
+        if (prevBtn) prevBtn.disabled = true;
+        adjustDeckHeight(0);
+        window.addEventListener('resize', () => adjustDeckHeight(currentCardIndex));
+
+        // Click listener on left timeline steps
+        steps.forEach((step) => {
+            step.addEventListener('click', function () {
+                const targetIndex = parseInt(step.getAttribute('data-step-target'), 10);
+                if (!isNaN(targetIndex)) {
+                    shuffleToCard(targetIndex);
+                }
+            });
         });
+
+        // Click listener on prev/next buttons
+        if (prevBtn) {
+            prevBtn.addEventListener('click', function () {
+                const prev = Math.max(0, currentCardIndex - 1);
+                shuffleToCard(prev, 'backward');
+            });
+        }
+
+        if (nextBtn) {
+            nextBtn.addEventListener('click', function () {
+                const next = Math.min(totalItems - 1, currentCardIndex + 1);
+                shuffleToCard(next, 'forward');
+            });
+        }
+
+        // Click listener on top sticky nav links
+        navLinks.forEach((link) => {
+            link.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetIndex = parseInt(link.getAttribute('data-discipline-target'), 10);
+                if (!isNaN(targetIndex)) {
+                    if (section) {
+                        const rect = section.getBoundingClientRect();
+                        if (rect.top > 120 || rect.bottom < 100) {
+                            const y = rect.top + window.pageYOffset - 80;
+                            window.scrollTo({ top: y, behavior: reduceMotion ? 'auto' : 'smooth' });
+                        }
+                    }
+                    shuffleToCard(targetIndex);
+                }
+            });
+        });
+
+        // Keyboard navigation (ArrowLeft/ArrowUp = prev, ArrowRight/ArrowDown = next)
+        window.addEventListener('keydown', function (e) {
+            if (!section) return;
+            const rect = section.getBoundingClientRect();
+            if (rect.top <= window.innerHeight && rect.bottom >= 0) {
+                if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+                    e.preventDefault();
+                    const next = Math.min(totalItems - 1, currentCardIndex + 1);
+                    shuffleToCard(next, 'forward');
+                } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+                    e.preventDefault();
+                    const prev = Math.max(0, currentCardIndex - 1);
+                    shuffleToCard(prev, 'backward');
+                }
+            }
+        });
+
+        // Touch swipe support for mobile
+        if (deckContainer) {
+            let touchStartX = 0;
+            let touchStartY = 0;
+            deckContainer.addEventListener('touchstart', function (e) {
+                touchStartX = e.changedTouches[0].screenX;
+                touchStartY = e.changedTouches[0].screenY;
+            }, { passive: true });
+
+            deckContainer.addEventListener('touchend', function (e) {
+                const touchEndX = e.changedTouches[0].screenX;
+                const touchEndY = e.changedTouches[0].screenY;
+                const diffX = touchEndX - touchStartX;
+                const diffY = touchEndY - touchStartY;
+                if (Math.abs(diffX) > 40 && Math.abs(diffX) > Math.abs(diffY)) {
+                    if (diffX < 0) {
+                        const next = Math.min(totalItems - 1, currentCardIndex + 1);
+                        shuffleToCard(next, 'forward');
+                    } else {
+                        const prev = Math.max(0, currentCardIndex - 1);
+                        shuffleToCard(prev, 'backward');
+                    }
+                }
+            }, { passive: true });
+        }
 
     } else {
 
@@ -248,12 +430,14 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
     /* ---------------------------------------------
-       Smooth anchor navigation
+       Smooth anchor navigation & Step Jumping
     --------------------------------------------- */
 
     document
-        .querySelectorAll('.tz-index-link, a[href^="#"]')
+        .querySelectorAll('a[href^="#"]')
         .forEach(function (link) {
+
+            if (link.classList.contains('tz-index-link')) return;
 
             link.addEventListener('click', function (event) {
 
@@ -277,9 +461,12 @@ document.addEventListener('DOMContentLoaded', function () {
 
                 event.preventDefault();
 
-                target.scrollIntoView({
-                    behavior: reduceMotion ? 'auto' : 'smooth',
-                    block: 'start'
+                const yOffset = -120;
+                const y = target.getBoundingClientRect().top + window.pageYOffset + yOffset;
+
+                window.scrollTo({
+                    top: y,
+                    behavior: reduceMotion ? 'auto' : 'smooth'
                 });
 
             });

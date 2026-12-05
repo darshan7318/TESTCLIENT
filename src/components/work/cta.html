@@ -1,20 +1,32 @@
     <!-- =====================================================
-         CTA
+         CLOSING CTA — SCULPTED ORGANIC SYSTEM
+         Dark Luxury Card on Light Surface · Seamless Transition
     ====================================================== -->
 
-    <section class="tz-work-cta">
+    <section class="tz-work-cta" aria-label="Start a project">
 
-        <div class="tz-work-cta-inner">
+        <div class="tz-work-cta-inner organic-squircle-left relative overflow-hidden rounded-[4rem_1.25rem_4rem_1.25rem]">
 
-            <div class="tz-work-cta-content">
+            <!-- Animated Organic Contour Ribbon -->
+            <svg class="absolute -right-20 top-0 h-[450px] w-[450px] opacity-[0.22] pointer-events-none" viewBox="0 0 700 600" fill="none" aria-hidden="true">
+                <path class="tz-contour-line" d="M30 300C100 100 250 40 380 150 C510 260 600 160 680 40" />
+                <path class="tz-contour-line contour-delay-1" d="M0 370C120 180 270 120 400 220 C520 320 610 240 700 110" />
+            </svg>
 
-                <span class="tz-work-cta-kicker">
-                    Have a brief?
-                </span>
+            <div class="tz-work-cta-content relative z-10">
+
+                <div class="tz-work-cta-kicker inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/[0.08] px-3.5 py-1 text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-violet-200 backdrop-blur-md">
+                    <span class="relative flex h-2 w-2">
+                        <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-violet-400 opacity-75"></span>
+                        <span class="relative inline-flex h-2 w-2 rounded-full bg-violet-400"></span>
+                    </span>
+                    <span>Have a brief?</span>
+                </div>
 
                 <h2 class="tz-work-cta-title">
                     Your next project
-                    belongs here.
+                    <br>
+                    <span>belongs here.</span>
                 </h2>
 
                 <p class="tz-work-cta-copy">
@@ -24,16 +36,27 @@
                     required to make it happen.
                 </p>
 
+                <!-- Quick Verification Badges -->
+                <div class="mt-5 flex flex-wrap gap-2 text-xs font-mono text-violet-200/80">
+                    <span class="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.05] px-3.5 py-1 backdrop-blur-sm">
+                        <i data-lucide="check" class="w-3.5 h-3.5 text-fuchsia-400"></i>
+                        Pan-India Delivery
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.05] px-3.5 py-1 backdrop-blur-sm">
+                        <i data-lucide="check" class="w-3.5 h-3.5 text-fuchsia-400"></i>
+                        Direct Production Leads
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.05] px-3.5 py-1 backdrop-blur-sm">
+                        <i data-lucide="check" class="w-3.5 h-3.5 text-fuchsia-400"></i>
+                        24-Hour Response
+                    </span>
+                </div>
+
                 <div class="tz-work-cta-actions">
-
-                    <a
-                        href="contact.html"
-                        class="tz-work-cta-btn tz-work-cta-btn-primary"
-                    >
-                        Request an Event Proposal
-                        <i data-lucide="arrow-up-right"></i>
+                    <a href="contact.html" class="tz-work-cta-btn-primary group">
+                        <span>Request an Event Proposal</span>
+                        <i data-lucide="arrow-up-right" class="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"></i>
                     </a>
-
                 </div>
 
             </div>
@@ -41,5 +64,20 @@
         </div>
 
     </section>
+
+    <!-- Curvy Divider: Work CTA (White Surface) to Footer (Dark #120f18) -->
+    <div class="tz-curvy-divider" style="background:#ffffff;" aria-hidden="true">
+        <svg viewBox="0 0 1440 100" fill="none" preserveAspectRatio="none" class="w-full block">
+            <defs>
+                <linearGradient id="waveWorkFooterGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.28"/>
+                    <stop offset="50%" stop-color="#a855f7" stop-opacity="0.22"/>
+                    <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.26"/>
+                </linearGradient>
+            </defs>
+            <path d="M0,18 C320,80 760,10 1120,72 C1260,92 1370,48 1440,30 L1440,100 L0,100 Z" fill="url(#waveWorkFooterGlow)"></path>
+            <path d="M0,42 C360,95 800,24 1160,80 C1280,95 1370,60 1440,45 L1440,100 L0,100 Z" fill="#120f18"></path>
+        </svg>
+    </div>
 
 </main>

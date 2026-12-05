@@ -35,7 +35,7 @@ const paths = {
     jsDest: 'dist/assets/js',
     css: ['assets/css/about.css', 'assets/css/footer.css'],
     cssDest: 'dist/assets/css',
-    meta: ['robots.txt', 'sitemap.xml', '_redirects', '_headers', 'netlify.toml'],
+    meta: ['robots.txt', 'sitemap.xml', '_redirects', '_headers'],
     metaDest: 'dist'
   }
 };
@@ -124,6 +124,86 @@ function copyMeta() {
     .pipe(gulp.dest(paths.assets.metaDest));
 }
 
+// 4b. Generate Production Netlify TOML (Zero-build static delivery)
+function generateProdNetlifyToml(done) {
+  const prodToml = `# Netlify Configuration for Trendz Eventz — Static Delivery
+# Pre-compiled static output: zero build command required.
+[build]
+  publish = "."
+
+# Backward-compatibility redirects from PHP routes to Static HTML
+[[redirects]]
+  from = "/case-study.php"
+  query = {slug = ":slug"}
+  to = "/case-study.html?slug=:slug"
+  status = 301
+
+[[redirects]]
+  from = "/case-study.php"
+  to = "/case-study.html"
+  status = 301
+
+[[redirects]]
+  from = "/index.php"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/about.php"
+  to = "/about.html"
+  status = 301
+
+[[redirects]]
+  from = "/services.php"
+  to = "/services.html"
+  status = 301
+
+[[redirects]]
+  from = "/work.php"
+  to = "/work.html"
+  status = 301
+
+[[redirects]]
+  from = "/clients.php"
+  to = "/clients.html"
+  status = 301
+
+[[redirects]]
+  from = "/contact.php"
+  to = "/contact.html"
+  status = 301
+
+[[redirects]]
+  from = "/:page.php"
+  to = "/:page.html"
+  status = 301
+
+# Production Security Headers
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-XSS-Protection = "1; mode=block"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+# Cache static assets
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/assets/css/*"
+  [headers.values]
+    Content-Type = "text/css; charset=UTF-8"
+    Cache-Control = "public, max-age=31536000, immutable"
+`;
+  fs.writeFileSync('dist/netlify.toml', prodToml, 'utf8');
+  done();
+}
+
 // 5. BrowserSync Dev Server & Watch
 function serve(done) {
   browserSync.init({
@@ -161,7 +241,7 @@ function serve(done) {
 // Composite tasks
 const compileHtml = gulp.parallel(compileRootHtml, compileCaseStudiesHtml, compileSharedFooterPartial);
 const copyAssets = gulp.parallel(copyImages, copyJs, copyAdditionalCss, copyMeta);
-const build = gulp.series(cleanDist, compileHtml, buildCss, copyAssets);
+const build = gulp.series(cleanDist, compileHtml, buildCss, copyAssets, generateProdNetlifyToml);
 const dev = gulp.series(build, serve);
 
 // Exports

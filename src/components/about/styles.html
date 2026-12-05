@@ -17,23 +17,9 @@
       overflow-x: hidden;
     }
 
-    .about-grid-bg {
-      background-image:
-        linear-gradient(
-          rgba(255, 255, 255, 0.045) 1px,
-          transparent 1px
-        ),
-        linear-gradient(
-          90deg,
-          rgba(255, 255, 255, 0.045) 1px,
-          transparent 1px
-        );
-      background-size: 56px 56px;
-    }
-
+    .about-grid-bg,
     .about-noise-bg {
-      opacity: 0.04;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.8'/%3E%3C/svg%3E");
+      display: none;
     }
 
     .about-glow {
@@ -55,17 +41,157 @@
 
     .glass-card {
       background: rgba(255, 255, 255, 0.035);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5), 0 4px 12px -4px rgba(0, 0, 0, 0.3);
-      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      box-shadow: 0 15px 35px -10px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(168, 85, 247, 0.06);
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     .glass-card:hover {
       background: rgba(255, 255, 255, 0.065);
-      border-color: rgba(168, 85, 247, 0.35);
-      transform: translateY(-4px);
-      box-shadow: 0 20px 40px -12px rgba(124, 58, 237, 0.25), 0 8px 16px -6px rgba(0, 0, 0, 0.4);
+      border-color: rgba(192, 132, 252, 0.35);
+      transform: translateY(-4px) scale(1.006);
+      box-shadow: 0 24px 48px -12px rgba(124, 58, 237, 0.28), 0 0 0 1px rgba(192, 132, 252, 0.2);
+    }
+
+    /* Enhanced Organic Geometry & Fluid Aesthetics */
+    .organic-squircle-left {
+      border-radius: 2.5rem 1.25rem 2.5rem 1.25rem;
+    }
+    .organic-squircle-right {
+      border-radius: 1.25rem 2.5rem 1.25rem 2.5rem;
+    }
+    .organic-pebble-1 {
+      border-radius: 3rem 1.5rem 3rem 1.5rem;
+    }
+    .organic-pebble-2 {
+      border-radius: 1.5rem 3rem 1.5rem 3rem;
+    }
+    .organic-monolith {
+      border-radius: 3.5rem 1.75rem 3.5rem 1.75rem;
+    }
+    .organic-glow-float {
+      animation: organicFloat 16s ease-in-out infinite alternate;
+    }
+    @keyframes organicFloat {
+      0% {
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+      50% {
+        transform: translate3d(25px, -18px, 0) scale(1.08);
+      }
+      100% {
+        transform: translate3d(-18px, 15px, 0) scale(0.95);
+      }
+    }
+    /* Plain Background matching Home Page */
+    .organic-paper-bg {
+      background-image: none !important;
+    }
+
+    /* Organic Topographic Contour Accents */
+    .about-contour-line {
+      stroke: #c4b5fd;
+      stroke-width: 1.2;
+      stroke-dasharray: 8 14;
+      animation: aboutContourMove 22s linear infinite;
+    }
+    .contour-delay-1 {
+      animation-delay: -7s;
+    }
+    .contour-delay-2 {
+      animation-delay: -14s;
+    }
+    @keyframes aboutContourMove {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: 500; }
+    }
+
+    /* Aceternity / MagicUI Modern Component Utilities */
+    .tracing-beam-pulse {
+      animation: tracingPulse 3s ease-in-out infinite;
+    }
+    @keyframes tracingPulse {
+      0%, 100% {
+        box-shadow: 0 0 15px rgba(168, 85, 247, 0.4), 0 0 30px rgba(168, 85, 247, 0.2);
+      }
+      50% {
+        box-shadow: 0 0 25px rgba(168, 85, 247, 0.8), 0 0 50px rgba(236, 72, 153, 0.4);
+      }
+    }
+
+    /* Kinetic Expanding Pillar Accordion */
+    .tz-pillar {
+      transition: flex 0.5s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.4s ease;
+      will-change: flex;
+    }
+    .tz-pillar .tz-pillar-collapsed {
+      opacity: 1;
+      transition: opacity 0.3s ease;
+    }
+    .tz-pillar .tz-pillar-expanded {
+      opacity: 0;
+      max-height: 0;
+      overflow: hidden;
+      transition: opacity 0.4s ease 0.1s, max-height 0.4s ease;
+    }
+    .tz-pillar.is-active,
+    .tz-pillar:hover {
+      flex: 3.2 !important;
+    }
+    .tz-pillar.is-active .tz-pillar-collapsed,
+    .tz-pillar:hover .tz-pillar-collapsed {
+      opacity: 0;
+      display: none;
+    }
+    .tz-pillar.is-active .tz-pillar-expanded,
+    .tz-pillar:hover .tz-pillar-expanded {
+      opacity: 1;
+      max-height: 500px;
+      overflow: visible;
+    }
+
+    @media (max-width: 1023px) {
+      .tz-pillar {
+        flex: none !important;
+      }
+      .tz-pillar .tz-pillar-expanded {
+        opacity: 1 !important;
+        max-height: none !important;
+        overflow: visible !important;
+      }
+      .tz-pillar .tz-pillar-collapsed {
+        display: none !important;
+      }
+    }
+
+    /* Aceternity Lamp Radiance */
+    .lamp-cone-left {
+      background: conic-gradient(from 70deg at 50% 0%, rgba(168, 85, 247, 0.45) 0deg, transparent 65deg);
+      filter: blur(24px);
+    }
+    .lamp-cone-right {
+      background: conic-gradient(from 290deg at 50% 0%, transparent 0deg, rgba(236, 72, 153, 0.45) 65deg);
+      filter: blur(24px);
+    }
+    .lamp-glow-bar {
+      box-shadow: 0 0 40px 10px rgba(168, 85, 247, 0.6), 0 0 80px 20px rgba(236, 72, 153, 0.3);
+    }
+
+    /* Interactive Epoch Indicator */
+    .epoch-tab-active {
+      background: #16142a !important;
+      color: #ffffff !important;
+      box-shadow: 0 10px 25px -5px rgba(22, 20, 42, 0.4);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .about-contour-line,
+      .tracing-beam-pulse,
+      .tz-pillar {
+        animation: none !important;
+        transition: none !important;
+      }
     }
   </style>
